@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@drawable/main_background"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.OverFantasy.StarsActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_40sdp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="@dimen/_8sdp"
+        android:background="@drawable/header_bg">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/_20sdp"
+            android:src="@drawable/ic_back"
+            android:id="@+id/back"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:id="@+id/title"
+            android:text="Create Team - 1"
+            android:textColor="@color/white"
+            android:layout_marginLeft="@dimen/_8sdp"
+            android:textSize="@dimen/_12sdp"
+            android:fontFamily="@font/poppins_medium"/>
+
+        <ImageView
+            android:layout_width="@dimen/_20sdp"
+            android:layout_height="wrap_content"
+            android:src="@drawable/question_icon"
+            android:id="@+id/info"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Choose your Star Players"
+            android:gravity="center"
+            android:paddingHorizontal="@dimen/_8sdp"
+            android:paddingBottom="@dimen/_2sdp"
+            android:paddingTop="@dimen/_8sdp"
+            android:textSize="@dimen/_10sdp"
+            android:fontFamily="@font/poppins_semibold"
+            android:textColor="@color/white"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/_2sdp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textSize="@dimen/_8sdp"
+                android:text="Players of 1 Star get"
+                android:textColor="@color/black"
+                android:fontFamily="@font/poppins_regular"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textSize="@dimen/_8sdp"
+                android:text=" 1.5x "
+                android:textColor="@color/red"
+                android:fontFamily="@font/poppins_regular"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textSize="@dimen/_8sdp"
+                android:text="points, 2 Stars get"
+                android:textColor="@color/black"
+                android:fontFamily="@font/poppins_regular"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textSize="@dimen/_8sdp"
+                android:text=" 2x "
+                android:textColor="@color/red"
+                android:fontFamily="@font/poppins_regular"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textSize="@dimen/_8sdp"
+                android:text="points,"
+                android:textColor="@color/black"
+                android:fontFamily="@font/poppins_regular"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/_2sdp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textSize="@dimen/_8sdp"
+                android:text="and 3 Stars get"
+                android:textColor="@color/black"
+                android:fontFamily="@font/poppins_regular"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textSize="@dimen/_8sdp"
+                android:text=" 3x "
+                android:textColor="@color/red"
+                android:fontFamily="@font/poppins_regular"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textSize="@dimen/_8sdp"
+                android:text="points."
+                android:textColor="@color/black"
+                android:fontFamily="@font/poppins_regular"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_marginHorizontal="@dimen/_10sdp"
+        android:layout_marginVertical="@dimen/_10sdp"
+        android:elevation="5dp"
+        android:outlineSpotShadowColor="@color/shadowColor"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@drawable/card_bg">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="horizontal"
+            android:background="@color/theme_color"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="@dimen/_4sdp"
+            android:paddingVertical="@dimen/_8sdp">
+
+            <LinearLayout
+                android:layout_width="@dimen/_60sdp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Players"
+                    android:singleLine="true"
+                    android:textSize="@dimen/_9sdp"
+                    android:gravity="center"
+                    android:drawablePadding="@dimen/_2sdp"
+                    android:id="@+id/players"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textColor="@color/black"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0px"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_weight="1">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Points"
+                    android:singleLine="true"
+                    android:gravity="center"
+                    android:drawablePadding="@dimen/_2sdp"
+                    android:textSize="@dimen/_9sdp"
+                    android:id="@+id/points"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textColor="@color/black"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="@dimen/_75sdp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="@dimen/_8sdp"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="Stars"
+                    android:textSize="@dimen/_9sdp"
+                    android:textColor="@color/black"
+                    android:fontFamily="@font/poppins_medium" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:paddingHorizontal="@dimen/_4sdp"
+            android:orientation="vertical"
+            android:layout_height="match_parent">
+
+            <ListView
+                android:id="@+id/playerList"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:clipToPadding="false"
+                tools:listitem="@layout/star_list"
+                android:dividerHeight="1px"
+                android:paddingBottom="@dimen/_72sdp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_58sdp"
+                android:layout_marginHorizontal="@dimen/_1sdp"
+                android:layout_marginBottom="@dimen/_1sdp"
+                android:background="@drawable/black_fade"
+                android:layout_alignParentBottom="true"
+                android:padding="@dimen/_12sdp">
+
+                <TextView
+                    android:layout_width="0px"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:textColor="@color/black"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textSize="@dimen/_12sdp"
+                    android:textAlignment="center"
+                    android:paddingTop="9dp"
+                    android:outlineSpotShadowColor="@color/shadowColor"
+                    android:elevation="5dp"
+                    android:backgroundTint="@color/GradientColorOne"
+                    android:background="@drawable/gradient_button_primary"
+                    android:text="Preview"
+                    android:id="@+id/btnPreview"
+                    android:textAllCaps="false"/>
+
+                <TextView
+                    android:layout_width="@dimen/_20sdp"
+                    android:layout_height="wrap_content"/>
+
+                <Button
+                    android:layout_width="0px"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:textColor="@color/black"
+                    android:enabled="false"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:outlineSpotShadowColor="@color/shadowColor"
+                    android:elevation="5dp"
+                    android:textSize="@dimen/_12sdp"
+                    android:background="@drawable/gradient_button"
+                    android:backgroundTint="@color/green"
+                    android:text="Continue"
+                    android:id="@+id/btnContinue"
+                    android:textAllCaps="false"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

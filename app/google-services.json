@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "320162440818",
+    "project_id": "force11",
+    "storage_bucket": "force11.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:320162440818:android:cc0dd766615ab1363cc4eb",
+        "android_client_info": {
+          "package_name": "com.sp.force11"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDL867HvYAUE2vdBrNdSfu_-F4kLMMMZmA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

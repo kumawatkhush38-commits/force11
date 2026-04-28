@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@drawable/main_background"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".StaticPages.SettingsActivity">
+
+    <include layout="@layout/toolbar"
+        android:id="@+id/toolBarLay"/>
+
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolBarLay">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:elevation="5dp"
+            android:padding="@dimen/_10sdp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="General"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_bg"
+                android:padding="@dimen/_5sdp"
+                android:elevation="5dp"
+                android:outlineSpotShadowColor="@color/shadowColor"
+                android:layout_margin="@dimen/_5sdp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="@dimen/_20sdp"
+                    android:layout_height="@dimen/_20sdp"
+                    android:layout_margin="@dimen/_5sdp"
+                    android:src="@drawable/ic_notification"
+                    app:tint="@color/black" />
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Notification Sound"
+                    android:padding="@dimen/_5sdp"
+                    android:textColor="@color/black"
+                    android:id="@+id/notificationSound"
+                    android:textSize="@dimen/_10sdp"
+                    app:track="@drawable/custom_track"
+                    android:fontFamily="@font/poppins_medium"/>
+
+            </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_bg"
+            android:padding="@dimen/_5sdp"
+            android:elevation="5dp"
+            android:outlineSpotShadowColor="@color/shadowColor"
+            android:layout_margin="@dimen/_5sdp"
+            android:gravity="center_vertical"
+            android:orientation="vertical">
+
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Enter Your Personal Details"
+                android:textSize="@dimen/_10sdp"
+                android:layout_marginHorizontal="@dimen/_2sdp"
+                android:layout_marginVertical="10dp"
+                android:fontFamily="@font/poppins_semibold"
+                android:textColor="@color/black"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Name"
+                android:layout_marginHorizontal="@dimen/_2sdp"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:layout_marginBottom="@dimen/_3sdp"
+                android:textSize="@dimen/_10sdp"
+                android:fontFamily="@font/poppins_medium"
+                android:textColor="@color/black"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/name"
+                android:inputType="textPersonName"
+                android:textSize="@dimen/_10sdp"
+                android:textColor="@color/black"
+                android:layout_margin="@dimen/_2sdp"
+                android:textColorHint="@color/gray"
+                android:elevation="5dp"
+                android:outlineSpotShadowColor="@color/shadowColor"
+                android:hint="Enter your name"
+                android:fontFamily="@font/poppins_regular"
+                android:padding="@dimen/_10sdp"
+                android:background="@drawable/edit_bg"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mobile"
+                android:layout_marginHorizontal="@dimen/_2sdp"
+                android:layout_marginTop="@dimen/_15sdp"
+                android:layout_marginBottom="@dimen/_3sdp"
+                android:textSize="@dimen/_10sdp"
+                android:fontFamily="@font/poppins_medium"
+                android:textColor="@color/black"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/mobileNumber"
+                android:inputType="number"
+                android:maxLength="10"
+                android:textSize="@dimen/_10sdp"
+                android:textColor="@color/black"
+                android:enabled="false"
+                android:layout_margin="@dimen/_2sdp"
+                android:textColorHint="@color/gray"
+                android:hint="Enter your mobile number"
+                android:elevation="5dp"
+                android:outlineSpotShadowColor="@color/shadowColor"
+                android:fontFamily="@font/poppins_regular"
+                android:padding="@dimen/_10sdp"
+                android:background="@drawable/edit_bg"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Email"
+                android:layout_marginHorizontal="@dimen/_2sdp"
+                android:layout_marginTop="@dimen/_15sdp"
+                android:layout_marginBottom="@dimen/_3sdp"
+                android:textSize="@dimen/_10sdp"
+                android:fontFamily="@font/poppins_medium"
+                android:textColor="@color/black"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/emailAddress"
+                android:inputType="textEmailAddress"
+                android:textSize="@dimen/_10sdp"
+                android:textColor="@color/black"
+                android:layout_margin="@dimen/_2sdp"
+                android:textColorHint="@color/gray"
+                android:hint="Enter your email ID"
+                android:elevation="5dp"
+                android:outlineSpotShadowColor="@color/shadowColor"
+                android:fontFamily="@font/poppins_regular"
+                android:padding="@dimen/_10sdp"
+                android:background="@drawable/edit_bg"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pincode"
+                android:layout_marginHorizontal="@dimen/_2sdp"
+                android:layout_marginTop="@dimen/_15sdp"
+                android:layout_marginBottom="@dimen/_3sdp"
+                android:textSize="@dimen/_10sdp"
+                android:fontFamily="@font/poppins_medium"
+                android:textColor="@color/black"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/pincode"
+                android:inputType="number"
+                android:maxLength="6"
+                android:textSize="@dimen/_10sdp"
+                android:textColor="@color/black"
+                android:layout_margin="@dimen/_2sdp"
+                android:textColorHint="@color/gray"
+                android:hint="Enter your pincode"
+                android:elevation="5dp"
+                android:outlineSpotShadowColor="@color/shadowColor"
+                android:fontFamily="@font/poppins_regular"
+                android:padding="@dimen/_10sdp"
+                android:background="@drawable/edit_bg"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="State"
+                android:layout_marginHorizontal="@dimen/_2sdp"
+                android:layout_marginTop="@dimen/_15sdp"
+                android:layout_marginBottom="@dimen/_3sdp"
+                android:textSize="@dimen/_10sdp"
+                android:fontFamily="@font/poppins_medium"
+                android:textColor="@color/black"/>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:background="@drawable/edit_bg"
+                android:elevation="5dp"
+                android:outlineSpotShadowColor="@color/shadowColor"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp">
+
+                <Spinner
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/state"
+                    android:layout_centerVertical="true"
+                    android:entries="@array/india_states"
+                    />
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:elevation="1dp"
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentRight="true"
+                    android:padding="@dimen/_5sdp"
+                    android:src="@drawable/drop_down"
+                    />
+
+            </RelativeLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="DOB"
+                android:layout_marginHorizontal="@dimen/_2sdp"
+                android:layout_marginTop="@dimen/_15sdp"
+                android:layout_marginBottom="@dimen/_3sdp"
+                android:textSize="@dimen/_10sdp"
+                android:fontFamily="@font/poppins_medium"
+                android:textColor="@color/black"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/editText_bg"
+                android:hint="Enter your Date of Birth"
+                android:inputType="textCapCharacters"
+                android:textColorHint="@color/gray"
+                android:textSize="@dimen/_10sdp"
+                android:id="@+id/dob"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:fontFamily="@font/poppins_regular"
+                android:textColor="@color/black"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:textColor="@color/black"
+                android:text="Next"
+                android:paddingTop="10dp"
+                android:textAlignment="center"
+                android:textAllCaps="false"
+                android:textSize="@dimen/_11sdp"
+                android:fontFamily="@font/poppins_medium"
+                android:layout_marginHorizontal="@dimen/_2sdp"
+                android:backgroundTint="@color/line_up_color"
+                android:outlineSpotShadowColor="@color/shadowColor"
+                android:elevation="5dp"
+                android:layout_marginVertical="@dimen/_15sdp"
+                android:id="@+id/btnSubmit"
+                android:background="@drawable/gradient_button"/>
+        </LinearLayout>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Update"
+                android:visibility="gone"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_bg"
+                android:visibility="gone"
+                android:layout_margin="@dimen/_5sdp"
+                android:paddingHorizontal="@dimen/_8sdp"
+                android:paddingVertical="@dimen/_12sdp"
+                android:text="Update Game"
+                android:textColor="@color/white"
+                android:elevation="5dp"
+                android:outlineSpotShadowColor="@color/shadowColor"
+                android:id="@+id/checkUpdate"
+                android:drawableRight="@drawable/ic_right"
+                android:gravity="center_vertical"
+                android:textSize="@dimen/_10sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Update"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_bg"
+                android:layout_margin="@dimen/_5sdp"
+                android:padding="@dimen/_8sdp"
+                android:elevation="5dp"
+                android:outlineSpotShadowColor="@color/shadowColor"
+                android:text="Logout"
+                android:textColor="@color/black"
+                android:drawableTint="@color/red"
+                android:id="@+id/Logout"
+                android:drawableLeft="@drawable/logout"
+                android:drawablePadding="@dimen/_10sdp"
+                android:gravity="center_vertical"
+                android:textSize="@dimen/_10sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_bg"
+                android:layout_margin="@dimen/_5sdp"
+                android:padding="@dimen/_8sdp"
+                android:text="Delete"
+                android:elevation="5dp"
+                android:outlineSpotShadowColor="@color/shadowColor"
+                android:textColor="@color/black"
+                android:id="@+id/delete"
+                android:drawableTint="@color/black"
+                android:drawableLeft="@drawable/ic_delete"
+                android:drawablePadding="@dimen/_10sdp"
+                android:gravity="center_vertical"
+                android:textSize="@dimen/_10sdp"
+                android:visibility="gone"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Force11 Game Version 1.0.542"
+                android:textColor="@color/black"
+                android:fontFamily="@font/poppins_medium"
+                android:textSize="@dimen/_11sdp"
+                android:gravity="center"
+                android:id="@+id/version"
+                android:layout_marginVertical="@dimen/_30sdp"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,478 @@
+[
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/teams_role_single.xml",
+        "source": "com.sp.force11.app-main-78:/layout/teams_role_single.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_my_referrals.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_my_referrals.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/points_system_child.xml",
+        "source": "com.sp.force11.app-main-78:/layout/points_system_child.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_details.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_details.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_preview.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_preview.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/answer_single.xml",
+        "source": "com.sp.force11.app-main-78:/layout/answer_single.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_leaderboard_upcoming.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_leaderboard_upcoming.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_choose_team.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_choose_team.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/single_ball.xml",
+        "source": "com.sp.force11.app-main-78:/layout/single_ball.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_classic_points_system.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_classic_points_system.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_preview_question.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_preview_question.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/live_leaderboard_single.xml",
+        "source": "com.sp.force11.app-main-78:/layout/live_leaderboard_single.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/overs_single.xml",
+        "source": "com.sp.force11.app-main-78:/layout/overs_single.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/scorecard.xml",
+        "source": "com.sp.force11.app-main-78:/layout/scorecard.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/star_list.xml",
+        "source": "com.sp.force11.app-main-78:/layout/star_list.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_quick_points_system.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_quick_points_system.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/level_parent.xml",
+        "source": "com.sp.force11.app-main-78:/layout/level_parent.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_user_first_details.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_user_first_details.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/preview_layout.xml",
+        "source": "com.sp.force11.app-main-78:/layout/preview_layout.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_players.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_players.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/side_list.xml",
+        "source": "com.sp.force11.app-main-78:/layout/side_list.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_fragment_manager.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_fragment_manager.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_fantasy_t20.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_fantasy_t20.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/preview_single.xml",
+        "source": "com.sp.force11.app-main-78:/layout/preview_single.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_my_match.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_my_match.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_my_contest_joined.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_my_contest_joined.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/captain_list_header_text.xml",
+        "source": "com.sp.force11.app-main-78:/layout/captain_list_header_text.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_settings.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_overs.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_overs.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/player_list.xml",
+        "source": "com.sp.force11.app-main-78:/layout/player_list.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_home.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_stars.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_stars.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/user_over_team_contest_single.xml",
+        "source": "com.sp.force11.app-main-78:/layout/user_over_team_contest_single.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/winners_card_single.xml",
+        "source": "com.sp.force11.app-main-78:/layout/winners_card_single.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/questions_dialog.xml",
+        "source": "com.sp.force11.app-main-78:/layout/questions_dialog.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_second.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_second.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_i_d_proof.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_i_d_proof.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/content_main.xml",
+        "source": "com.sp.force11.app-main-78:/layout/content_main.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_about_us.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_about_us.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_challenges.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_challenges.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/dialog_preview_questions.xml",
+        "source": "com.sp.force11.app-main-78:/layout/dialog_preview_questions.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_refer_earn.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_refer_earn.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/stats_list_items.xml",
+        "source": "com.sp.force11.app-main-78:/layout/stats_list_items.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/player_stats_list.xml",
+        "source": "com.sp.force11.app-main-78:/layout/player_stats_list.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/match_list_single.xml",
+        "source": "com.sp.force11.app-main-78:/layout/match_list_single.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/rv_offers_item_list.xml",
+        "source": "com.sp.force11.app-main-78:/layout/rv_offers_item_list.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/custom_toast.xml",
+        "source": "com.sp.force11.app-main-78:/layout/custom_toast.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_challenges.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_challenges.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_terms_condition.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_terms_condition.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/transaction_layout_date.xml",
+        "source": "com.sp.force11.app-main-78:/layout/transaction_layout_date.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/challenge_category.xml",
+        "source": "com.sp.force11.app-main-78:/layout/challenge_category.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/withdraw_option.xml",
+        "source": "com.sp.force11.app-main-78:/layout/withdraw_option.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_privacy_policy.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_privacy_policy.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_my_teams.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_my_teams.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_scorecard.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_scorecard.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/scoreboard_batsman.xml",
+        "source": "com.sp.force11.app-main-78:/layout/scoreboard_batsman.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/team_single.xml",
+        "source": "com.sp.force11.app-main-78:/layout/team_single.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/leaderboard_single.xml",
+        "source": "com.sp.force11.app-main-78:/layout/leaderboard_single.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/notification_layout.xml",
+        "source": "com.sp.force11.app-main-78:/layout/notification_layout.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_player_details.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_player_details.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_request_amout.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_request_amout.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_transaction_history.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_transaction_history.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/toolbar.xml",
+        "source": "com.sp.force11.app-main-78:/layout/toolbar.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/spinner_text.xml",
+        "source": "com.sp.force11.app-main-78:/layout/spinner_text.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/captain_list.xml",
+        "source": "com.sp.force11.app-main-78:/layout/captain_list.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_login.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_bank_details.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_bank_details.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_otp.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_otp.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_live_challenge_details.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_live_challenge_details.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/level_child_list.xml",
+        "source": "com.sp.force11.app-main-78:/layout/level_child_list.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_home2.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_home2.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/refer_earn_layout.xml",
+        "source": "com.sp.force11.app-main-78:/layout/refer_earn_layout.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_withdraw.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_withdraw.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/matches_toolbar.xml",
+        "source": "com.sp.force11.app-main-78:/layout/matches_toolbar.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_price_card.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_price_card.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_more.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_more.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_main.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/transaction_layout.xml",
+        "source": "com.sp.force11.app-main-78:/layout/transaction_layout.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/web_view.xml",
+        "source": "com.sp.force11.app-main-78:/layout/web_view.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_wallet.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_wallet.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_fantasy_points_system.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_fantasy_points_system.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_live_challenges.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_live_challenges.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_winners.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_winners.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_leaderboard_live.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_leaderboard_live.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/scoreboard_bowler.xml",
+        "source": "com.sp.force11.app-main-78:/layout/scoreboard_bowler.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_edit_profile.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_edit_profile.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/footer.xml",
+        "source": "com.sp.force11.app-main-78:/layout/footer.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_help_support.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_help_support.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_captain.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_captain.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/scoreboard_child.xml",
+        "source": "com.sp.force11.app-main-78:/layout/scoreboard_child.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/user_team_contest_single.xml",
+        "source": "com.sp.force11.app-main-78:/layout/user_team_contest_single.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/live_challenge_single.xml",
+        "source": "com.sp.force11.app-main-78:/layout/live_challenge_single.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_joined_challenges.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_joined_challenges.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/challenge_single.xml",
+        "source": "com.sp.force11.app-main-78:/layout/challenge_single.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_first.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_first.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_checkout.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_checkout.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_notification.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_notification.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_stats.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_stats.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_challenge_details.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_challenge_details.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/faq_single.xml",
+        "source": "com.sp.force11.app-main-78:/layout/faq_single.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/dialog_contest_join.xml",
+        "source": "com.sp.force11.app-main-78:/layout/dialog_contest_join.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/ask_questions_dialog.xml",
+        "source": "com.sp.force11.app-main-78:/layout/ask_questions_dialog.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_how_to_refer.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_how_to_refer.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_create_team.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_create_team.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_how_to_play.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_how_to_play.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/update_dialog.xml",
+        "source": "com.sp.force11.app-main-78:/layout/update_dialog.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_my_matches.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_my_matches.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/fragment_joined_match.xml",
+        "source": "com.sp.force11.app-main-78:/layout/fragment_joined_match.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/level_child.xml",
+        "source": "com.sp.force11.app-main-78:/layout/level_child.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/scoreboard_parent.xml",
+        "source": "com.sp.force11.app-main-78:/layout/scoreboard_parent.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_kyc.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_kyc.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/preview_question_single.xml",
+        "source": "com.sp.force11.app-main-78:/layout/preview_question_single.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/winner_user_single.xml",
+        "source": "com.sp.force11.app-main-78:/layout/winner_user_single.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/popup_noti_dialog.xml",
+        "source": "com.sp.force11.app-main-78:/layout/popup_noti_dialog.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/banner_item.xml",
+        "source": "com.sp.force11.app-main-78:/layout/banner_item.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_levels_earning.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_levels_earning.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/activity_over_live_challenges.xml",
+        "source": "com.sp.force11.app-main-78:/layout/activity_over_live_challenges.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/points_system_group.xml",
+        "source": "com.sp.force11.app-main-78:/layout/points_system_group.xml"
+    },
+    {
+        "merged": "com.sp.force11.app-mergeDebugResources-75:/layout/price_card_single.xml",
+        "source": "com.sp.force11.app-main-78:/layout/price_card_single.xml"
+    }
+]

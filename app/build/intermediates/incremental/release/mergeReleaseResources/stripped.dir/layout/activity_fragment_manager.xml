@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".Activity.FragmentManagerActivity">
+
+    <FrameLayout
+        android:id="@+id/fragment_container2"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/white"
+        app:layout_constraintBottom_toTopOf="@id/bottom_navigation2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:context=".userInterface.UserMainActivity" />
+
+    <!--<com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation2"
+        android:layout_width="0dp"
+        android:layout_height="72dp"
+        android:background="@color/color_d_dark"
+        app:activeIndicatorLabelPadding="5dp"
+        app:itemActiveIndicatorStyle="@color/white"
+        app:itemIconSize="22dp"
+        app:itemIconTint="@color/white"
+        app:itemPaddingBottom="0dp"
+        app:itemPaddingTop="8dp"
+        app:itemTextColor="@color/white"
+        app:labelVisibilityMode="labeled"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintVertical_bias="0.5"
+        app:layout_goneMarginBottom="0dp"
+        app:layout_goneMarginTop="4dp"
+        app:menu="@menu/bottom_nav_menu" />-->
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/border_color"
+        app:layout_constraintBottom_toTopOf="@id/bottom_navigation2" />
+
+
+    <me.ertugrul.lib.SuperBottomBar
+        android:id="@+id/bottom_navigation2"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:elevation="@dimen/_4sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:sbb_activeColor="@color/divider_color"
+        app:sbb_textColor="@color/black"
+        app:sbb_backgroundColor="@color/white"
+        app:sbb_iconSize="24dp"
+        app:sbb_menu="@menu/bottom_nav_menu"
+        app:sbb_textSize="12sp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:paddingHorizontal="@dimen/_10sdp"
+    android:paddingVertical="@dimen/_5sdp"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <LinearLayout
+        android:layout_width="0px"
+        android:layout_height="wrap_content"
+        android:layout_weight="4.6"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:layout_width="@dimen/_32sdp"
+            android:layout_height="@dimen/_32sdp"
+            android:src="@drawable/default_user"
+            android:id="@+id/playerImage"
+            android:layout_marginRight="@dimen/_4sdp"
+            android:visibility="gone"
+            app:civ_border_color="@color/white"
+            app:civ_border_width="@dimen/_1sdp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/_1sdp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:text="W Saha"
+                android:id="@+id/playerName"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_8sdp"
+                android:fontFamily="@font/poppins_regular"
+                android:padding="@dimen/_1sdp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:text="b Philip Salt"
+                android:id="@+id/outString"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_7sdp"
+                android:fontFamily="@font/poppins_regular"
+                android:padding="@dimen/_1sdp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="0px"
+        android:layout_height="wrap_content"
+        android:textColor="@color/blue_text_color"
+        android:layout_weight="1"
+        android:text="111"
+        android:id="@+id/runs"
+        android:fontFamily="@font/poppins_regular"
+        android:textSize="@dimen/_8sdp"/>
+
+    <TextView
+        android:layout_width="0px"
+        android:layout_height="wrap_content"
+        android:textColor="@color/blue_text_color"
+        android:layout_weight="1"
+        android:text="111"
+        android:id="@+id/balls"
+        android:fontFamily="@font/poppins_regular"
+        android:textSize="@dimen/_8sdp"/>
+
+    <TextView
+        android:layout_width="0px"
+        android:layout_height="wrap_content"
+        android:textColor="@color/blue_text_color"
+        android:layout_weight="1"
+        android:text="11"
+        android:id="@+id/fours"
+        android:fontFamily="@font/poppins_regular"
+        android:textSize="@dimen/_8sdp"/>
+
+    <TextView
+        android:layout_width="0px"
+        android:layout_height="wrap_content"
+        android:textColor="@color/blue_text_color"
+        android:layout_weight="1"
+        android:text="11"
+        android:id="@+id/sixs"
+        android:fontFamily="@font/poppins_regular"
+        android:textSize="@dimen/_8sdp"/>
+
+    <TextView
+        android:layout_width="0px"
+        android:layout_height="wrap_content"
+        android:textColor="@color/blue_text_color"
+        android:layout_weight="1"
+        android:text="123.56"
+        android:id="@+id/strikeRate"
+        android:fontFamily="@font/poppins_regular"
+        android:textSize="@dimen/_8sdp"/>
+
+</LinearLayout>

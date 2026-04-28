@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <string-array name="india_states">
+        <item>Select State</item>
+        <item>Andaman and Nicobar Islands</item>
+        
+        <item>Arunachal Pradesh</item>
+        
+        <item>Bihar</item>
+        <item>Chandigarh</item>
+        <item>Chhattisgarh</item>
+        <item>Dadra and Nagar Haveli</item>
+        <item>Daman and Diu</item>
+        <item>Delhi</item>
+        <item>Goa</item>
+        <item>Gujarat</item>
+        <item>Haryana</item>
+        <item>Himachal Pradesh</item>
+        <item>Jammu &amp; Kashmir</item>
+        <item>Jharkhand</item>
+        <item>Karnataka</item>
+        <item>Kerala</item>
+        <item>Lakshadweep</item>
+        <item>Madhya Pradesh</item>
+        <item>Maharashtra</item>
+        <item>Manipur</item>
+        <item>Meghalaya</item>
+        <item>Mizoram</item>
+        
+        
+        <item>Pondicherry</item>
+        <item>Punjab</item>
+        <item>Rajasthan</item>
+        
+        <item>Tamil Nadu</item>
+        
+        <item>Tripura</item>
+        <item>Uttaranchal</item>
+        <item>Uttar Pradesh</item>
+        <item>West Bengal</item>
+    </string-array>
+    <color name="GradientColorOne">#4169E1</color>
+    <color name="GradientColorTwo">#FCD516</color>
+    <color name="black">#FF000000</color>
+    <color name="black_bg">#02153A</color>
+    <color name="blue_text_color">#81AAEC</color>
+    <color name="border_color">#CCCCCC</color>
+    <color name="button_gradient1">#FCE516</color>
+    <color name="button_gradient2">#FCA016</color>
+    <color name="button_gradient222">#fcbf16</color>
+    <color name="colorAccent">#FCD516</color>
+    <color name="colorAccent_disabled">#99FCD516</color>
+    <color name="colorPrimary">#4169E1</color>
+    <color name="colorPrimaryDark">#000D27</color>
+    <color name="color_d_dark">#062455</color>
+    <color name="disable_color">#00ffffff</color>
+    <color name="divider_color">#12408A</color>
+    <color name="font_color">#8F8F8F</color>
+    <color name="green">#4169E1</color>
+    <color name="green_color">#02153A</color>
+    <color name="green_text_color">#76B17F</color>
+    <color name="ic_launcher_background">#000BE4</color>
+    <color name="image_border_color">#3369C0</color>
+    <color name="light_gray">#F0EEE5</color>
+    <color name="light_green">#81AAEC</color>
+    <color name="light_text_color">#414141</color>
+    <color name="line_up_color">#32DB4C</color>
+    <color name="myteam">#8012408A</color>
+    <color name="otherteam">#0012408A</color>
+    <color name="red">#000D27</color>
+    <color name="shadowColor">#94ffffff</color>
+    <color name="text_color">#545454</color>
+    <color name="text_color_dark">#343434</color>
+    <color name="theme_color">#12408A</color>
+    <color name="trans">#00ffffff</color>
+    <color name="transparent">#00000000</color>
+    <color name="unannounced">#F44336</color>
+    <color name="white">#FFFFFFFF</color>
+    <dimen name="fab_margin">16dp</dimen>
+    <string name="apk_name">force11.apk</string>
+    <string name="apk_url">https://api.force11.in/apk/force11.apk</string>
+    <string name="app_name">Force11</string>
+    <string name="enter_amount_here">Enter amount</string>
+    <string name="enter_transaction_id">Enter transaction id</string>
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="gcm_defaultSenderId" translatable="false">320162440818</string>
+    <string name="google_api_key" translatable="false">AIzaSyDL867HvYAUE2vdBrNdSfu_-F4kLMMMZmA</string>
+    <string name="google_app_id" translatable="false">1:320162440818:android:cc0dd766615ab1363cc4eb</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDL867HvYAUE2vdBrNdSfu_-F4kLMMMZmA</string>
+    <string name="google_storage_bucket" translatable="false">force11.appspot.com</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="lorem_ipsum">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam in scelerisque sem. Mauris
+        volutpat, dolor id interdum ullamcorper, risus dolor egestas lectus, sit amet mattis purus
+        dui nec risus. Maecenas non sodales nisi, vel dictum dolor. Class aptent taciti sociosqu ad
+        litora torquent per conubia nostra, per inceptos himenaeos. Suspendisse blandit eleifend
+        diam, vel rutrum tellus vulputate quis. Aliquam eget libero aliquet, imperdiet nisl a,
+        ornare ex. Sed rhoncus est ut libero porta lobortis. Fusce in dictum tellus.\n\n
+        Suspendisse interdum ornare ante. Aliquam nec cursus lorem. Morbi id magna felis. Vivamus
+        egestas, est a condimentum egestas, turpis nisl iaculis ipsum, in dictum tellus dolor sed
+        neque. Morbi tellus erat, dapibus ut sem a, iaculis tincidunt dui. Interdum et malesuada
+        fames ac ante ipsum primis in faucibus. Curabitur et eros porttitor, ultricies urna vitae,
+        molestie nibh. Phasellus at commodo eros, non aliquet metus. Sed maximus nisl nec dolor
+        bibendum, vel congue leo egestas.\n\n
+        Sed interdum tortor nibh, in sagittis risus mollis quis. Curabitur mi odio, condimentum sit
+        amet auctor at, mollis non turpis. Nullam pretium libero vestibulum, finibus orci vel,
+        molestie quam. Fusce blandit tincidunt nulla, quis sollicitudin libero facilisis et. Integer
+        interdum nunc ligula, et fermentum metus hendrerit id. Vestibulum lectus felis, dictum at
+        lacinia sit amet, tristique id quam. Cras eu consequat dui. Suspendisse sodales nunc ligula,
+        in lobortis sem porta sed. Integer id ultrices magna, in luctus elit. Sed a pellentesque
+        est.\n\n
+        Aenean nunc velit, lacinia sed dolor sed, ultrices viverra nulla. Etiam a venenatis nibh.
+        Morbi laoreet, tortor sed facilisis varius, nibh orci rhoncus nulla, id elementum leo dui
+        non lorem. Nam mollis ipsum quis auctor varius. Quisque elementum eu libero sed commodo. In
+        eros nisl, imperdiet vel imperdiet et, scelerisque a mauris. Pellentesque varius ex nunc,
+        quis imperdiet eros placerat ac. Duis finibus orci et est auctor tincidunt. Sed non viverra
+        ipsum. Nunc quis augue egestas, cursus lorem at, molestie sem. Morbi a consectetur ipsum, a
+        placerat diam. Etiam vulputate dignissim convallis. Integer faucibus mauris sit amet finibus
+        convallis.\n\n
+        Phasellus in aliquet mi. Pellentesque habitant morbi tristique senectus et netus et
+        malesuada fames ac turpis egestas. In volutpat arcu ut felis sagittis, in finibus massa
+        gravida. Pellentesque id tellus orci. Integer dictum, lorem sed efficitur ullamcorper,
+        libero justo consectetur ipsum, in mollis nisl ex sed nisl. Donec maximus ullamcorper
+        sodales. Praesent bibendum rhoncus tellus nec feugiat. In a ornare nulla. Donec rhoncus
+        libero vel nunc consequat, quis tincidunt nisl eleifend. Cras bibendum enim a justo luctus
+        vestibulum. Fusce dictum libero quis erat maximus, vitae volutpat diam dignissim.
+    </string>
+    <string name="next">Next</string>
+    <string name="notification_channel_id">force11</string>
+    <string name="previous">Previous</string>
+    <string name="project_id" translatable="false">force11</string>
+    <string name="reach_us_between_9_am_and_6_pm_for_help_support"><![CDATA[Reach us between 9 AM and 6 PM for Help & Support.]]></string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="todo">TODO</string>
+    <style name="Base.Theme.force11" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+    </style>
+    <style name="CustomAlertDialogStyle">
+        <item name="android:bottomBright">@color/transparent</item>
+        <item name="android:bottomDark">@color/transparent</item>
+        <item name="android:bottomMedium">@color/transparent</item>
+        <item name="android:centerBright">@color/transparent</item>
+        <item name="android:centerDark">@color/transparent</item>
+        <item name="android:centerMedium">@color/transparent</item>
+        <item name="android:fullBright">@color/transparent</item>
+        <item name="android:fullDark">@color/transparent</item>
+        <item name="android:topBright">@color/transparent</item>
+        <item name="android:topDark">@color/transparent</item>
+    </style>
+    <style name="CustomBottomSheetDialogTheme" parent="Theme.Design.Light.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/CustomBottomSheetStyle</item>
+    </style>
+    <style name="CustomBottomSheetStyle" parent="Widget.Design.BottomSheet.Modal">
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+    <style name="MyTheme" parent="android:Theme.Holo.Dialog">
+        <item name="android:alertDialogStyle">@style/CustomAlertDialogStyle</item>
+        <item name="colorAccent">@color/colorPrimary</item>
+        <item name="android:indeterminateTint">@color/colorPrimary</item>
+    </style>
+    <style name="StarRatingBar" parent="@android:style/Widget.RatingBar">
+        <item name="android:progressDrawable">@drawable/ratingstars</item>
+        <item name="android:minHeight">@dimen/_22sdp</item>
+        <item name="android:maxHeight">@dimen/_22sdp</item>
+    </style>
+    <style name="TabLayoutStyle" parent="android:Widget">
+        <item name="tabIndicatorHeight">0dp</item>
+        <item name="tabIndicatorColor">#333</item>
+        <item name="android:background">@drawable/tab_bg</item>
+        <item name="tabBackground">@drawable/tab_selector</item>
+        <item name="android:elevation">5dp</item>
+        <item name="android:outlineSpotShadowColor" ns1:targetApi="p">@color/shadowColor</item>
+    </style>
+    <style name="TabLayoutStyle_text" parent="Base.Widget.Design.TabLayout">
+        <item name="android:textSize">@dimen/_10sdp</item>
+        <item name="android:textColor">@color/font_color</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+    </style>
+    <style name="TabLayoutStyle_text2" parent="Base.Widget.Design.TabLayout">
+        <item name="android:textSize">@dimen/_8sdp</item>
+        <item name="android:textColor">@color/font_color</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+    </style>
+    <style name="Theme.force11" parent="Theme.AppCompat.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        <item name="colorSecondary">@color/colorAccent</item>
+        <item name="colorSecondaryVariant">@color/colorAccent</item>
+        <item name="colorOnSecondary">@color/black</item>
+        
+        <item name="android:statusBarColor">@color/theme_color</item>
+
+        <item name="otpViewStyle">@style/OtpWidget.OtpView</item>
+
+        
+    </style>
+    <style name="Theme.force11.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar"/>
+    <style name="Theme.force11.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="Theme.force11.PopupOverlay" parent="ThemeOverlay.AppCompat.Light"/>
+    <style name="datePickerTheme" parent="Theme.AppCompat.Light.Dialog">
+        <item name="colorAccent">@color/colorAccent</item>
+
+    </style>
+    <style name="editText_bg" parent="Widget.AppCompat.EditText">
+        <item name="android:background">@drawable/edit_bg</item>
+        <item name="android:elevation">5dp</item>
+        <item name="android:textColorHint">@color/blue_text_color</item>
+        <item name="android:paddingVertical" ns1:targetApi="o">@dimen/_8sdp</item>
+        <item name="android:paddingHorizontal" ns1:targetApi="o">@dimen/_16sdp</item>
+        <item name="android:outlineSpotShadowColor" ns1:targetApi="p">@color/shadowColor</item>
+    </style>
+    <style name="helperText">
+        <item name="android:textSize">@dimen/_8sdp</item>
+        <item name="android:textColor">@color/font_color</item>
+    </style>
+    <style name="positiveText">
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="android:textSize">@dimen/_11sdp</item>
+    </style>
+    <style name="tab_style">
+        <item name="tabIndicatorHeight">@dimen/_1sdp</item>
+        <item name="tabIndicatorColor">@color/colorPrimary</item>
+    </style>
+    <style name="tab_style_verification">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">@dimen/_12sdp</item>
+    </style>
+    <style name="tab_text">
+        <item name="android:textSize">@dimen/_10sdp</item>
+        <item name="android:textColor">@color/font_color</item>
+        <item name="android:fontFamily">@font/poppins_regular</item>
+    </style>
+    <style name="tab_text_fps">
+        <item name="android:textSize">@dimen/_10sdp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/font_color</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+    </style>
+</resources>

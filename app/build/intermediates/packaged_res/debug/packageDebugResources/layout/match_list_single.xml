@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_5sdp"
+        android:elevation="5dp"
+        android:background="@drawable/card_bg_match"
+        android:outlineAmbientShadowColor="@color/blue_text_color"
+        android:outlineSpotShadowColor="@color/shadowColor"
+        android:orientation="vertical">
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/_2sdp"
+            android:gravity="center"
+            android:layout_marginHorizontal="1dp"
+            android:layout_marginTop="1dp"
+            android:background="@drawable/top_rounded_cornor_bg"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lineup Out"
+                android:layout_gravity="center_vertical"
+                android:id="@+id/playing11"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:drawableLeft="@drawable/ic_speaker"
+                android:drawablePadding="@dimen/_3sdp"
+                android:layout_marginEnd="4dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:textColor="#32DB4C"
+                android:textSize="@dimen/_9sdp"
+
+                android:fontFamily="@font/poppins_semibold"/>
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="TATA IPL"
+                android:id="@+id/seriesName"
+                android:textAllCaps="true"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_8sdp"
+                android:layout_marginStart="6dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:fontFamily="@font/poppins_bold"/>
+
+<!--
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/megaPrizeLL"
+                android:gravity="center_vertical"
+                android:layout_marginStart="4dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_1sdp"
+                    android:src="@drawable/trophy_small"
+                    android:layout_marginRight="@dimen/_3sdp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="₹"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_9sdp"
+                    android:fontFamily="@font/roboto_medium"
+                    android:layout_marginRight="@dimen/_3sdp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="49 Lakhs"
+                    android:gravity="center"
+                    android:id="@+id/megaPrize"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_9sdp"
+                    android:fontFamily="@font/roboto_bold"/>
+
+            </LinearLayout>
+-->
+
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="74dp"
+            android:paddingVertical="@dimen/_3sdp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="@dimen/_95sdp"
+                android:layout_height="wrap_content"
+                android:paddingTop="@dimen/_10sdp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="@dimen/_32sdp"
+                    android:layout_height="@dimen/_32sdp"
+                    android:src="@drawable/team_sample"
+                    android:id="@+id/team1LogoBg"
+                    android:alpha="0.3"
+                    android:layout_marginEnd="26dp"
+                    app:layout_constraintEnd_toStartOf="@id/team1Name"
+                    android:layout_marginBottom="@dimen/_10sdp"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"/>
+
+                <ImageView
+                    android:layout_width="@dimen/_28sdp"
+                    android:layout_height="@dimen/_28sdp"
+                    android:src="@drawable/team_sample"
+                    android:id="@+id/team1Logo"
+                    android:elevation="@dimen/_2sdp"
+                    android:layout_marginStart="16dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="GTGT"
+                    android:id="@+id/team1Name"
+                    android:textColor="@color/black"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textSize="@dimen/_13sdp"
+                    android:layout_marginLeft="@dimen/_5sdp"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/team1Logo"/>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <LinearLayout
+                android:layout_width="0px"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Today"
+                    android:padding="@dimen/_1sdp"
+                    android:id="@+id/matchDate"
+                    android:drawablePadding="@dimen/_3sdp"
+                    android:textColor="@color/black"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:textSize="@dimen/_10sdp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="7:30 pm"
+                    android:padding="@dimen/_1sdp"
+                    android:id="@+id/matchTime"
+                    android:textColor="@color/black"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textSize="@dimen/_9sdp"/>
+
+            </LinearLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="@dimen/_95sdp"
+                android:layout_height="wrap_content"
+                android:paddingTop="@dimen/_10sdp"
+                android:gravity="end"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="GTGTTT"
+                    android:id="@+id/team2Name"
+                    android:layout_gravity="center"
+                    android:textColor="@color/black"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textSize="@dimen/_13sdp"
+                    app:layout_constraintEnd_toStartOf="@id/team2Logo"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:layout_marginRight="@dimen/_5sdp"/>
+
+                <ImageView
+                    android:id="@+id/team2LogoBg"
+                    android:layout_width="@dimen/_32sdp"
+                    android:layout_height="@dimen/_32sdp"
+                    android:src="@drawable/team_sample"
+                    android:alpha="0.3"
+                    android:layout_marginBottom="@dimen/_9sdp"
+                    android:layout_marginStart="26dp"
+                    app:layout_constraintStart_toEndOf="@id/team2Name"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"/>
+
+                <ImageView
+                    android:id="@+id/team2Logo"
+                    android:layout_width="@dimen/_28sdp"
+                    android:layout_height="@dimen/_28sdp"
+                    android:src="@drawable/team_sample"
+                    android:layout_marginEnd="16dp"
+                    android:elevation="@dimen/_2sdp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"/>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </LinearLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingVertical="@dimen/_2sdp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Gujrat Titans"
+                android:id="@+id/team1FullName"
+                android:layout_marginBottom="6dp"
+                android:textColor="@color/font_color"
+                app:layout_constraintTop_toTopOf="parent"
+                android:fontFamily="@font/poppins_regular"
+                android:textSize="@dimen/_10sdp"
+                android:layout_marginStart="6dp"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Gujrat Titans"
+                android:id="@+id/team2FullName"
+                android:textColor="@color/font_color"
+                android:fontFamily="@font/poppins_regular"
+                android:textSize="@dimen/_10sdp"
+                android:layout_marginBottom="6dp"
+                android:layout_marginEnd="6dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginHorizontal="@dimen/_1sdp"
+                android:background="#EBEAEA"
+                app:layout_constraintTop_toBottomOf="@id/team2FullName"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/megaPrizeLL"
+                android:gravity="center_vertical"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="4dp"
+                app:layout_constraintTop_toBottomOf="@id/team2FullName"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_1sdp"
+                    android:src="@drawable/trophy_small"
+                    android:layout_marginRight="@dimen/_3sdp"/>
+
+                <!--<TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="₹"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_9sdp"
+                    android:fontFamily="@font/roboto_medium"
+                    android:layout_marginRight="@dimen/_3sdp"/>-->
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="49 Lakhs"
+                    android:gravity="center"
+                    android:id="@+id/megaPrize"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_9sdp"
+                    android:fontFamily="@font/roboto_bold"/>
+
+            </LinearLayout>
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:visibility="gone"
+            android:id="@+id/joinDetails"
+            android:padding="@dimen/_3sdp">
+
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="15dp"
+                android:src="@drawable/ic_tshirt" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2 Teams"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:layout_marginLeft="@dimen/_4sdp"
+                android:fontFamily="@font/poppins_regular"
+                android:id="@+id/countTeams"/>
+
+            <TextView
+                android:layout_width="@dimen/_1sdp"
+                android:layout_height="match_parent"
+                android:background="@color/blue_text_color"
+                android:layout_marginVertical="@dimen/_2sdp"
+                android:layout_marginHorizontal="@dimen/_10sdp"/>
+
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="15dp"
+                android:src="@drawable/my_matches_icon" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2 Contests"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:layout_marginLeft="@dimen/_4sdp"
+                android:fontFamily="@font/poppins_regular"
+                android:id="@+id/countContests"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

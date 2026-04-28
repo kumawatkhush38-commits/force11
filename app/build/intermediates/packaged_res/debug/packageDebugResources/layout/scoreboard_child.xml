@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:clipToPadding="false"
+        android:background="@color/light_green"
+        android:paddingHorizontal="@dimen/_10sdp"
+        android:paddingVertical="@dimen/_5sdp">
+
+        <TextView
+            android:layout_width="0px"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:layout_weight="4.6"
+            android:text="Batsmen"
+            android:fontFamily="@font/poppins_regular"
+            android:textSize="@dimen/_10sdp"/>
+
+        <TextView
+            android:layout_width="0px"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:layout_weight="1"
+            android:text="R"
+            android:fontFamily="@font/poppins_regular"
+            android:textSize="@dimen/_8sdp"/>
+
+        <TextView
+            android:layout_width="0px"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:layout_weight="1"
+            android:text="B"
+            android:fontFamily="@font/poppins_regular"
+            android:textSize="@dimen/_8sdp"/>
+
+        <TextView
+            android:layout_width="0px"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:layout_weight="1"
+            android:text="4s"
+            android:fontFamily="@font/poppins_regular"
+            android:textSize="@dimen/_8sdp"/>
+
+        <TextView
+            android:layout_width="0px"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:layout_weight="1"
+            android:text="6s"
+            android:fontFamily="@font/poppins_regular"
+            android:textSize="@dimen/_8sdp"/>
+
+        <TextView
+            android:layout_width="0px"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:layout_weight="1"
+            android:text="SR"
+            android:fontFamily="@font/poppins_regular"
+            android:textSize="@dimen/_8sdp"/>
+
+    </LinearLayout>
+
+    <com.sp.force11.Utils.ExpandableHeightListView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:divider="@color/blue_text_color"
+        android:dividerHeight="1px"
+        android:id="@+id/batsman"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingHorizontal="@dimen/_10sdp"
+        android:paddingVertical="@dimen/_5sdp"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0px"
+            android:layout_height="wrap_content"
+            android:layout_weight="4.6"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:fontFamily="@font/poppins_regular"
+                android:text="Extras"
+                android:textSize="@dimen/_10sdp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/blue_text_color"
+                android:fontFamily="@font/poppins_regular"
+                android:text="(w 2, Nb 2)"
+                android:layout_marginTop="@dimen/_1sdp"
+                android:id="@+id/extras"
+                android:textSize="@dimen/_8sdp"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="0px"
+            android:layout_height="wrap_content"
+            android:layout_weight="5"
+            android:textColor="@color/black"
+            android:fontFamily="@font/poppins_medium"
+            android:text="5"
+            android:id="@+id/totalExtras"
+            android:paddingHorizontal="@dimen/_4sdp"
+            android:textSize="@dimen/_10sdp"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingHorizontal="@dimen/_10sdp"
+        android:paddingVertical="@dimen/_5sdp"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0px"
+            android:layout_height="wrap_content"
+            android:layout_weight="4.6"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:fontFamily="@font/poppins_regular"
+                android:text="Total"
+                android:textSize="@dimen/_10sdp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/blue_text_color"
+                android:fontFamily="@font/poppins_regular"
+                android:text="(w 2, Nb 2)"
+                android:layout_marginTop="@dimen/_1sdp"
+                android:id="@+id/wicket_over"
+                android:textSize="@dimen/_8sdp"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="0px"
+            android:layout_height="wrap_content"
+            android:layout_weight="5"
+            android:textColor="@color/black"
+            android:fontFamily="@font/poppins_medium"
+            android:text="5"
+            android:id="@+id/totalRuns"
+            android:paddingHorizontal="@dimen/_4sdp"
+            android:textSize="@dimen/_10sdp"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/_10sdp"
+        android:paddingVertical="@dimen/_5sdp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:fontFamily="@font/poppins_regular"
+            android:text="Did not bat "
+            android:textSize="@dimen/_10sdp"/>
+
+        <TextView
+            android:layout_width="0px"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:textColor="@color/blue_text_color"
+            android:fontFamily="@font/poppins_regular"
+            android:text="(w 2, Nb 2)"
+            android:id="@+id/notBatted"
+            android:gravity="right"
+            android:paddingHorizontal="@dimen/_4sdp"
+            android:textSize="@dimen/_10sdp"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/light_green"
+        android:paddingHorizontal="@dimen/_10sdp"
+        android:paddingVertical="@dimen/_5sdp">
+
+        <TextView
+            android:layout_width="0px"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:layout_weight="4.6"
+            android:text="Bowler"
+            android:fontFamily="@font/poppins_regular"
+            android:textSize="@dimen/_10sdp"/>
+
+        <TextView
+            android:layout_width="0px"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:layout_weight="1"
+            android:text="O"
+            android:fontFamily="@font/poppins_regular"
+            android:textSize="@dimen/_8sdp"/>
+
+        <TextView
+            android:layout_width="0px"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:layout_weight="1"
+            android:text="M"
+            android:fontFamily="@font/poppins_regular"
+            android:textSize="@dimen/_8sdp"/>
+
+        <TextView
+            android:layout_width="0px"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:layout_weight="1"
+            android:text="R"
+            android:fontFamily="@font/poppins_regular"
+            android:textSize="@dimen/_8sdp"/>
+
+        <TextView
+            android:layout_width="0px"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:layout_weight="1"
+            android:text="W"
+            android:fontFamily="@font/poppins_regular"
+            android:textSize="@dimen/_8sdp"/>
+
+        <TextView
+            android:layout_width="0px"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:layout_weight="1"
+            android:text="ER"
+            android:fontFamily="@font/poppins_regular"
+            android:textSize="@dimen/_8sdp"/>
+
+    </LinearLayout>
+
+    <com.sp.force11.Utils.ExpandableHeightListView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="@color/blue_text_color"
+        android:dividerHeight="1px"
+        android:id="@+id/bowler"/>
+
+</LinearLayout>

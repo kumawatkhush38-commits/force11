@@ -1,0 +1,40 @@
+<resources>
+    <color name="colorPrimary">#4169E1</color>
+    <color name="colorPrimaryDark">#000D27</color>
+    <color name="colorAccent">#FCD516</color>
+    <color name="colorAccent_disabled">#99FCD516</color>
+    <color name="button_gradient1">#FCE516</color>
+    <color name="button_gradient2">#FCA016</color>
+    <color name="button_gradient222">#fcbf16</color>
+    <color name="image_border_color">#3369C0</color>
+    <color name="divider_color">#12408A</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="trans">#00ffffff</color>
+    <color name="line_up_color">#32DB4C</color>
+    <color name="transparent">#00000000</color>
+    <color name="font_color">#8F8F8F</color>
+    <color name="light_gray">#F0EEE5</color>
+    <color name="red">#000D27</color>
+    <color name="unannounced">#F44336</color>
+    <color name="GradientColorOne">#4169E1</color>
+    <color name="GradientColorTwo">#FCD516</color>
+    <color name="black_bg">#02153A</color>
+    <color name="blue_text_color">#81AAEC</color>
+    <color name="green_text_color">#76B17F</color>
+    <color name="border_color">#CCCCCC</color>
+    <color name="green_color">#02153A</color>
+    <color name="text_color_dark">#343434</color>
+    <color name="text_color">#545454</color>
+    <color name="light_text_color">#414141</color>
+    <color name="color_d_dark">#062455</color>
+    <color name="shadowColor">#94ffffff</color>
+    <color name="disable_color">#00ffffff</color>
+    <color name="myteam">#8012408A</color>
+    <color name="otherteam">#0012408A</color>
+    <color name="theme_color">#12408A</color>
+
+    //changes
+    <color name="light_green">#81AAEC</color>
+    <color name="green">#4169E1</color>
+</resources>

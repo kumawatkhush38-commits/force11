@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".Activity.ChooseTeamActivity">
+
+    <include layout="@layout/toolbar"/>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingBottom="@dimen/_62sdp"
+            android:clipToPadding="false"
+            android:id="@+id/teams"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_72sdp"
+            android:layout_alignParentBottom="true"
+            android:padding="@dimen/_20sdp">
+
+            <Button
+                android:layout_width="0px"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:textColor="@color/white"
+                android:fontFamily="@font/poppins_medium"
+                android:textSize="@dimen/_12sdp"
+                android:outlineSpotShadowColor="@color/shadowColor"
+                android:elevation="5dp"
+                android:backgroundTint="@color/theme_color"
+                android:background="@drawable/gradient_button_primary"
+                android:text="Create Team"
+                android:id="@+id/btnCreateTeam"
+                android:textAllCaps="false"/>
+
+            <TextView
+                android:layout_width="@dimen/_20sdp"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:layout_width="0px"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:textColor="@color/white"
+                android:fontFamily="@font/poppins_semibold"
+                android:outlineSpotShadowColor="@color/shadowColor"
+                android:elevation="5dp"
+                android:textSize="@dimen/_12sdp"
+                android:background="@drawable/gradient_button"
+                android:text="Join Contest"
+                android:id="@+id/btnJoin"
+                android:textAllCaps="false"/>
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</LinearLayout>

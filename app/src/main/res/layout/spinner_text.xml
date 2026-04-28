@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:fontFamily="@font/poppins_regular"
+    android:paddingVertical="@dimen/_8sdp"
+    android:paddingHorizontal="@dimen/_16sdp"
+    android:textSize="@dimen/_10sdp"
+    android:textColor="@color/black"
+    android:text="this will be the size of text"
+    android:id="@+id/spinnerText"
+    android:background="@color/light_green"
+    android:layout_height="wrap_content">
+
+</TextView>

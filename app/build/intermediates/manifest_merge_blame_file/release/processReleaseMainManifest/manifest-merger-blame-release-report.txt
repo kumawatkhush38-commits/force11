@@ -1,0 +1,1380 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.sp.force11"
+4    android:versionCode="1"
+5    android:versionName="1" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-feature
+11-->E:\Force11-development\app\src\main\AndroidManifest.xml:5:5-7:36
+12        android:name="android.hardware.camera"
+12-->E:\Force11-development\app\src\main\AndroidManifest.xml:6:9-47
+13        android:required="false" />
+13-->E:\Force11-development\app\src\main\AndroidManifest.xml:7:9-33
+14
+15    <supports-screens
+15-->E:\Force11-development\app\src\main\AndroidManifest.xml:9:5-14:39
+16        android:anyDensity="true"
+16-->E:\Force11-development\app\src\main\AndroidManifest.xml:10:9-34
+17        android:largeScreens="true"
+17-->E:\Force11-development\app\src\main\AndroidManifest.xml:11:9-36
+18        android:normalScreens="true"
+18-->E:\Force11-development\app\src\main\AndroidManifest.xml:12:9-37
+19        android:resizeable="false"
+19-->E:\Force11-development\app\src\main\AndroidManifest.xml:13:9-35
+20        android:smallScreens="true" />
+20-->E:\Force11-development\app\src\main\AndroidManifest.xml:14:9-36
+21
+22    <uses-permission android:name="android.permission.INTERNET" />
+22-->E:\Force11-development\app\src\main\AndroidManifest.xml:16:5-67
+22-->E:\Force11-development\app\src\main\AndroidManifest.xml:16:22-64
+23    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+23-->E:\Force11-development\app\src\main\AndroidManifest.xml:17:5-79
+23-->E:\Force11-development\app\src\main\AndroidManifest.xml:17:22-76
+24    <uses-permission android:name="android.permission.CAMERA" />
+24-->E:\Force11-development\app\src\main\AndroidManifest.xml:18:5-65
+24-->E:\Force11-development\app\src\main\AndroidManifest.xml:18:22-62
+25    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+25-->E:\Force11-development\app\src\main\AndroidManifest.xml:19:5-76
+25-->E:\Force11-development\app\src\main\AndroidManifest.xml:19:22-73
+26    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+26-->E:\Force11-development\app\src\main\AndroidManifest.xml:20:5-81
+26-->E:\Force11-development\app\src\main\AndroidManifest.xml:20:22-78
+27    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+27-->E:\Force11-development\app\src\main\AndroidManifest.xml:21:5-82
+27-->E:\Force11-development\app\src\main\AndroidManifest.xml:21:22-79
+28    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+28-->E:\Force11-development\app\src\main\AndroidManifest.xml:22:5-83
+28-->E:\Force11-development\app\src\main\AndroidManifest.xml:22:22-80
+29    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+29-->E:\Force11-development\app\src\main\AndroidManifest.xml:23:5-76
+29-->E:\Force11-development\app\src\main\AndroidManifest.xml:23:22-73
+30    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+30-->E:\Force11-development\app\src\main\AndroidManifest.xml:24:5-75
+30-->E:\Force11-development\app\src\main\AndroidManifest.xml:24:22-72
+31    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+31-->E:\Force11-development\app\src\main\AndroidManifest.xml:25:5-75
+31-->E:\Force11-development\app\src\main\AndroidManifest.xml:25:22-72
+32    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+32-->E:\Force11-development\app\src\main\AndroidManifest.xml:26:5-80
+32-->E:\Force11-development\app\src\main\AndroidManifest.xml:26:22-77
+33    <uses-permission android:name="android.permission.INSTALL_PACKAGES" />
+33-->E:\Force11-development\app\src\main\AndroidManifest.xml:27:5-29:47
+33-->E:\Force11-development\app\src\main\AndroidManifest.xml:28:9-59
+34
+35    <queries>
+35-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:11:5-22:15
+36        <intent>
+36-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:12:9-18:18
+37            <action android:name="android.intent.action.GET_CONTENT" />
+37-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:13:13-72
+37-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:13:21-69
+38
+39            <category android:name="android.intent.category.OPENABLE" />
+39-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:15:13-73
+39-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:15:23-70
+40
+41            <data android:mimeType="*/*" />
+41-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:17:13-44
+41-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:17:19-41
+42        </intent>
+43        <intent>
+43-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:19:9-21:18
+44            <action android:name="android.media.action.IMAGE_CAPTURE" />
+44-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:20:13-73
+44-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:20:21-70
+45        </intent>
+46        <intent>
+46-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:12:9-16:18
+47            <action android:name="android.intent.action.DIAL" />
+47-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:13:13-65
+47-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:13:21-62
+48
+49            <data android:scheme="tel" />
+49-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:17:13-44
+50        </intent>
+51        <intent>
+51-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:17:9-21:18
+52            <action android:name="android.intent.action.GET_CONTENT" />
+52-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:13:13-72
+52-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:13:21-69
+53
+54            <data android:mimeType="*/*" />
+54-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:17:13-44
+54-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:17:19-41
+55        </intent>
+56        <intent>
+56-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:22:9-26:18
+57            <action android:name="android.intent.action.GET_CONTENT" />
+57-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:13:13-72
+57-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:13:21-69
+58
+59            <data android:mimeType="image/*" />
+59-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:17:13-44
+59-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:17:19-41
+60        </intent>
+61        <intent>
+61-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:27:9-31:18
+62            <action android:name="android.intent.action.SENDTO" />
+62-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:28:13-67
+62-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:28:21-64
+63
+64            <data android:scheme="mailto" />
+64-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:17:13-44
+65        </intent>
+66        <intent>
+66-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:32:9-36:18
+67            <action android:name="android.intent.action.VIEW" />
+67-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:33:13-65
+67-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:33:21-62
+68
+69            <data android:scheme="https" />
+69-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:17:13-44
+70        </intent>
+71        <intent>
+71-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:11:9-17:18
+72            <action android:name="android.intent.action.VIEW" />
+72-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:33:13-65
+72-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:33:21-62
+73
+74            <data
+74-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:17:13-44
+75                android:mimeType="*/*"
+75-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:17:19-41
+76                android:scheme="*" />
+77        </intent>
+78        <intent>
+78-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:18:9-27:18
+79            <action android:name="android.intent.action.VIEW" />
+79-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:33:13-65
+79-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:33:21-62
+80
+81            <category android:name="android.intent.category.BROWSABLE" />
+81-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:39:17-78
+81-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:39:27-75
+82
+83            <data
+83-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:17:13-44
+84                android:host="pay"
+85                android:mimeType="*/*"
+85-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:17:19-41
+86                android:scheme="upi" />
+87        </intent>
+88        <intent>
+88-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:28:9-30:18
+89            <action android:name="android.intent.action.MAIN" />
+89-->E:\Force11-development\app\src\main\AndroidManifest.xml:291:17-69
+89-->E:\Force11-development\app\src\main\AndroidManifest.xml:291:25-66
+90        </intent>
+91        <intent>
+91-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:31:9-35:18
+92            <action android:name="android.intent.action.SEND" />
+92-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:32:13-65
+92-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:32:21-62
+93
+94            <data android:mimeType="*/*" />
+94-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:17:13-44
+94-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:17:19-41
+95        </intent>
+96        <intent>
+96-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:36:9-38:18
+97            <action android:name="rzp.device_token.share" />
+97-->E:\Force11-development\app\src\main\AndroidManifest.xml:315:17-65
+97-->E:\Force11-development\app\src\main\AndroidManifest.xml:315:25-62
+98        </intent>
+99    </queries>
+100
+101    <permission android:name="com.sp.force11.provider.READ" />
+101-->[com.github.mike14u:croperino:1.1.8] C:\Users\Win\.gradle\caches\8.8\transforms\6c626eae46cd339df1af1ab12ff37bd6\transformed\jetified-croperino-1.1.8\AndroidManifest.xml:11:5-65
+101-->[com.github.mike14u:croperino:1.1.8] C:\Users\Win\.gradle\caches\8.8\transforms\6c626eae46cd339df1af1ab12ff37bd6\transformed\jetified-croperino-1.1.8\AndroidManifest.xml:11:17-62
+102
+103    <uses-permission android:name="com.sp.force11.provider.READ" />
+103-->[com.github.mike14u:croperino:1.1.8] C:\Users\Win\.gradle\caches\8.8\transforms\6c626eae46cd339df1af1ab12ff37bd6\transformed\jetified-croperino-1.1.8\AndroidManifest.xml:13:5-70
+103-->[com.github.mike14u:croperino:1.1.8] C:\Users\Win\.gradle\caches\8.8\transforms\6c626eae46cd339df1af1ab12ff37bd6\transformed\jetified-croperino-1.1.8\AndroidManifest.xml:13:22-67
+104    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+104-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:23:5-77
+104-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:23:22-74
+105    <uses-permission android:name="android.permission.WAKE_LOCK" /> <!-- Required by older versions of Google Play services to create IID tokens -->
+105-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:24:5-68
+105-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:24:22-65
+106    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+106-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:26:5-82
+106-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:26:22-79
+107    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+107-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\873bfbac65224094d22449685f96c0b1\transformed\jetified-play-services-measurement-api-22.1.2\AndroidManifest.xml:25:5-79
+107-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\873bfbac65224094d22449685f96c0b1\transformed\jetified-play-services-measurement-api-22.1.2\AndroidManifest.xml:25:22-76
+108    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+108-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\873bfbac65224094d22449685f96c0b1\transformed\jetified-play-services-measurement-api-22.1.2\AndroidManifest.xml:26:5-88
+108-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\873bfbac65224094d22449685f96c0b1\transformed\jetified-play-services-measurement-api-22.1.2\AndroidManifest.xml:26:22-85
+109    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+109-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\873bfbac65224094d22449685f96c0b1\transformed\jetified-play-services-measurement-api-22.1.2\AndroidManifest.xml:27:5-82
+109-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\873bfbac65224094d22449685f96c0b1\transformed\jetified-play-services-measurement-api-22.1.2\AndroidManifest.xml:27:22-79
+110    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+110-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\6cb5c15ba27ee1969a5d9de31f1269fd\transformed\jetified-play-services-measurement-22.1.2\AndroidManifest.xml:26:5-110
+110-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\6cb5c15ba27ee1969a5d9de31f1269fd\transformed\jetified-play-services-measurement-22.1.2\AndroidManifest.xml:26:22-107
+111    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+111-->[com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\Win\.gradle\caches\8.8\transforms\e1f6ec9d7d7dfe30a9f6f5a45586ea4c\transformed\jetified-recaptcha-18.5.1\AndroidManifest.xml:9:5-98
+111-->[com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\Win\.gradle\caches\8.8\transforms\e1f6ec9d7d7dfe30a9f6f5a45586ea4c\transformed\jetified-recaptcha-18.5.1\AndroidManifest.xml:9:22-95
+112
+113    <uses-feature
+113-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\8cef70d4bca945e49030c739da4349b3\transformed\jetified-play-services-maps-17.0.0\AndroidManifest.xml:26:5-28:35
+114        android:glEsVersion="0x00020000"
+114-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\8cef70d4bca945e49030c739da4349b3\transformed\jetified-play-services-maps-17.0.0\AndroidManifest.xml:27:9-41
+115        android:required="true" />
+115-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\8cef70d4bca945e49030c739da4349b3\transformed\jetified-play-services-maps-17.0.0\AndroidManifest.xml:28:9-32
+116
+117    <permission
+117-->[androidx.core:core:1.13.1] C:\Users\Win\.gradle\caches\8.8\transforms\421fb844fb3b0f8f35651eefce817401\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+118        android:name="com.sp.force11.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+118-->[androidx.core:core:1.13.1] C:\Users\Win\.gradle\caches\8.8\transforms\421fb844fb3b0f8f35651eefce817401\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+119        android:protectionLevel="signature" />
+119-->[androidx.core:core:1.13.1] C:\Users\Win\.gradle\caches\8.8\transforms\421fb844fb3b0f8f35651eefce817401\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+120
+121    <uses-permission android:name="com.sp.force11.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" /> <!-- Normal permission, automatically granted on API 23+ -->
+121-->[androidx.core:core:1.13.1] C:\Users\Win\.gradle\caches\8.8\transforms\421fb844fb3b0f8f35651eefce817401\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+121-->[androidx.core:core:1.13.1] C:\Users\Win\.gradle\caches\8.8\transforms\421fb844fb3b0f8f35651eefce817401\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+122    <uses-permission android:name="android.permission.READ_BASIC_PHONE_STATE" />
+122-->[com.razorpay:core:1.0.10] C:\Users\Win\.gradle\caches\8.8\transforms\1309b70ca8539b607c33bdc7c4c6f6a4\transformed\jetified-core-1.0.10\AndroidManifest.xml:10:5-81
+122-->[com.razorpay:core:1.0.10] C:\Users\Win\.gradle\caches\8.8\transforms\1309b70ca8539b607c33bdc7c4c6f6a4\transformed\jetified-core-1.0.10\AndroidManifest.xml:10:22-78
+123
+124    <application
+124-->E:\Force11-development\app\src\main\AndroidManifest.xml:31:5-344:19
+125        android:name="com.sp.force11.Utils.GlobalVariables"
+125-->E:\Force11-development\app\src\main\AndroidManifest.xml:32:9-46
+126        android:allowBackup="true"
+126-->E:\Force11-development\app\src\main\AndroidManifest.xml:33:9-35
+127        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+127-->[androidx.core:core:1.13.1] C:\Users\Win\.gradle\caches\8.8\transforms\421fb844fb3b0f8f35651eefce817401\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+128        android:dataExtractionRules="@xml/data_extraction_rules"
+128-->E:\Force11-development\app\src\main\AndroidManifest.xml:34:9-65
+129        android:enableOnBackInvokedCallback="true"
+129-->E:\Force11-development\app\src\main\AndroidManifest.xml:38:9-51
+130        android:extractNativeLibs="false"
+131        android:fullBackupContent="@xml/backup_rules"
+131-->E:\Force11-development\app\src\main\AndroidManifest.xml:35:9-54
+132        android:icon="@mipmap/ic_launcher"
+132-->E:\Force11-development\app\src\main\AndroidManifest.xml:36:9-43
+133        android:installLocation="preferExternal"
+133-->E:\Force11-development\app\src\main\AndroidManifest.xml:37:9-49
+134        android:label="@string/app_name"
+134-->E:\Force11-development\app\src\main\AndroidManifest.xml:39:9-41
+135        android:largeHeap="true"
+135-->E:\Force11-development\app\src\main\AndroidManifest.xml:40:9-33
+136        android:networkSecurityConfig="@xml/network_security_config"
+136-->E:\Force11-development\app\src\main\AndroidManifest.xml:41:9-69
+137        android:requestLegacyExternalStorage="true"
+137-->E:\Force11-development\app\src\main\AndroidManifest.xml:42:9-52
+138        android:roundIcon="@mipmap/ic_launcher"
+138-->E:\Force11-development\app\src\main\AndroidManifest.xml:43:9-48
+139        android:supportsRtl="true"
+139-->E:\Force11-development\app\src\main\AndroidManifest.xml:44:9-35
+140        android:theme="@style/Theme.force11"
+140-->E:\Force11-development\app\src\main\AndroidManifest.xml:45:9-45
+141        android:usesCleartextTraffic="true" >
+141-->E:\Force11-development\app\src\main\AndroidManifest.xml:46:9-44
+142        <activity
+142-->E:\Force11-development\app\src\main\AndroidManifest.xml:48:9-53:62
+143            android:name="com.sp.force11.Activity.FragmentManagerActivity"
+143-->E:\Force11-development\app\src\main\AndroidManifest.xml:49:13-61
+144            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+144-->E:\Force11-development\app\src\main\AndroidManifest.xml:51:13-96
+145            android:exported="false"
+145-->E:\Force11-development\app\src\main\AndroidManifest.xml:50:13-37
+146            android:screenOrientation="portrait"
+146-->E:\Force11-development\app\src\main\AndroidManifest.xml:52:13-49
+147            android:windowSoftInputMode="stateAlwaysHidden" />
+147-->E:\Force11-development\app\src\main\AndroidManifest.xml:53:13-60
+148        <activity
+148-->E:\Force11-development\app\src\main\AndroidManifest.xml:56:9-58:40
+149            android:name="com.sp.force11.Activity.LevelsEarningActivity"
+149-->E:\Force11-development\app\src\main\AndroidManifest.xml:57:13-59
+150            android:exported="false" />
+150-->E:\Force11-development\app\src\main\AndroidManifest.xml:58:13-37
+151        <activity
+151-->E:\Force11-development\app\src\main\AndroidManifest.xml:59:9-61:40
+152            android:name="com.sp.force11.Activity.RequestAmoutActivity"
+152-->E:\Force11-development\app\src\main\AndroidManifest.xml:60:13-58
+153            android:exported="false" />
+153-->E:\Force11-development\app\src\main\AndroidManifest.xml:61:13-37
+154        <!--
+155            <activity
+156            android:name=".Activity.MoreActivity"
+157            android:exported="false" />
+158        -->
+159        <activity
+159-->E:\Force11-development\app\src\main\AndroidManifest.xml:65:9-70:63
+160            android:name="com.sp.force11.StaticPages.HowToPlayActivity"
+160-->E:\Force11-development\app\src\main\AndroidManifest.xml:66:13-58
+161            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+161-->E:\Force11-development\app\src\main\AndroidManifest.xml:67:13-96
+162            android:exported="false"
+162-->E:\Force11-development\app\src\main\AndroidManifest.xml:68:13-37
+163            android:screenOrientation="portrait"
+163-->E:\Force11-development\app\src\main\AndroidManifest.xml:69:13-49
+164            android:windowSoftInputMode="stateAlwaysHidden" />
+164-->E:\Force11-development\app\src\main\AndroidManifest.xml:70:13-60
+165        <activity
+165-->E:\Force11-development\app\src\main\AndroidManifest.xml:71:9-76:63
+166            android:name="com.sp.force11.StaticPages.FantasyPointsSystemActivity"
+166-->E:\Force11-development\app\src\main\AndroidManifest.xml:72:13-68
+167            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+167-->E:\Force11-development\app\src\main\AndroidManifest.xml:73:13-96
+168            android:exported="false"
+168-->E:\Force11-development\app\src\main\AndroidManifest.xml:74:13-37
+169            android:screenOrientation="portrait"
+169-->E:\Force11-development\app\src\main\AndroidManifest.xml:75:13-49
+170            android:windowSoftInputMode="stateAlwaysHidden" />
+170-->E:\Force11-development\app\src\main\AndroidManifest.xml:76:13-60
+171        <activity
+171-->E:\Force11-development\app\src\main\AndroidManifest.xml:77:9-82:63
+172            android:name="com.sp.force11.Activity.EditProfileActivity"
+172-->E:\Force11-development\app\src\main\AndroidManifest.xml:78:13-57
+173            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+173-->E:\Force11-development\app\src\main\AndroidManifest.xml:79:13-96
+174            android:exported="false"
+174-->E:\Force11-development\app\src\main\AndroidManifest.xml:80:13-37
+175            android:screenOrientation="portrait"
+175-->E:\Force11-development\app\src\main\AndroidManifest.xml:81:13-49
+176            android:windowSoftInputMode="stateAlwaysHidden" />
+176-->E:\Force11-development\app\src\main\AndroidManifest.xml:82:13-60
+177        <activity
+177-->E:\Force11-development\app\src\main\AndroidManifest.xml:83:9-88:63
+178            android:name="com.sp.force11.Activity.OverFantasy.PreviewQuestionActivity"
+178-->E:\Force11-development\app\src\main\AndroidManifest.xml:84:13-73
+179            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+179-->E:\Force11-development\app\src\main\AndroidManifest.xml:85:13-96
+180            android:exported="false"
+180-->E:\Force11-development\app\src\main\AndroidManifest.xml:86:13-37
+181            android:screenOrientation="portrait"
+181-->E:\Force11-development\app\src\main\AndroidManifest.xml:87:13-49
+182            android:windowSoftInputMode="stateAlwaysHidden" />
+182-->E:\Force11-development\app\src\main\AndroidManifest.xml:88:13-60
+183        <activity
+183-->E:\Force11-development\app\src\main\AndroidManifest.xml:89:9-94:63
+184            android:name="com.sp.force11.StaticPages.AboutUsActivity"
+184-->E:\Force11-development\app\src\main\AndroidManifest.xml:90:13-56
+185            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+185-->E:\Force11-development\app\src\main\AndroidManifest.xml:91:13-96
+186            android:exported="false"
+186-->E:\Force11-development\app\src\main\AndroidManifest.xml:92:13-37
+187            android:screenOrientation="portrait"
+187-->E:\Force11-development\app\src\main\AndroidManifest.xml:93:13-49
+188            android:windowSoftInputMode="stateAlwaysHidden" />
+188-->E:\Force11-development\app\src\main\AndroidManifest.xml:94:13-60
+189        <activity
+189-->E:\Force11-development\app\src\main\AndroidManifest.xml:95:9-100:63
+190            android:name="com.sp.force11.StaticPages.PrivacyPolicyActivity"
+190-->E:\Force11-development\app\src\main\AndroidManifest.xml:96:13-62
+191            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+191-->E:\Force11-development\app\src\main\AndroidManifest.xml:97:13-96
+192            android:exported="false"
+192-->E:\Force11-development\app\src\main\AndroidManifest.xml:98:13-37
+193            android:screenOrientation="portrait"
+193-->E:\Force11-development\app\src\main\AndroidManifest.xml:99:13-49
+194            android:windowSoftInputMode="stateAlwaysHidden" />
+194-->E:\Force11-development\app\src\main\AndroidManifest.xml:100:13-60
+195        <activity
+195-->E:\Force11-development\app\src\main\AndroidManifest.xml:101:9-106:63
+196            android:name="com.sp.force11.StaticPages.SettingsActivity"
+196-->E:\Force11-development\app\src\main\AndroidManifest.xml:102:13-57
+197            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+197-->E:\Force11-development\app\src\main\AndroidManifest.xml:103:13-96
+198            android:exported="false"
+198-->E:\Force11-development\app\src\main\AndroidManifest.xml:104:13-37
+199            android:screenOrientation="portrait"
+199-->E:\Force11-development\app\src\main\AndroidManifest.xml:105:13-49
+200            android:windowSoftInputMode="stateAlwaysHidden" />
+200-->E:\Force11-development\app\src\main\AndroidManifest.xml:106:13-60
+201        <activity
+201-->E:\Force11-development\app\src\main\AndroidManifest.xml:107:9-112:63
+202            android:name="com.sp.force11.StaticPages.HelpSupportActivity"
+202-->E:\Force11-development\app\src\main\AndroidManifest.xml:108:13-60
+203            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+203-->E:\Force11-development\app\src\main\AndroidManifest.xml:109:13-96
+204            android:exported="false"
+204-->E:\Force11-development\app\src\main\AndroidManifest.xml:110:13-37
+205            android:screenOrientation="portrait"
+205-->E:\Force11-development\app\src\main\AndroidManifest.xml:111:13-49
+206            android:windowSoftInputMode="stateAlwaysHidden" />
+206-->E:\Force11-development\app\src\main\AndroidManifest.xml:112:13-60
+207        <activity
+207-->E:\Force11-development\app\src\main\AndroidManifest.xml:113:9-118:63
+208            android:name="com.sp.force11.StaticPages.TermsConditionActivity"
+208-->E:\Force11-development\app\src\main\AndroidManifest.xml:114:13-63
+209            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+209-->E:\Force11-development\app\src\main\AndroidManifest.xml:115:13-96
+210            android:exported="false"
+210-->E:\Force11-development\app\src\main\AndroidManifest.xml:116:13-37
+211            android:screenOrientation="portrait"
+211-->E:\Force11-development\app\src\main\AndroidManifest.xml:117:13-49
+212            android:windowSoftInputMode="stateAlwaysHidden" />
+212-->E:\Force11-development\app\src\main\AndroidManifest.xml:118:13-60
+213        <activity
+213-->E:\Force11-development\app\src\main\AndroidManifest.xml:119:9-124:63
+214            android:name="com.sp.force11.Activity.NotificationActivity"
+214-->E:\Force11-development\app\src\main\AndroidManifest.xml:120:13-58
+215            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+215-->E:\Force11-development\app\src\main\AndroidManifest.xml:121:13-96
+216            android:exported="false"
+216-->E:\Force11-development\app\src\main\AndroidManifest.xml:122:13-37
+217            android:screenOrientation="portrait"
+217-->E:\Force11-development\app\src\main\AndroidManifest.xml:123:13-49
+218            android:windowSoftInputMode="stateAlwaysHidden" />
+218-->E:\Force11-development\app\src\main\AndroidManifest.xml:124:13-60
+219        <activity
+219-->E:\Force11-development\app\src\main\AndroidManifest.xml:125:9-130:63
+220            android:name="com.sp.force11.Activity.OverFantasy.LiveChallengeOverDetailsActivity"
+220-->E:\Force11-development\app\src\main\AndroidManifest.xml:126:13-82
+221            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+221-->E:\Force11-development\app\src\main\AndroidManifest.xml:127:13-96
+222            android:exported="false"
+222-->E:\Force11-development\app\src\main\AndroidManifest.xml:128:13-37
+223            android:screenOrientation="portrait"
+223-->E:\Force11-development\app\src\main\AndroidManifest.xml:129:13-49
+224            android:windowSoftInputMode="stateAlwaysHidden" />
+224-->E:\Force11-development\app\src\main\AndroidManifest.xml:130:13-60
+225        <activity
+225-->E:\Force11-development\app\src\main\AndroidManifest.xml:131:9-136:63
+226            android:name="com.sp.force11.Activity.OverFantasy.OverLiveChallengesActivity"
+226-->E:\Force11-development\app\src\main\AndroidManifest.xml:132:13-76
+227            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+227-->E:\Force11-development\app\src\main\AndroidManifest.xml:133:13-96
+228            android:exported="false"
+228-->E:\Force11-development\app\src\main\AndroidManifest.xml:134:13-37
+229            android:screenOrientation="portrait"
+229-->E:\Force11-development\app\src\main\AndroidManifest.xml:135:13-49
+230            android:windowSoftInputMode="stateAlwaysHidden" />
+230-->E:\Force11-development\app\src\main\AndroidManifest.xml:136:13-60
+231        <activity
+231-->E:\Force11-development\app\src\main\AndroidManifest.xml:137:9-142:63
+232            android:name="com.sp.force11.Activity.OverFantasy.ChallengeOversDetailsActivity"
+232-->E:\Force11-development\app\src\main\AndroidManifest.xml:138:13-79
+233            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+233-->E:\Force11-development\app\src\main\AndroidManifest.xml:139:13-96
+234            android:exported="false"
+234-->E:\Force11-development\app\src\main\AndroidManifest.xml:140:13-37
+235            android:screenOrientation="portrait"
+235-->E:\Force11-development\app\src\main\AndroidManifest.xml:141:13-49
+236            android:windowSoftInputMode="stateAlwaysHidden" />
+236-->E:\Force11-development\app\src\main\AndroidManifest.xml:142:13-60
+237        <activity
+237-->E:\Force11-development\app\src\main\AndroidManifest.xml:143:9-148:63
+238            android:name="com.sp.force11.Activity.OverFantasy.StarsActivity"
+238-->E:\Force11-development\app\src\main\AndroidManifest.xml:144:13-63
+239            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+239-->E:\Force11-development\app\src\main\AndroidManifest.xml:145:13-96
+240            android:exported="false"
+240-->E:\Force11-development\app\src\main\AndroidManifest.xml:146:13-37
+241            android:screenOrientation="portrait"
+241-->E:\Force11-development\app\src\main\AndroidManifest.xml:147:13-49
+242            android:windowSoftInputMode="stateAlwaysHidden" />
+242-->E:\Force11-development\app\src\main\AndroidManifest.xml:148:13-60
+243        <activity
+243-->E:\Force11-development\app\src\main\AndroidManifest.xml:149:9-154:63
+244            android:name="com.sp.force11.Activity.OverFantasy.CreateOversTeamActivity"
+244-->E:\Force11-development\app\src\main\AndroidManifest.xml:150:13-73
+245            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+245-->E:\Force11-development\app\src\main\AndroidManifest.xml:151:13-96
+246            android:exported="false"
+246-->E:\Force11-development\app\src\main\AndroidManifest.xml:152:13-37
+247            android:screenOrientation="portrait"
+247-->E:\Force11-development\app\src\main\AndroidManifest.xml:153:13-49
+248            android:windowSoftInputMode="stateAlwaysHidden" />
+248-->E:\Force11-development\app\src\main\AndroidManifest.xml:154:13-60
+249        <activity
+249-->E:\Force11-development\app\src\main\AndroidManifest.xml:155:9-160:63
+250            android:name="com.sp.force11.Activity.OverFantasy.OverChallengesActivity"
+250-->E:\Force11-development\app\src\main\AndroidManifest.xml:156:13-72
+251            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+251-->E:\Force11-development\app\src\main\AndroidManifest.xml:157:13-96
+252            android:exported="false"
+252-->E:\Force11-development\app\src\main\AndroidManifest.xml:158:13-37
+253            android:screenOrientation="portrait"
+253-->E:\Force11-development\app\src\main\AndroidManifest.xml:159:13-49
+254            android:windowSoftInputMode="stateAlwaysHidden" />
+254-->E:\Force11-development\app\src\main\AndroidManifest.xml:160:13-60
+255        <activity
+255-->E:\Force11-development\app\src\main\AndroidManifest.xml:161:9-166:63
+256            android:name="com.sp.force11.Activity.OverFantasy.OversActivity"
+256-->E:\Force11-development\app\src\main\AndroidManifest.xml:162:13-63
+257            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+257-->E:\Force11-development\app\src\main\AndroidManifest.xml:163:13-96
+258            android:exported="false"
+258-->E:\Force11-development\app\src\main\AndroidManifest.xml:164:13-37
+259            android:screenOrientation="portrait"
+259-->E:\Force11-development\app\src\main\AndroidManifest.xml:165:13-49
+260            android:windowSoftInputMode="stateAlwaysHidden" />
+260-->E:\Force11-development\app\src\main\AndroidManifest.xml:166:13-60
+261        <activity
+261-->E:\Force11-development\app\src\main\AndroidManifest.xml:167:9-172:63
+262            android:name="com.sp.force11.Activity.LiveChallengeDetailsActivity"
+262-->E:\Force11-development\app\src\main\AndroidManifest.xml:168:13-66
+263            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+263-->E:\Force11-development\app\src\main\AndroidManifest.xml:169:13-96
+264            android:exported="false"
+264-->E:\Force11-development\app\src\main\AndroidManifest.xml:170:13-37
+265            android:screenOrientation="portrait"
+265-->E:\Force11-development\app\src\main\AndroidManifest.xml:171:13-49
+266            android:windowSoftInputMode="stateAlwaysHidden" />
+266-->E:\Force11-development\app\src\main\AndroidManifest.xml:172:13-60
+267        <activity
+267-->E:\Force11-development\app\src\main\AndroidManifest.xml:173:9-178:63
+268            android:name="com.sp.force11.Activity.WinnersActivity"
+268-->E:\Force11-development\app\src\main\AndroidManifest.xml:174:13-53
+269            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+269-->E:\Force11-development\app\src\main\AndroidManifest.xml:175:13-96
+270            android:exported="false"
+270-->E:\Force11-development\app\src\main\AndroidManifest.xml:176:13-37
+271            android:screenOrientation="portrait"
+271-->E:\Force11-development\app\src\main\AndroidManifest.xml:177:13-49
+272            android:windowSoftInputMode="stateAlwaysHidden" />
+272-->E:\Force11-development\app\src\main\AndroidManifest.xml:178:13-60
+273        <activity
+273-->E:\Force11-development\app\src\main\AndroidManifest.xml:179:9-184:63
+274            android:name="com.sp.force11.Activity.KYCActivity"
+274-->E:\Force11-development\app\src\main\AndroidManifest.xml:180:13-49
+275            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+275-->E:\Force11-development\app\src\main\AndroidManifest.xml:181:13-96
+276            android:exported="false"
+276-->E:\Force11-development\app\src\main\AndroidManifest.xml:182:13-37
+277            android:screenOrientation="portrait"
+277-->E:\Force11-development\app\src\main\AndroidManifest.xml:183:13-49
+278            android:windowSoftInputMode="stateAlwaysHidden" />
+278-->E:\Force11-development\app\src\main\AndroidManifest.xml:184:13-60
+279        <activity
+279-->E:\Force11-development\app\src\main\AndroidManifest.xml:185:9-187:40
+280            android:name="com.sp.force11.Activity.TransactionHistoryActivity"
+280-->E:\Force11-development\app\src\main\AndroidManifest.xml:186:13-64
+281            android:exported="false" />
+281-->E:\Force11-development\app\src\main\AndroidManifest.xml:187:13-37
+282        <activity
+282-->E:\Force11-development\app\src\main\AndroidManifest.xml:188:9-193:63
+283            android:name="com.sp.force11.Activity.WithdrawActivity"
+283-->E:\Force11-development\app\src\main\AndroidManifest.xml:189:13-54
+284            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+284-->E:\Force11-development\app\src\main\AndroidManifest.xml:190:13-96
+285            android:exported="false"
+285-->E:\Force11-development\app\src\main\AndroidManifest.xml:191:13-37
+286            android:screenOrientation="portrait"
+286-->E:\Force11-development\app\src\main\AndroidManifest.xml:192:13-49
+287            android:windowSoftInputMode="stateAlwaysHidden" />
+287-->E:\Force11-development\app\src\main\AndroidManifest.xml:193:13-60
+288        <activity
+288-->E:\Force11-development\app\src\main\AndroidManifest.xml:194:9-199:63
+289            android:name="com.sp.force11.Activity.WalletActivity"
+289-->E:\Force11-development\app\src\main\AndroidManifest.xml:195:13-52
+290            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+290-->E:\Force11-development\app\src\main\AndroidManifest.xml:196:13-96
+291            android:exported="false"
+291-->E:\Force11-development\app\src\main\AndroidManifest.xml:197:13-37
+292            android:screenOrientation="portrait"
+292-->E:\Force11-development\app\src\main\AndroidManifest.xml:198:13-49
+293            android:windowSoftInputMode="stateAlwaysHidden" />
+293-->E:\Force11-development\app\src\main\AndroidManifest.xml:199:13-60
+294        <activity
+294-->E:\Force11-development\app\src\main\AndroidManifest.xml:200:9-205:63
+295            android:name="com.sp.force11.Activity.LiveChallengesActivity"
+295-->E:\Force11-development\app\src\main\AndroidManifest.xml:201:13-60
+296            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+296-->E:\Force11-development\app\src\main\AndroidManifest.xml:202:13-96
+297            android:exported="false"
+297-->E:\Force11-development\app\src\main\AndroidManifest.xml:203:13-37
+298            android:screenOrientation="portrait"
+298-->E:\Force11-development\app\src\main\AndroidManifest.xml:204:13-49
+299            android:windowSoftInputMode="stateAlwaysHidden" />
+299-->E:\Force11-development\app\src\main\AndroidManifest.xml:205:13-60
+300        <!--
+301            <activity
+302            android:name=".Activity.MyMatchesActivity"
+303            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+304            android:exported="false"
+305            android:screenOrientation="portrait"
+306            android:windowSoftInputMode="stateAlwaysHidden" />
+307        -->
+308        <activity
+308-->E:\Force11-development\app\src\main\AndroidManifest.xml:212:9-217:63
+309            android:name="com.sp.force11.Activity.ReferEarnActivity"
+309-->E:\Force11-development\app\src\main\AndroidManifest.xml:213:13-55
+310            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+310-->E:\Force11-development\app\src\main\AndroidManifest.xml:214:13-96
+311            android:exported="false"
+311-->E:\Force11-development\app\src\main\AndroidManifest.xml:215:13-37
+312            android:screenOrientation="portrait"
+312-->E:\Force11-development\app\src\main\AndroidManifest.xml:216:13-49
+313            android:windowSoftInputMode="stateAlwaysHidden" />
+313-->E:\Force11-development\app\src\main\AndroidManifest.xml:217:13-60
+314        <activity
+314-->E:\Force11-development\app\src\main\AndroidManifest.xml:218:9-223:63
+315            android:name="com.sp.force11.Activity.ChallengeDetailsActivity"
+315-->E:\Force11-development\app\src\main\AndroidManifest.xml:219:13-62
+316            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+316-->E:\Force11-development\app\src\main\AndroidManifest.xml:220:13-96
+317            android:exported="false"
+317-->E:\Force11-development\app\src\main\AndroidManifest.xml:221:13-37
+318            android:screenOrientation="portrait"
+318-->E:\Force11-development\app\src\main\AndroidManifest.xml:222:13-49
+319            android:windowSoftInputMode="stateAlwaysHidden" />
+319-->E:\Force11-development\app\src\main\AndroidManifest.xml:223:13-60
+320        <activity
+320-->E:\Force11-development\app\src\main\AndroidManifest.xml:224:9-229:63
+321            android:name="com.sp.force11.Activity.ChooseTeamActivity"
+321-->E:\Force11-development\app\src\main\AndroidManifest.xml:225:13-56
+322            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+322-->E:\Force11-development\app\src\main\AndroidManifest.xml:226:13-96
+323            android:exported="false"
+323-->E:\Force11-development\app\src\main\AndroidManifest.xml:227:13-37
+324            android:screenOrientation="portrait"
+324-->E:\Force11-development\app\src\main\AndroidManifest.xml:228:13-49
+325            android:windowSoftInputMode="stateAlwaysHidden" />
+325-->E:\Force11-development\app\src\main\AndroidManifest.xml:229:13-60
+326        <activity
+326-->E:\Force11-development\app\src\main\AndroidManifest.xml:230:9-235:63
+327            android:name="com.sp.force11.Activity.PreviewActivity"
+327-->E:\Force11-development\app\src\main\AndroidManifest.xml:231:13-53
+328            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+328-->E:\Force11-development\app\src\main\AndroidManifest.xml:232:13-96
+329            android:exported="false"
+329-->E:\Force11-development\app\src\main\AndroidManifest.xml:233:13-37
+330            android:screenOrientation="portrait"
+330-->E:\Force11-development\app\src\main\AndroidManifest.xml:234:13-49
+331            android:windowSoftInputMode="stateAlwaysHidden" />
+331-->E:\Force11-development\app\src\main\AndroidManifest.xml:235:13-60
+332        <activity
+332-->E:\Force11-development\app\src\main\AndroidManifest.xml:236:9-241:63
+333            android:name="com.sp.force11.Activity.PLayerDetailsActivity"
+333-->E:\Force11-development\app\src\main\AndroidManifest.xml:237:13-59
+334            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+334-->E:\Force11-development\app\src\main\AndroidManifest.xml:238:13-96
+335            android:exported="false"
+335-->E:\Force11-development\app\src\main\AndroidManifest.xml:239:13-37
+336            android:screenOrientation="portrait"
+336-->E:\Force11-development\app\src\main\AndroidManifest.xml:240:13-49
+337            android:windowSoftInputMode="stateAlwaysHidden" />
+337-->E:\Force11-development\app\src\main\AndroidManifest.xml:241:13-60
+338        <activity
+338-->E:\Force11-development\app\src\main\AndroidManifest.xml:242:9-247:63
+339            android:name="com.sp.force11.Activity.CaptainActivity"
+339-->E:\Force11-development\app\src\main\AndroidManifest.xml:243:13-53
+340            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+340-->E:\Force11-development\app\src\main\AndroidManifest.xml:244:13-96
+341            android:exported="false"
+341-->E:\Force11-development\app\src\main\AndroidManifest.xml:245:13-37
+342            android:screenOrientation="portrait"
+342-->E:\Force11-development\app\src\main\AndroidManifest.xml:246:13-49
+343            android:windowSoftInputMode="stateAlwaysHidden" />
+343-->E:\Force11-development\app\src\main\AndroidManifest.xml:247:13-60
+344        <activity
+344-->E:\Force11-development\app\src\main\AndroidManifest.xml:248:9-253:63
+345            android:name="com.sp.force11.Activity.CreateTeamActivity"
+345-->E:\Force11-development\app\src\main\AndroidManifest.xml:249:13-56
+346            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+346-->E:\Force11-development\app\src\main\AndroidManifest.xml:250:13-96
+347            android:exported="false"
+347-->E:\Force11-development\app\src\main\AndroidManifest.xml:251:13-37
+348            android:screenOrientation="portrait"
+348-->E:\Force11-development\app\src\main\AndroidManifest.xml:252:13-49
+349            android:windowSoftInputMode="stateAlwaysHidden" />
+349-->E:\Force11-development\app\src\main\AndroidManifest.xml:253:13-60
+350        <activity
+350-->E:\Force11-development\app\src\main\AndroidManifest.xml:254:9-259:63
+351            android:name="com.sp.force11.Activity.ChallengesActivity"
+351-->E:\Force11-development\app\src\main\AndroidManifest.xml:255:13-56
+352            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+352-->E:\Force11-development\app\src\main\AndroidManifest.xml:256:13-96
+353            android:exported="false"
+353-->E:\Force11-development\app\src\main\AndroidManifest.xml:257:13-37
+354            android:screenOrientation="portrait"
+354-->E:\Force11-development\app\src\main\AndroidManifest.xml:258:13-49
+355            android:windowSoftInputMode="stateAlwaysHidden" />
+355-->E:\Force11-development\app\src\main\AndroidManifest.xml:259:13-60
+356        <activity
+356-->E:\Force11-development\app\src\main\AndroidManifest.xml:260:9-265:63
+357            android:name="com.sp.force11.Activity.UserFirstDetailsActivity"
+357-->E:\Force11-development\app\src\main\AndroidManifest.xml:261:13-62
+358            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+358-->E:\Force11-development\app\src\main\AndroidManifest.xml:262:13-96
+359            android:exported="false"
+359-->E:\Force11-development\app\src\main\AndroidManifest.xml:263:13-37
+360            android:screenOrientation="portrait"
+360-->E:\Force11-development\app\src\main\AndroidManifest.xml:264:13-49
+361            android:windowSoftInputMode="stateAlwaysHidden" />
+361-->E:\Force11-development\app\src\main\AndroidManifest.xml:265:13-60
+362        <!--
+363            <activity
+364            android:name=".Activity.HomeActivity"
+365            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+366            android:exported="false"
+367            android:screenOrientation="portrait"
+368            android:windowSoftInputMode="stateAlwaysHidden" />
+369        -->
+370        <activity
+370-->E:\Force11-development\app\src\main\AndroidManifest.xml:272:9-277:63
+371            android:name="com.sp.force11.Activity.OTPActivity"
+371-->E:\Force11-development\app\src\main\AndroidManifest.xml:273:13-49
+372            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+372-->E:\Force11-development\app\src\main\AndroidManifest.xml:274:13-96
+373            android:exported="false"
+373-->E:\Force11-development\app\src\main\AndroidManifest.xml:275:13-37
+374            android:screenOrientation="portrait"
+374-->E:\Force11-development\app\src\main\AndroidManifest.xml:276:13-49
+375            android:windowSoftInputMode="stateAlwaysHidden" />
+375-->E:\Force11-development\app\src\main\AndroidManifest.xml:277:13-60
+376        <activity
+376-->E:\Force11-development\app\src\main\AndroidManifest.xml:278:9-283:63
+377            android:name="com.sp.force11.Activity.LoginActivity"
+377-->E:\Force11-development\app\src\main\AndroidManifest.xml:279:13-51
+378            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+378-->E:\Force11-development\app\src\main\AndroidManifest.xml:280:13-96
+379            android:exported="false"
+379-->E:\Force11-development\app\src\main\AndroidManifest.xml:281:13-37
+380            android:screenOrientation="portrait"
+380-->E:\Force11-development\app\src\main\AndroidManifest.xml:282:13-49
+381            android:windowSoftInputMode="stateAlwaysHidden" />
+381-->E:\Force11-development\app\src\main\AndroidManifest.xml:283:13-60
+382        <activity
+382-->E:\Force11-development\app\src\main\AndroidManifest.xml:284:9-295:20
+383            android:name="com.sp.force11.Activity.MainActivity"
+383-->E:\Force11-development\app\src\main\AndroidManifest.xml:285:13-50
+384            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+384-->E:\Force11-development\app\src\main\AndroidManifest.xml:286:13-96
+385            android:exported="true"
+385-->E:\Force11-development\app\src\main\AndroidManifest.xml:287:13-36
+386            android:screenOrientation="portrait"
+386-->E:\Force11-development\app\src\main\AndroidManifest.xml:288:13-49
+387            android:windowSoftInputMode="stateAlwaysHidden" >
+387-->E:\Force11-development\app\src\main\AndroidManifest.xml:289:13-60
+388            <intent-filter>
+388-->E:\Force11-development\app\src\main\AndroidManifest.xml:290:13-294:29
+389                <action android:name="android.intent.action.MAIN" />
+389-->E:\Force11-development\app\src\main\AndroidManifest.xml:291:17-69
+389-->E:\Force11-development\app\src\main\AndroidManifest.xml:291:25-66
+390
+391                <category android:name="android.intent.category.LAUNCHER" />
+391-->E:\Force11-development\app\src\main\AndroidManifest.xml:293:17-77
+391-->E:\Force11-development\app\src\main\AndroidManifest.xml:293:27-74
+392            </intent-filter>
+393        </activity>
+394        <activity
+394-->E:\Force11-development\app\src\main\AndroidManifest.xml:296:9-301:59
+395            android:name="com.canhub.cropper.CropImageActivity"
+395-->E:\Force11-development\app\src\main\AndroidManifest.xml:297:13-64
+396            android:configChanges="density|orientation"
+396-->E:\Force11-development\app\src\main\AndroidManifest.xml:298:13-56
+397            android:exported="false"
+397-->E:\Force11-development\app\src\main\AndroidManifest.xml:299:13-37
+398            android:screenOrientation="portrait"
+398-->E:\Force11-development\app\src\main\AndroidManifest.xml:300:13-49
+399            android:theme="@style/Base.Theme.AppCompat" />
+399-->E:\Force11-development\app\src\main\AndroidManifest.xml:301:13-56
+400        <activity
+400-->E:\Force11-development\app\src\main\AndroidManifest.xml:302:9-66
+401            android:name="com.razorpay.CheckoutActivity"
+401-->E:\Force11-development\app\src\main\AndroidManifest.xml:302:19-63
+402            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+402-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:44:13-83
+403            android:exported="false"
+403-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:45:13-37
+404            android:theme="@style/CheckoutTheme" >
+404-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:46:13-49
+405            <intent-filter>
+405-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:47:13-49:29
+406                <action android:name="android.intent.action.MAIN" />
+406-->E:\Force11-development\app\src\main\AndroidManifest.xml:291:17-69
+406-->E:\Force11-development\app\src\main\AndroidManifest.xml:291:25-66
+407            </intent-filter>
+408        </activity>
+409
+410        <meta-data
+410-->E:\Force11-development\app\src\main\AndroidManifest.xml:304:9-306:49
+411            android:name="com.google.firebase.messaging.default_notification_icon"
+411-->E:\Force11-development\app\src\main\AndroidManifest.xml:305:13-83
+412            android:resource="@drawable/logo" />
+412-->E:\Force11-development\app\src\main\AndroidManifest.xml:306:13-46
+413        <meta-data
+413-->E:\Force11-development\app\src\main\AndroidManifest.xml:307:9-309:54
+414            android:name="com.google.firebase.messaging.default_notification_color"
+414-->E:\Force11-development\app\src\main\AndroidManifest.xml:308:13-84
+415            android:resource="@color/colorPrimary" />
+415-->E:\Force11-development\app\src\main\AndroidManifest.xml:309:13-51
+416
+417        <receiver
+417-->E:\Force11-development\app\src\main\AndroidManifest.xml:311:9-317:20
+418            android:name="com.razorpay.RzpTokenReceiver"
+418-->E:\Force11-development\app\src\main\AndroidManifest.xml:312:13-57
+419            android:exported="true" >
+419-->E:\Force11-development\app\src\main\AndroidManifest.xml:313:13-36
+420            <intent-filter>
+420-->E:\Force11-development\app\src\main\AndroidManifest.xml:314:13-316:29
+421                <action android:name="rzp.device_token.share" />
+421-->E:\Force11-development\app\src\main\AndroidManifest.xml:315:17-65
+421-->E:\Force11-development\app\src\main\AndroidManifest.xml:315:25-62
+422            </intent-filter>
+423        </receiver>
+424
+425        <meta-data
+425-->E:\Force11-development\app\src\main\AndroidManifest.xml:319:9-321:55
+426            android:name="com.razorpay.ApiKey"
+426-->E:\Force11-development\app\src\main\AndroidManifest.xml:320:13-47
+427            android:value="rzp_live_ivYxf3Jfi4r6On" />
+427-->E:\Force11-development\app\src\main\AndroidManifest.xml:321:13-52
+428        <!--
+429 <meta-data
+430            android:name="com.razorpay.ApiKey"
+431            android:value="rzp_live_O132Kc36sIYE3I" />
+432        -->
+433        <provider
+434            android:name="androidx.core.content.FileProvider"
+434-->E:\Force11-development\app\src\main\AndroidManifest.xml:328:13-62
+435            android:authorities="com.sp.force11.provider"
+435-->E:\Force11-development\app\src\main\AndroidManifest.xml:329:13-60
+436            android:exported="false"
+436-->E:\Force11-development\app\src\main\AndroidManifest.xml:330:13-37
+437            android:grantUriPermissions="true"
+437-->E:\Force11-development\app\src\main\AndroidManifest.xml:331:13-47
+438            android:readPermission="com.sp.force11.provider.READ" >
+438-->[com.github.mike14u:croperino:1.1.8] C:\Users\Win\.gradle\caches\8.8\transforms\6c626eae46cd339df1af1ab12ff37bd6\transformed\jetified-croperino-1.1.8\AndroidManifest.xml:29:13-68
+439            <meta-data
+439-->E:\Force11-development\app\src\main\AndroidManifest.xml:332:13-334:58
+440                android:name="android.support.FILE_PROVIDER_PATHS"
+440-->E:\Force11-development\app\src\main\AndroidManifest.xml:333:17-67
+441                android:resource="@xml/provider_paths" />
+441-->E:\Force11-development\app\src\main\AndroidManifest.xml:334:17-55
+442        </provider>
+443
+444        <service
+444-->E:\Force11-development\app\src\main\AndroidManifest.xml:337:9-343:19
+445            android:name="com.sp.force11.Firebase.MyFirebaseMessagingService"
+445-->E:\Force11-development\app\src\main\AndroidManifest.xml:338:13-64
+446            android:exported="false" >
+446-->E:\Force11-development\app\src\main\AndroidManifest.xml:339:13-37
+447            <intent-filter>
+447-->E:\Force11-development\app\src\main\AndroidManifest.xml:340:13-342:29
+448                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+448-->E:\Force11-development\app\src\main\AndroidManifest.xml:341:17-78
+448-->E:\Force11-development\app\src\main\AndroidManifest.xml:341:25-75
+449            </intent-filter>
+450        </service>
+451
+452        <provider
+452-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:25:9-33:20
+453            android:name="com.canhub.cropper.CropFileProvider"
+453-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:26:13-63
+454            android:authorities="com.sp.force11.cropper.fileprovider"
+454-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:27:13-72
+455            android:exported="false"
+455-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:28:13-37
+456            android:grantUriPermissions="true" >
+456-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:29:13-47
+457            <meta-data
+457-->E:\Force11-development\app\src\main\AndroidManifest.xml:332:13-334:58
+458                android:name="android.support.FILE_PROVIDER_PATHS"
+458-->E:\Force11-development\app\src\main\AndroidManifest.xml:333:17-67
+459                android:resource="@xml/library_file_paths" />
+459-->E:\Force11-development\app\src\main\AndroidManifest.xml:334:17-55
+460        </provider>
+461
+462        <activity
+462-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:40:9-44:66
+463            android:name="im.crisp.client.ChatActivity"
+463-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:41:13-56
+464            android:configChanges="orientation|screenSize"
+464-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:42:13-59
+465            android:launchMode="singleTop"
+465-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:43:13-43
+466            android:theme="@style/CrispTheme.NoActionBar.Blue" />
+466-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:44:13-63
+467        <activity
+467-->[com.github.mike14u:croperino:1.1.8] C:\Users\Win\.gradle\caches\8.8\transforms\6c626eae46cd339df1af1ab12ff37bd6\transformed\jetified-croperino-1.1.8\AndroidManifest.xml:18:9-22:52
+468            android:name="com.mikelau.croperino.CropImage"
+468-->[com.github.mike14u:croperino:1.1.8] C:\Users\Win\.gradle\caches\8.8\transforms\6c626eae46cd339df1af1ab12ff37bd6\transformed\jetified-croperino-1.1.8\AndroidManifest.xml:19:13-59
+469            android:configChanges="keyboardHidden|orientation"
+469-->[com.github.mike14u:croperino:1.1.8] C:\Users\Win\.gradle\caches\8.8\transforms\6c626eae46cd339df1af1ab12ff37bd6\transformed\jetified-croperino-1.1.8\AndroidManifest.xml:20:13-63
+470            android:label="@string/app_name"
+470-->[com.github.mike14u:croperino:1.1.8] C:\Users\Win\.gradle\caches\8.8\transforms\6c626eae46cd339df1af1ab12ff37bd6\transformed\jetified-croperino-1.1.8\AndroidManifest.xml:21:13-45
+471            android:screenOrientation="portrait" />
+471-->[com.github.mike14u:croperino:1.1.8] C:\Users\Win\.gradle\caches\8.8\transforms\6c626eae46cd339df1af1ab12ff37bd6\transformed\jetified-croperino-1.1.8\AndroidManifest.xml:22:13-49
+472
+473        <provider
+473-->[com.squareup.picasso:picasso:2.71828] C:\Users\Win\.gradle\caches\8.8\transforms\0fcbcc58e3197ffc41de23ad716587d3\transformed\jetified-picasso-2.71828\AndroidManifest.xml:8:9-11:40
+474            android:name="com.squareup.picasso.PicassoProvider"
+474-->[com.squareup.picasso:picasso:2.71828] C:\Users\Win\.gradle\caches\8.8\transforms\0fcbcc58e3197ffc41de23ad716587d3\transformed\jetified-picasso-2.71828\AndroidManifest.xml:9:13-64
+475            android:authorities="com.sp.force11.com.squareup.picasso"
+475-->[com.squareup.picasso:picasso:2.71828] C:\Users\Win\.gradle\caches\8.8\transforms\0fcbcc58e3197ffc41de23ad716587d3\transformed\jetified-picasso-2.71828\AndroidManifest.xml:10:13-72
+476            android:exported="false" />
+476-->[com.squareup.picasso:picasso:2.71828] C:\Users\Win\.gradle\caches\8.8\transforms\0fcbcc58e3197ffc41de23ad716587d3\transformed\jetified-picasso-2.71828\AndroidManifest.xml:11:13-37
+477
+478        <receiver
+478-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:29:9-40:20
+479            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+479-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:30:13-78
+480            android:exported="true"
+480-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:31:13-36
+481            android:permission="com.google.android.c2dm.permission.SEND" >
+481-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:32:13-73
+482            <intent-filter>
+482-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:33:13-35:29
+483                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+483-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:34:17-81
+483-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:34:25-78
+484            </intent-filter>
+485
+486            <meta-data
+486-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:37:13-39:40
+487                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+487-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:38:17-92
+488                android:value="true" />
+488-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:39:17-37
+489        </receiver>
+490        <!--
+491             FirebaseMessagingService performs security checks at runtime,
+492             but set to not exported to explicitly avoid allowing another app to call it.
+493        -->
+494        <service
+494-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:46:9-53:19
+495            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+495-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:47:13-82
+496            android:directBootAware="true"
+496-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:48:13-43
+497            android:exported="false" >
+497-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:49:13-37
+498            <intent-filter android:priority="-500" >
+498-->E:\Force11-development\app\src\main\AndroidManifest.xml:340:13-342:29
+499                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+499-->E:\Force11-development\app\src\main\AndroidManifest.xml:341:17-78
+499-->E:\Force11-development\app\src\main\AndroidManifest.xml:341:25-75
+500            </intent-filter>
+501        </service>
+502        <service
+502-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:54:9-63:19
+503            android:name="com.google.firebase.components.ComponentDiscoveryService"
+503-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:55:13-84
+504            android:directBootAware="true"
+504-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\8acb8995f925fef0c0ea4f3918dd8c1c\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:32:13-43
+505            android:exported="false" >
+505-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:56:13-37
+506            <meta-data
+506-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:57:13-59:85
+507                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+507-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:58:17-122
+508                android:value="com.google.firebase.components.ComponentRegistrar" />
+508-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:59:17-82
+509            <meta-data
+509-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:60:13-62:85
+510                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+510-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:61:17-119
+511                android:value="com.google.firebase.components.ComponentRegistrar" />
+511-->[com.google.firebase:firebase-messaging:24.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\01d59d8a39dd3e412bc023d4f9a07b05\transformed\jetified-firebase-messaging-24.0.3\AndroidManifest.xml:62:17-82
+512            <meta-data
+512-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:69:13-71:85
+513                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+513-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:70:17-109
+514                android:value="com.google.firebase.components.ComponentRegistrar" />
+514-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:71:17-82
+515            <meta-data
+515-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\873bfbac65224094d22449685f96c0b1\transformed\jetified-play-services-measurement-api-22.1.2\AndroidManifest.xml:37:13-39:85
+516                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+516-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\873bfbac65224094d22449685f96c0b1\transformed\jetified-play-services-measurement-api-22.1.2\AndroidManifest.xml:38:17-139
+517                android:value="com.google.firebase.components.ComponentRegistrar" />
+517-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\873bfbac65224094d22449685f96c0b1\transformed\jetified-play-services-measurement-api-22.1.2\AndroidManifest.xml:39:17-82
+518            <meta-data
+518-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\Win\.gradle\caches\8.8\transforms\cf8dab55f21deb025574724ec8efa182\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:15:13-17:85
+519                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+519-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\Win\.gradle\caches\8.8\transforms\cf8dab55f21deb025574724ec8efa182\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:16:17-130
+520                android:value="com.google.firebase.components.ComponentRegistrar" />
+520-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\Win\.gradle\caches\8.8\transforms\cf8dab55f21deb025574724ec8efa182\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:17:17-82
+521            <meta-data
+521-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\Win\.gradle\caches\8.8\transforms\cf8dab55f21deb025574724ec8efa182\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:18:13-20:85
+522                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+522-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\Win\.gradle\caches\8.8\transforms\cf8dab55f21deb025574724ec8efa182\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:19:17-127
+523                android:value="com.google.firebase.components.ComponentRegistrar" />
+523-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\Win\.gradle\caches\8.8\transforms\cf8dab55f21deb025574724ec8efa182\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:20:17-82
+524            <meta-data
+524-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\f42838ccfcc3be4eb66b28a75e7ae6de\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:12:13-14:85
+525                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+525-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\f42838ccfcc3be4eb66b28a75e7ae6de\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:13:17-116
+526                android:value="com.google.firebase.components.ComponentRegistrar" />
+526-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\f42838ccfcc3be4eb66b28a75e7ae6de\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:14:17-82
+527            <meta-data
+527-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\8acb8995f925fef0c0ea4f3918dd8c1c\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:35:13-37:85
+528                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+528-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\8acb8995f925fef0c0ea4f3918dd8c1c\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:36:17-109
+529                android:value="com.google.firebase.components.ComponentRegistrar" />
+529-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\8acb8995f925fef0c0ea4f3918dd8c1c\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:37:17-82
+530            <meta-data
+530-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Win\.gradle\caches\8.8\transforms\5e9718c316f0c735266f88012e0c765a\transformed\jetified-firebase-datatransport-18.2.0\AndroidManifest.xml:25:13-27:85
+531                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+531-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Win\.gradle\caches\8.8\transforms\5e9718c316f0c735266f88012e0c765a\transformed\jetified-firebase-datatransport-18.2.0\AndroidManifest.xml:26:17-115
+532                android:value="com.google.firebase.components.ComponentRegistrar" />
+532-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Win\.gradle\caches\8.8\transforms\5e9718c316f0c735266f88012e0c765a\transformed\jetified-firebase-datatransport-18.2.0\AndroidManifest.xml:27:17-82
+533        </service>
+534
+535        <activity
+535-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:29:9-46:20
+536            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+536-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:30:13-80
+537            android:excludeFromRecents="true"
+537-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:31:13-46
+538            android:exported="true"
+538-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:32:13-36
+539            android:launchMode="singleTask"
+539-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:33:13-44
+540            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+540-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:34:13-72
+541            <intent-filter>
+541-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:35:13-45:29
+542                <action android:name="android.intent.action.VIEW" />
+542-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:33:13-65
+542-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:33:21-62
+543
+544                <category android:name="android.intent.category.DEFAULT" />
+544-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:38:17-76
+544-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:38:27-73
+545                <category android:name="android.intent.category.BROWSABLE" />
+545-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:39:17-78
+545-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:39:27-75
+546
+547                <data
+547-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:17:13-44
+548                    android:host="firebase.auth"
+549                    android:path="/"
+550                    android:scheme="genericidp" />
+551            </intent-filter>
+552        </activity>
+553        <activity
+553-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:47:9-64:20
+554            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+554-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:48:13-79
+555            android:excludeFromRecents="true"
+555-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:49:13-46
+556            android:exported="true"
+556-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:50:13-36
+557            android:launchMode="singleTask"
+557-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:51:13-44
+558            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+558-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:52:13-72
+559            <intent-filter>
+559-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:53:13-63:29
+560                <action android:name="android.intent.action.VIEW" />
+560-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:33:13-65
+560-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:33:21-62
+561
+562                <category android:name="android.intent.category.DEFAULT" />
+562-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:38:17-76
+562-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:38:27-73
+563                <category android:name="android.intent.category.BROWSABLE" />
+563-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:39:17-78
+563-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:39:27-75
+564
+565                <data
+565-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:17:13-44
+566                    android:host="firebase.auth"
+567                    android:path="/"
+568                    android:scheme="recaptcha" />
+569            </intent-filter>
+570        </activity>
+571
+572        <service
+572-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Win\.gradle\caches\8.8\transforms\8a85dc086286faae775ba05292467a53\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+573            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+573-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Win\.gradle\caches\8.8\transforms\8a85dc086286faae775ba05292467a53\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+574            android:enabled="true"
+574-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Win\.gradle\caches\8.8\transforms\8a85dc086286faae775ba05292467a53\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+575            android:exported="false" >
+575-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Win\.gradle\caches\8.8\transforms\8a85dc086286faae775ba05292467a53\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+576            <meta-data
+576-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Win\.gradle\caches\8.8\transforms\8a85dc086286faae775ba05292467a53\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+577                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+577-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Win\.gradle\caches\8.8\transforms\8a85dc086286faae775ba05292467a53\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+578                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+578-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Win\.gradle\caches\8.8\transforms\8a85dc086286faae775ba05292467a53\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+579        </service>
+580
+581        <activity
+581-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Win\.gradle\caches\8.8\transforms\8a85dc086286faae775ba05292467a53\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+582            android:name="androidx.credentials.playservices.HiddenActivity"
+582-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Win\.gradle\caches\8.8\transforms\8a85dc086286faae775ba05292467a53\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+583            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+583-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Win\.gradle\caches\8.8\transforms\8a85dc086286faae775ba05292467a53\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+584            android:enabled="true"
+584-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Win\.gradle\caches\8.8\transforms\8a85dc086286faae775ba05292467a53\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+585            android:exported="false"
+585-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Win\.gradle\caches\8.8\transforms\8a85dc086286faae775ba05292467a53\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+586            android:fitsSystemWindows="true"
+586-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Win\.gradle\caches\8.8\transforms\8a85dc086286faae775ba05292467a53\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+587            android:theme="@style/Theme.Hidden" >
+587-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Win\.gradle\caches\8.8\transforms\8a85dc086286faae775ba05292467a53\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+588        </activity>
+589
+590        <provider
+590-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:52:9-63:20
+591            android:name="androidx.startup.InitializationProvider"
+591-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:53:13-67
+592            android:authorities="com.sp.force11.androidx-startup"
+592-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:54:13-68
+593            android:exported="false" >
+593-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:55:13-37
+594            <meta-data
+594-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:57:13-59:52
+595                android:name="com.razorpay.RazorpayInitializer"
+595-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:58:17-64
+596                android:value="androidx.startup" />
+596-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:59:17-49
+597            <meta-data
+597-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:60:13-62:52
+598                android:name="com.razorpay.CoreInitializer"
+598-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:61:17-60
+599                android:value="androidx.startup" />
+599-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:62:17-49
+600            <meta-data
+600-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Win\.gradle\caches\8.8\transforms\0eec8aa763931f494f2d4e11e80b71fe\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+601                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+601-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Win\.gradle\caches\8.8\transforms\0eec8aa763931f494f2d4e11e80b71fe\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+602                android:value="androidx.startup" />
+602-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Win\.gradle\caches\8.8\transforms\0eec8aa763931f494f2d4e11e80b71fe\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+603            <meta-data
+603-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Win\.gradle\caches\8.8\transforms\750067c1d4a70fecbb35038ba651f2de\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+604                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+604-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Win\.gradle\caches\8.8\transforms\750067c1d4a70fecbb35038ba651f2de\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+605                android:value="androidx.startup" />
+605-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Win\.gradle\caches\8.8\transforms\750067c1d4a70fecbb35038ba651f2de\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+606            <meta-data
+606-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\0d16daab4e54447fbf775316b9f39696\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+607                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+607-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\0d16daab4e54447fbf775316b9f39696\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+608                android:value="androidx.startup" />
+608-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\0d16daab4e54447fbf775316b9f39696\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+609        </provider>
+610
+611        <activity
+611-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:65:9-68:75
+612            android:name="com.razorpay.MagicXActivity"
+612-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:66:13-55
+613            android:exported="false"
+613-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:67:13-37
+614            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+614-->[com.razorpay:standard-core:1.7.10] C:\Users\Win\.gradle\caches\8.8\transforms\d87c00a92a49fa02de3398fb46ce4e72\transformed\jetified-standard-core-1.7.10\AndroidManifest.xml:68:13-72
+615        <activity
+615-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\Win\.gradle\caches\8.8\transforms\ee90031ae759a2abee971ac04e326514\transformed\jetified-play-services-auth-21.2.0\AndroidManifest.xml:23:9-27:75
+616            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+616-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\Win\.gradle\caches\8.8\transforms\ee90031ae759a2abee971ac04e326514\transformed\jetified-play-services-auth-21.2.0\AndroidManifest.xml:24:13-93
+617            android:excludeFromRecents="true"
+617-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\Win\.gradle\caches\8.8\transforms\ee90031ae759a2abee971ac04e326514\transformed\jetified-play-services-auth-21.2.0\AndroidManifest.xml:25:13-46
+618            android:exported="false"
+618-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\Win\.gradle\caches\8.8\transforms\ee90031ae759a2abee971ac04e326514\transformed\jetified-play-services-auth-21.2.0\AndroidManifest.xml:26:13-37
+619            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+619-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\Win\.gradle\caches\8.8\transforms\ee90031ae759a2abee971ac04e326514\transformed\jetified-play-services-auth-21.2.0\AndroidManifest.xml:27:13-72
+620        <!--
+621            Service handling Google Sign-In user revocation. For apps that do not integrate with
+622            Google Sign-In, this service will never be started.
+623        -->
+624        <service
+624-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\Win\.gradle\caches\8.8\transforms\ee90031ae759a2abee971ac04e326514\transformed\jetified-play-services-auth-21.2.0\AndroidManifest.xml:33:9-37:51
+625            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+625-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\Win\.gradle\caches\8.8\transforms\ee90031ae759a2abee971ac04e326514\transformed\jetified-play-services-auth-21.2.0\AndroidManifest.xml:34:13-89
+626            android:exported="true"
+626-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\Win\.gradle\caches\8.8\transforms\ee90031ae759a2abee971ac04e326514\transformed\jetified-play-services-auth-21.2.0\AndroidManifest.xml:35:13-36
+627            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+627-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\Win\.gradle\caches\8.8\transforms\ee90031ae759a2abee971ac04e326514\transformed\jetified-play-services-auth-21.2.0\AndroidManifest.xml:36:13-107
+628            android:visibleToInstantApps="true" />
+628-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\Win\.gradle\caches\8.8\transforms\ee90031ae759a2abee971ac04e326514\transformed\jetified-play-services-auth-21.2.0\AndroidManifest.xml:37:13-48
+629
+630        <property
+630-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\873bfbac65224094d22449685f96c0b1\transformed\jetified-play-services-measurement-api-22.1.2\AndroidManifest.xml:30:9-32:61
+631            android:name="android.adservices.AD_SERVICES_CONFIG"
+631-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\873bfbac65224094d22449685f96c0b1\transformed\jetified-play-services-measurement-api-22.1.2\AndroidManifest.xml:31:13-65
+632            android:resource="@xml/ga_ad_services_config" />
+632-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\873bfbac65224094d22449685f96c0b1\transformed\jetified-play-services-measurement-api-22.1.2\AndroidManifest.xml:32:13-58
+633
+634        <provider
+634-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\8acb8995f925fef0c0ea4f3918dd8c1c\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:23:9-28:39
+635            android:name="com.google.firebase.provider.FirebaseInitProvider"
+635-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\8acb8995f925fef0c0ea4f3918dd8c1c\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:24:13-77
+636            android:authorities="com.sp.force11.firebaseinitprovider"
+636-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\8acb8995f925fef0c0ea4f3918dd8c1c\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:25:13-72
+637            android:directBootAware="true"
+637-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\8acb8995f925fef0c0ea4f3918dd8c1c\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:26:13-43
+638            android:exported="false"
+638-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\8acb8995f925fef0c0ea4f3918dd8c1c\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:27:13-37
+639            android:initOrder="100" />
+639-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\8acb8995f925fef0c0ea4f3918dd8c1c\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:28:13-36
+640
+641        <receiver
+641-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\6cb5c15ba27ee1969a5d9de31f1269fd\transformed\jetified-play-services-measurement-22.1.2\AndroidManifest.xml:29:9-33:20
+642            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+642-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\6cb5c15ba27ee1969a5d9de31f1269fd\transformed\jetified-play-services-measurement-22.1.2\AndroidManifest.xml:30:13-85
+643            android:enabled="true"
+643-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\6cb5c15ba27ee1969a5d9de31f1269fd\transformed\jetified-play-services-measurement-22.1.2\AndroidManifest.xml:31:13-35
+644            android:exported="false" >
+644-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\6cb5c15ba27ee1969a5d9de31f1269fd\transformed\jetified-play-services-measurement-22.1.2\AndroidManifest.xml:32:13-37
+645        </receiver>
+646
+647        <service
+647-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\6cb5c15ba27ee1969a5d9de31f1269fd\transformed\jetified-play-services-measurement-22.1.2\AndroidManifest.xml:35:9-38:40
+648            android:name="com.google.android.gms.measurement.AppMeasurementService"
+648-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\6cb5c15ba27ee1969a5d9de31f1269fd\transformed\jetified-play-services-measurement-22.1.2\AndroidManifest.xml:36:13-84
+649            android:enabled="true"
+649-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\6cb5c15ba27ee1969a5d9de31f1269fd\transformed\jetified-play-services-measurement-22.1.2\AndroidManifest.xml:37:13-35
+650            android:exported="false" />
+650-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\6cb5c15ba27ee1969a5d9de31f1269fd\transformed\jetified-play-services-measurement-22.1.2\AndroidManifest.xml:38:13-37
+651        <service
+651-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\6cb5c15ba27ee1969a5d9de31f1269fd\transformed\jetified-play-services-measurement-22.1.2\AndroidManifest.xml:39:9-43:72
+652            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+652-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\6cb5c15ba27ee1969a5d9de31f1269fd\transformed\jetified-play-services-measurement-22.1.2\AndroidManifest.xml:40:13-87
+653            android:enabled="true"
+653-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\6cb5c15ba27ee1969a5d9de31f1269fd\transformed\jetified-play-services-measurement-22.1.2\AndroidManifest.xml:41:13-35
+654            android:exported="false"
+654-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\6cb5c15ba27ee1969a5d9de31f1269fd\transformed\jetified-play-services-measurement-22.1.2\AndroidManifest.xml:42:13-37
+655            android:permission="android.permission.BIND_JOB_SERVICE" />
+655-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Win\.gradle\caches\8.8\transforms\6cb5c15ba27ee1969a5d9de31f1269fd\transformed\jetified-play-services-measurement-22.1.2\AndroidManifest.xml:43:13-69
+656
+657        <uses-library
+657-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\Win\.gradle\caches\8.8\transforms\00c631a760dfb360b01665c8def9ed61\transformed\jetified-ads-adservices-1.0.0-beta05\AndroidManifest.xml:23:9-25:40
+658            android:name="android.ext.adservices"
+658-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\Win\.gradle\caches\8.8\transforms\00c631a760dfb360b01665c8def9ed61\transformed\jetified-ads-adservices-1.0.0-beta05\AndroidManifest.xml:24:13-50
+659            android:required="false" />
+659-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\Win\.gradle\caches\8.8\transforms\00c631a760dfb360b01665c8def9ed61\transformed\jetified-ads-adservices-1.0.0-beta05\AndroidManifest.xml:25:13-37
+660        <uses-library
+660-->[androidx.window:window:1.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\09b98c00a9b65686b7fad333b145f44c\transformed\jetified-window-1.0.0\AndroidManifest.xml:25:9-27:40
+661            android:name="androidx.window.extensions"
+661-->[androidx.window:window:1.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\09b98c00a9b65686b7fad333b145f44c\transformed\jetified-window-1.0.0\AndroidManifest.xml:26:13-54
+662            android:required="false" />
+662-->[androidx.window:window:1.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\09b98c00a9b65686b7fad333b145f44c\transformed\jetified-window-1.0.0\AndroidManifest.xml:27:13-37
+663        <uses-library
+663-->[androidx.window:window:1.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\09b98c00a9b65686b7fad333b145f44c\transformed\jetified-window-1.0.0\AndroidManifest.xml:28:9-30:40
+664            android:name="androidx.window.sidecar"
+664-->[androidx.window:window:1.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\09b98c00a9b65686b7fad333b145f44c\transformed\jetified-window-1.0.0\AndroidManifest.xml:29:13-51
+665            android:required="false" /> <!-- Needs to be explicitly declared on P+ -->
+665-->[androidx.window:window:1.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\09b98c00a9b65686b7fad333b145f44c\transformed\jetified-window-1.0.0\AndroidManifest.xml:30:13-37
+666        <uses-library
+666-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\8cef70d4bca945e49030c739da4349b3\transformed\jetified-play-services-maps-17.0.0\AndroidManifest.xml:33:9-35:40
+667            android:name="org.apache.http.legacy"
+667-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\8cef70d4bca945e49030c739da4349b3\transformed\jetified-play-services-maps-17.0.0\AndroidManifest.xml:34:13-50
+668            android:required="false" />
+668-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\Win\.gradle\caches\8.8\transforms\8cef70d4bca945e49030c739da4349b3\transformed\jetified-play-services-maps-17.0.0\AndroidManifest.xml:35:13-37
+669
+670        <activity
+670-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Win\.gradle\caches\8.8\transforms\0bd5157bcdced98ed1610d7877693a88\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+671            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+671-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Win\.gradle\caches\8.8\transforms\0bd5157bcdced98ed1610d7877693a88\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+672            android:exported="false"
+672-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Win\.gradle\caches\8.8\transforms\0bd5157bcdced98ed1610d7877693a88\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+673            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+673-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Win\.gradle\caches\8.8\transforms\0bd5157bcdced98ed1610d7877693a88\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+674
+675        <meta-data
+675-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\26c47dea05fefab8fb8e0b57161bd819\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+676            android:name="com.google.android.gms.version"
+676-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\26c47dea05fefab8fb8e0b57161bd819\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+677            android:value="@integer/google_play_services_version" />
+677-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\26c47dea05fefab8fb8e0b57161bd819\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+678
+679        <receiver
+679-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\0d16daab4e54447fbf775316b9f39696\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+680            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+680-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\0d16daab4e54447fbf775316b9f39696\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+681            android:directBootAware="false"
+681-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\0d16daab4e54447fbf775316b9f39696\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+682            android:enabled="true"
+682-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\0d16daab4e54447fbf775316b9f39696\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+683            android:exported="true"
+683-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\0d16daab4e54447fbf775316b9f39696\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+684            android:permission="android.permission.DUMP" >
+684-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\0d16daab4e54447fbf775316b9f39696\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+685            <intent-filter>
+685-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\0d16daab4e54447fbf775316b9f39696\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+686                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+686-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\0d16daab4e54447fbf775316b9f39696\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+686-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\0d16daab4e54447fbf775316b9f39696\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+687            </intent-filter>
+688            <intent-filter>
+688-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\0d16daab4e54447fbf775316b9f39696\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+689                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+689-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\0d16daab4e54447fbf775316b9f39696\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+689-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\0d16daab4e54447fbf775316b9f39696\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+690            </intent-filter>
+691            <intent-filter>
+691-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\0d16daab4e54447fbf775316b9f39696\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+692                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+692-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\0d16daab4e54447fbf775316b9f39696\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+692-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\0d16daab4e54447fbf775316b9f39696\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+693            </intent-filter>
+694            <intent-filter>
+694-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\0d16daab4e54447fbf775316b9f39696\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+695                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+695-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\0d16daab4e54447fbf775316b9f39696\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+695-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Win\.gradle\caches\8.8\transforms\0d16daab4e54447fbf775316b9f39696\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+696            </intent-filter>
+697        </receiver>
+698
+699        <service
+699-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Win\.gradle\caches\8.8\transforms\8105713e8bcf28d7acce5dfbc2d68460\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:28:9-34:19
+700            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+700-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Win\.gradle\caches\8.8\transforms\8105713e8bcf28d7acce5dfbc2d68460\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:29:13-103
+701            android:exported="false" >
+701-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Win\.gradle\caches\8.8\transforms\8105713e8bcf28d7acce5dfbc2d68460\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:30:13-37
+702            <meta-data
+702-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Win\.gradle\caches\8.8\transforms\8105713e8bcf28d7acce5dfbc2d68460\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:31:13-33:39
+703                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+703-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Win\.gradle\caches\8.8\transforms\8105713e8bcf28d7acce5dfbc2d68460\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:32:17-94
+704                android:value="cct" />
+704-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Win\.gradle\caches\8.8\transforms\8105713e8bcf28d7acce5dfbc2d68460\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:33:17-36
+705        </service>
+706        <service
+706-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Win\.gradle\caches\8.8\transforms\03757fb753451c3b008665e71ba74494\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:26:9-30:19
+707            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+707-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Win\.gradle\caches\8.8\transforms\03757fb753451c3b008665e71ba74494\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:27:13-117
+708            android:exported="false"
+708-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Win\.gradle\caches\8.8\transforms\03757fb753451c3b008665e71ba74494\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:28:13-37
+709            android:permission="android.permission.BIND_JOB_SERVICE" >
+709-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Win\.gradle\caches\8.8\transforms\03757fb753451c3b008665e71ba74494\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:29:13-69
+710        </service>
+711
+712        <receiver
+712-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Win\.gradle\caches\8.8\transforms\03757fb753451c3b008665e71ba74494\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:32:9-34:40
+713            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+713-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Win\.gradle\caches\8.8\transforms\03757fb753451c3b008665e71ba74494\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:33:13-132
+714            android:exported="false" /> <!-- The activities will be merged into the manifest of the hosting app. -->
+714-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Win\.gradle\caches\8.8\transforms\03757fb753451c3b008665e71ba74494\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:34:13-37
+715        <activity
+715-->[com.google.android.play:core-common:2.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\6e9b2d9412afb9a567c5e23111b5c9c4\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:14:9-18:65
+716            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+716-->[com.google.android.play:core-common:2.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\6e9b2d9412afb9a567c5e23111b5c9c4\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:15:13-93
+717            android:exported="false"
+717-->[com.google.android.play:core-common:2.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\6e9b2d9412afb9a567c5e23111b5c9c4\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:16:13-37
+718            android:stateNotNeeded="true"
+718-->[com.google.android.play:core-common:2.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\6e9b2d9412afb9a567c5e23111b5c9c4\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:17:13-42
+719            android:theme="@style/Theme.PlayCore.Transparent" />
+719-->[com.google.android.play:core-common:2.0.3] C:\Users\Win\.gradle\caches\8.8\transforms\6e9b2d9412afb9a567c5e23111b5c9c4\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:18:13-62
+720        <activity
+720-->[com.razorpay:core:1.0.10] C:\Users\Win\.gradle\caches\8.8\transforms\1309b70ca8539b607c33bdc7c4c6f6a4\transformed\jetified-core-1.0.10\AndroidManifest.xml:13:9-27:20
+721            android:name="com.razorpay.DeeplinkActivity"
+721-->[com.razorpay:core:1.0.10] C:\Users\Win\.gradle\caches\8.8\transforms\1309b70ca8539b607c33bdc7c4c6f6a4\transformed\jetified-core-1.0.10\AndroidManifest.xml:14:13-57
+722            android:exported="true"
+722-->[com.razorpay:core:1.0.10] C:\Users\Win\.gradle\caches\8.8\transforms\1309b70ca8539b607c33bdc7c4c6f6a4\transformed\jetified-core-1.0.10\AndroidManifest.xml:15:13-36
+723            android:theme="@style/CheckoutTheme" >
+723-->[com.razorpay:core:1.0.10] C:\Users\Win\.gradle\caches\8.8\transforms\1309b70ca8539b607c33bdc7c4c6f6a4\transformed\jetified-core-1.0.10\AndroidManifest.xml:16:13-49
+724            <intent-filter>
+724-->[com.razorpay:core:1.0.10] C:\Users\Win\.gradle\caches\8.8\transforms\1309b70ca8539b607c33bdc7c4c6f6a4\transformed\jetified-core-1.0.10\AndroidManifest.xml:17:13-26:29
+725                <action android:name="android.intent.action.VIEW" />
+725-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:33:13-65
+725-->[im.crisp:crisp-sdk:1.0.15] C:\Users\Win\.gradle\caches\8.8\transforms\6d9bb51b0c3cb902ae9ba21adc1a785e\transformed\jetified-crisp-sdk-1.0.15\AndroidManifest.xml:33:21-62
+726
+727                <category android:name="android.intent.category.DEFAULT" />
+727-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:38:17-76
+727-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:38:27-73
+728                <category android:name="android.intent.category.BROWSABLE" />
+728-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:39:17-78
+728-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Win\.gradle\caches\8.8\transforms\4bc8d14b950ef7fe229a89e69f57e8bc\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:39:27-75
+729
+730                <data
+730-->[com.github.CanHub:Android-Image-Cropper:3.1.1] C:\Users\Win\.gradle\caches\8.8\transforms\f9d7745a2ec37af89fa7c968cabeb0d6\transformed\jetified-Android-Image-Cropper-3.1.1\AndroidManifest.xml:17:13-44
+731                    android:host="com.sp.force11"
+732                    android:scheme="razorpay" />
+733            </intent-filter>
+734        </activity>
+735    </application>
+736
+737</manifest>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/edit_bg"
+        android:paddingHorizontal="@dimen/_15sdp"
+        android:paddingVertical="@dimen/_3sdp"
+        android:layout_margin="@dimen/_3sdp"
+        android:elevation="5dp"
+        android:outlineSpotShadowColor="@color/shadowColor"
+        android:text="36+"
+        android:id="@+id/answer"
+        android:textSize="@dimen/_10sdp"
+        android:fontFamily="@font/poppins_medium"
+        android:textColor="@color/black"/>
+
+</LinearLayout>

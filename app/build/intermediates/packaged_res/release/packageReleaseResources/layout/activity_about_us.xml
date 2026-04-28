@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/main_background"
+    tools:context=".StaticPages.AboutUsActivity">
+
+    <include layout="@layout/toolbar"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:background="@drawable/card_bg"
+        android:backgroundTint="@color/white"
+        android:elevation="5dp"
+        android:outlineSpotShadowColor="@color/shadowColor"
+        android:layout_margin="@dimen/_10sdp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="@dimen/_10sdp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="About Force11"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="force11 is India’s newest and trendiest real-money Fantasy Cricket game. force11 is one of the integral players in the Indian real money gaming industry and brings games with great ideas and easy availability to every gaming lover."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="force11, equipped with futuristic tools and excellent know-how about the recent trends and shifts in the market, is on a mission to change real-money games worldwide."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Visit our website for more about our games!"
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_11sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="www.force11.in"
+                android:textColor="@color/green_color"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:id="@+id/link1"
+                android:gravity="center"
+                android:fontFamily="@font/poppins_bold"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

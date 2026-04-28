@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <plurals name="crisp_date_hour" ns1:ignore="MissingQuantity">
+		<item ns1:ignore="ImpliedQuantity" quantity="one">
+			לפני שעה
+		</item>
+		<item ns1:ignore="ImpliedQuantity" quantity="other">
+			 לפני‎%1$d ‏שעות
+		</item>
+	</plurals>
+    <plurals name="crisp_date_minute" ns1:ignore="MissingQuantity">
+		<item ns1:ignore="ImpliedQuantity" quantity="one">
+			לפני דקה
+		</item>
+		<item ns1:ignore="ImpliedQuantity" quantity="other">
+			 לפני‎%1$d ‏דקות
+		</item>
+	</plurals>
+    <plurals name="crisp_duration_hour" ns1:ignore="MissingQuantity">
+		<item ns1:ignore="ImpliedQuantity" quantity="one">
+			שעה
+		</item>
+		<item ns1:ignore="ImpliedQuantity" quantity="other">
+			%1$d שעות
+		</item>
+	</plurals>
+    <plurals name="crisp_duration_minute" ns1:ignore="MissingQuantity">
+		<item ns1:ignore="ImpliedQuantity" quantity="one">
+			דקה
+		</item>
+		<item ns1:ignore="ImpliedQuantity" quantity="other">
+			%1$d דקות
+		</item>
+	</plurals>
+    <string name="crisp_chat_chat_alerts_email_invalid">ישנה טעות בכתובת הדוא\"ל, תוכלו לכתוב שנית?</string>
+    <string name="crisp_chat_chat_alerts_new_messages">ישנן הודעות חדשות. לחץ לצפייה</string>
+    <string name="crisp_chat_chat_alerts_wait_reply_away">אנו לא זמינים כרגע, נחזור אליך מאוחר יותר.</string>
+    <string name="crisp_chat_chat_alerts_wait_reply_online">תודה! נחזור אליך בהקדם.</string>
+    <string name="crisp_chat_chat_alerts_warn_reply_email_default">לחץ כדי להגדיר את הדואר האלקטרוני שלך כדי לקבל הודעות.</string>
+    <string name="crisp_chat_chat_alerts_warn_reply_email_force">נא הגדר את הדוא\"ל שלך כדי להמשיך.</string>
+    <string name="crisp_chat_chat_alerts_warn_reply_phone_default">לחץ כדי להגדיר את הטלפון שלך כדי לקבל הודעות.</string>
+    <string name="crisp_chat_chat_alerts_warn_reply_phone_force">נא הגדר את הטלפון שלך כדי להמשיך.</string>
+    <string name="crisp_chat_chat_form_attach_alert_error">אירעה שגיאה בעת העלאת הקובץ, אנא נסה שנית.</string>
+    <string name="crisp_chat_chat_form_attach_alert_quota">אירעה חריגה ממיכסת העלאת הקבצים היומית. . נסה להעלות את זה מאוחר יותר</string>
+    <string name="crisp_chat_chat_form_attach_alert_size">קובץ גדול מידי, אנא כווץ את הקובץ ונסה שנית</string>
+    <string name="crisp_chat_chat_form_field_disabled">העברת הודעות אינה זמינה</string>
+    <string name="crisp_chat_chat_form_field_message">נסח הודעה…</string>
+    <string name="crisp_chat_chat_header_ongoing_channel_continue"> המשך את השיחה ב‎%1$s</string>
+    <string name="crisp_chat_chat_header_ongoing_channel_continue_email">אימייל</string>
+    <string name="crisp_chat_chat_header_ongoing_channel_continue_phone">טלפון</string>
+    <string name="crisp_chat_chat_header_ongoing_from">מ</string>
+    <string name="crisp_chat_chat_header_ongoing_status_away">התמיכה לא זמינה</string>
+    <string name="crisp_chat_chat_header_ongoing_status_last"> פעיל לאחרונה‎%1$s</string>
+    <string name="crisp_chat_chat_header_ongoing_status_metrics"> לרוב עונים תוך כ‎%1$s</string>
+    <string name="crisp_chat_chat_header_ongoing_status_online">התמיכה זמינה</string>
+    <string name="crisp_chat_chat_health_label_link">ראה סטטוס עדכני</string>
+    <string name="crisp_chat_chat_health_label_updates">לעדכונים נוספים</string>
+    <string name="crisp_chat_chat_health_main">חלק מהשרותים שלנו אינם פעילים</string>
+    <string name="crisp_chat_chat_message_error_retry">שליחה נכשלה, לשלוח שוב?</string>
+    <string name="crisp_chat_chat_message_file_button">הורד קובץ</string>
+    <string name="crisp_chat_chat_message_file_name">קובץ מצורף</string>
+    <string name="crisp_chat_chat_message_info_read">נקרא</string>
+    <string name="crisp_chat_chat_message_send_abort_warn">חלק מההודעות לא נשלחו, יציאה מהעמוד תמנע את שליחתן. האם אתה בטוח שברצונך לצאת?</string>
+    <string name="crisp_chat_chat_message_tag_edited">נערך</string>
+    <string name="crisp_chat_chat_message_tag_translated">תורגם</string>
+    <string name="crisp_chat_chat_message_text_game_ask">רוצה להעביר את הזמן בכיף ולשחק במשחק?</string>
+    <string name="crisp_chat_chat_message_text_game_main">נראה שלוקח לנו מעט יותר מהרגיל לענות.</string>
+    <string name="crisp_chat_chat_message_text_game_pick_no">לא, תודה</string>
+    <string name="crisp_chat_chat_message_text_game_pick_yes">לשחק משחק</string>
+    <string name="crisp_chat_chat_message_text_identity_ask">איך אתה רוצה שנחזור אליך?</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_email">מהי כתובת הדוא\"ל שלך?</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_field_email">הזן את כתובת הדואר האלקטרוני שלך</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_field_phone">הזן את מספר הטלפון שלך</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_field_submit">בסדר</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_phone">מהו מספר הטלפון שלך?</string>
+    <string name="crisp_chat_chat_message_text_identity_main">רק אם תעזוב או נענה מאוחר יותר:</string>
+    <string name="crisp_chat_chat_message_text_identity_pick_email">אימייל</string>
+    <string name="crisp_chat_chat_message_text_identity_pick_phone">טלפון</string>
+    <string name="crisp_chat_chat_offline_fail">רשת במצב לא מקוון.</string>
+    <string name="crisp_chat_chat_offline_label">אין הודעות יכול להיות מתקבל או נשלח לעת עתה.</string>
+    <string name="crisp_chat_chat_offline_main">רשת במצב לא מקוון. התחברות מחדש…</string>
+    <string name="crisp_chat_chat_pickers_gif_no_results">אין תוצאות. נסה חיפוש אחר.</string>
+    <string name="crisp_chat_chat_pickers_gif_search">מצא קבצי גיף…</string>
+    <string name="crisp_chat_chat_pickers_selector_gifs">גיפים</string>
+    <string name="crisp_chat_chat_pickers_selector_smileys">סמיילים</string>
+    <string name="crisp_chat_chat_welcome_helpdesk">חפש במאגר המידע</string>
+    <string name="crisp_chat_minimized_connect_alert_failure">החיבור נכשל. ייתכן שהודעות אינן זמינות.</string>
+    <string name="crisp_chat_minimized_tooltip_message_compose">נסח הודעה…</string>
+    <string name="crisp_chat_minimized_tooltip_message_from">הודעה מ</string>
+    <string name="crisp_date_now">עכשיו</string>
+    <string name="crisp_date_second">לפני מספר שניות</string>
+    <string name="crisp_duration_days">מספר ימים</string>
+    <string name="crisp_duration_now">מיידית</string>
+    <string name="crisp_duration_second">כמה שניות</string>
+    <string name="crisp_theme_text_1_chat">שאלות? דברו איתי!</string>
+    <string name="crisp_theme_text_2_chat">שאלו אותנו</string>
+    <string name="crisp_theme_text_3_chat">שאלו אותי</string>
+    <string name="crisp_theme_text_4_chat">דברו עם התמיכה</string>
+    <string name="crisp_theme_text_default_chat">שאלות? דברו איתנו!</string>
+    <string name="crisp_theme_welcome_1_chat">שלום, רוצה לשוחח איתנו?</string>
+    <string name="crisp_theme_welcome_2_chat">יש משהו שתרצה לשאול?</string>
+    <string name="crisp_theme_welcome_3_chat"> שלום, שאל אותנו כל שאלה אודות‎.%1$s</string>
+    <string name="crisp_theme_welcome_4_chat">שלום! איך אוכל לעזור? :)</string>
+    <string name="crisp_theme_welcome_5_chat"> יש לך שאלה על‎?%1$s</string>
+    <string name="crisp_theme_welcome_default_chat"> איך אפשר לעזור עם‎?%1$s</string>
+    <string name="crop_image_activity_no_permissions">ההרשאות הנדרשות חסרות, מבטל</string>
+    <string name="crop_image_activity_title"/>
+    <string name="crop_image_menu_crop">חתוך</string>
+    <string name="ic_flip_24">הפוך</string>
+    <string name="ic_flip_24_horizontally">הפוך אופקית</string>
+    <string name="ic_flip_24_vertically">הפוך אנכית</string>
+    <string name="ic_rotate_left_24">סובב נגד כיוון השעון</string>
+    <string name="ic_rotate_right_24">סובב</string>
+    <string name="pick_image_intent_chooser_title">בחר מקור</string>
+</resources>

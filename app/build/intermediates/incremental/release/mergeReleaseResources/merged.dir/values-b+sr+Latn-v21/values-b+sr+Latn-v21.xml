@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <plurals name="crisp_date_hour" ns1:ignore="MissingQuantity">
+		<item ns1:ignore="ImpliedQuantity" quantity="one">
+			Pre sat vremena
+		</item>
+		<item ns1:ignore="ImpliedQuantity" quantity="other">
+			Pre %1$d sati
+		</item>
+	</plurals>
+    <plurals name="crisp_date_minute" ns1:ignore="MissingQuantity">
+		<item ns1:ignore="ImpliedQuantity" quantity="one">
+			Pre minut
+		</item>
+		<item ns1:ignore="ImpliedQuantity" quantity="other">
+			Pre %1$d minuta
+		</item>
+	</plurals>
+    <plurals name="crisp_duration_hour" ns1:ignore="MissingQuantity">
+		<item ns1:ignore="ImpliedQuantity" quantity="one">
+			Sat vremena
+		</item>
+		<item ns1:ignore="ImpliedQuantity" quantity="other">
+			%1$d sati
+		</item>
+	</plurals>
+    <plurals name="crisp_duration_minute" ns1:ignore="MissingQuantity">
+		<item ns1:ignore="ImpliedQuantity" quantity="one">
+			Minut
+		</item>
+		<item ns1:ignore="ImpliedQuantity" quantity="other">
+			%1$d minuta
+		</item>
+	</plurals>
+    <string name="crisp_chat_chat_alerts_email_invalid">Pogrešno ste otkucali imejl, možete li da proverite?</string>
+    <string name="crisp_chat_chat_alerts_new_messages">Imate nove poruke. Kliknite ovde da ih vidite.</string>
+    <string name="crisp_chat_chat_alerts_wait_reply_away">Nismo onlajn. Poslaćemo Vam imejl.</string>
+    <string name="crisp_chat_chat_alerts_wait_reply_online">Hvala! Trebalo bi da odgovorimo za par trenutaka.</string>
+    <string name="crisp_chat_chat_alerts_warn_reply_email_default">Kliknite da podesite svoj imejl za notifikacije.</string>
+    <string name="crisp_chat_chat_alerts_warn_reply_email_force">Molim Vas postavite svoj imejl kako biste nastavili dalje.</string>
+    <string name="crisp_chat_chat_alerts_warn_reply_phone_default">Kliknite da podesite svoj broj telefona za notifikacije.</string>
+    <string name="crisp_chat_chat_alerts_warn_reply_phone_force">Molim Vas postavite svoj broj telefona kako biste nastavili dalje.</string>
+    <string name="crisp_chat_chat_form_attach_alert_error">Došlo je do greške pri slanju datoteke. Pokušajte ponovo.</string>
+    <string name="crisp_chat_chat_form_attach_alert_quota">Dnevne kvote za otpremanje datoteke su premašene. Probajte ovo otpremanje kasnije.</string>
+    <string name="crisp_chat_chat_form_attach_alert_size">Datoteka je previše velika. Molimo Vas da smanjite veličinu i pokušate ponovo.</string>
+    <string name="crisp_chat_chat_form_field_disabled">Dopisivanje nije dostupno.</string>
+    <string name="crisp_chat_chat_form_field_message">Napišite Vašu poruku…</string>
+    <string name="crisp_chat_chat_header_ongoing_channel_continue">Nastavite na %1$s</string>
+    <string name="crisp_chat_chat_header_ongoing_channel_continue_email">E-pošta</string>
+    <string name="crisp_chat_chat_header_ongoing_channel_continue_phone">Telefon</string>
+    <string name="crisp_chat_chat_header_ongoing_from">od</string>
+    <string name="crisp_chat_chat_header_ongoing_status_away">Operater je odsutan</string>
+    <string name="crisp_chat_chat_header_ongoing_status_last">Poslednji aktivni %1$s</string>
+    <string name="crisp_chat_chat_header_ongoing_status_metrics">Obično odgovorimo za manje od %1$s</string>
+    <string name="crisp_chat_chat_header_ongoing_status_online">Operater je prisutan</string>
+    <string name="crisp_chat_chat_health_label_link">Vidite našu statusnu stranu</string>
+    <string name="crisp_chat_chat_health_label_updates">za dodatne informacije.</string>
+    <string name="crisp_chat_chat_health_main">Neke od naših usluga nisu u funkciji.</string>
+    <string name="crisp_chat_chat_message_error_retry">Slanje nije uspelo. Ponovno slanje?</string>
+    <string name="crisp_chat_chat_message_file_button">Preuzmite datoteku</string>
+    <string name="crisp_chat_chat_message_file_name">Zakačena datoteka</string>
+    <string name="crisp_chat_chat_message_info_read">Pročitano</string>
+    <string name="crisp_chat_chat_message_send_abort_warn">Neke poruke još uvek nisu sačuvane. Kretanje kroz sajt će sprečiti njihovo slanje.</string>
+    <string name="crisp_chat_chat_message_tag_edited">Izmenjeno</string>
+    <string name="crisp_chat_chat_message_tag_translated">Translated</string>
+    <string name="crisp_chat_chat_message_text_game_ask">Dok čekate, želite li da odigrate jednu zabavnu igru?</string>
+    <string name="crisp_chat_chat_message_text_game_main">Izgleda da nam treba vremena da odgovorimo.</string>
+    <string name="crisp_chat_chat_message_text_game_pick_no">Ne, hvala</string>
+    <string name="crisp_chat_chat_message_text_game_pick_yes">Igrajte igru</string>
+    <string name="crisp_chat_chat_message_text_identity_ask">Kako želite da Vas kontaktiramo?</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_email">Koјa јe Vaša imejl adresa?</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_field_email">Unesite svoju imejl adresu</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_field_phone">Unesite broј telefona</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_field_submit">U redu</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_phone">Koјi јe Vaš broј telefona?</string>
+    <string name="crisp_chat_chat_message_text_identity_main">U slučaјu da napustimo razgovor ili odgovorimo kasniјe:</string>
+    <string name="crisp_chat_chat_message_text_identity_pick_email">Imejl</string>
+    <string name="crisp_chat_chat_message_text_identity_pick_phone">Telefon</string>
+    <string name="crisp_chat_chat_offline_fail">Nunzin.</string>
+    <string name="crisp_chat_chat_offline_label">Trenutno nije moguće slati ili primati poruke.</string>
+    <string name="crisp_chat_chat_offline_main">Ponovno uspostavljanje veze…</string>
+    <string name="crisp_chat_chat_pickers_gif_no_results">Nema rezultata.</string>
+    <string name="crisp_chat_chat_pickers_gif_search">Nađite GIFove…</string>
+    <string name="crisp_chat_chat_pickers_selector_gifs">GIFs</string>
+    <string name="crisp_chat_chat_pickers_selector_smileys">Smajliji</string>
+    <string name="crisp_chat_chat_welcome_helpdesk">Posetite naš sajt za podršku</string>
+    <string name="crisp_chat_minimized_connect_alert_failure">Neuspelo povezivanje. Poruke trenutno možda nisu dostupne</string>
+    <string name="crisp_chat_minimized_tooltip_message_compose">Odgovorite…</string>
+    <string name="crisp_chat_minimized_tooltip_message_from">Poruka od</string>
+    <string name="crisp_date_now">Malopre</string>
+    <string name="crisp_date_second">Pre nekoliko sekundi</string>
+    <string name="crisp_duration_days">Nekoliko dana</string>
+    <string name="crisp_duration_now">Odmah</string>
+    <string name="crisp_duration_second">Nekoliko sekundi</string>
+    <string name="crisp_theme_text_1_chat">Imate pitanja? Dopisujte se sa mnom!</string>
+    <string name="crisp_theme_text_2_chat">Pitajte nas</string>
+    <string name="crisp_theme_text_3_chat">Pitajte me</string>
+    <string name="crisp_theme_text_4_chat">Dopisujte se se sa podrškom</string>
+    <string name="crisp_theme_text_default_chat">Imate pitanja? Dopisujte se sa nama!</string>
+    <string name="crisp_theme_welcome_1_chat">Hej, želite li da se dopisujete sa nama?</string>
+    <string name="crisp_theme_welcome_2_chat">Želite li nešto da pitate?</string>
+    <string name="crisp_theme_welcome_3_chat">Zdravo, postavite nam bilo koje pitanje u vezi sa %1$s.</string>
+    <string name="crisp_theme_welcome_4_chat">Zdravo! Kako Vam mogu pomoći? :)</string>
+    <string name="crisp_theme_welcome_5_chat">Pitanja u vezi %1$s?</string>
+    <string name="crisp_theme_welcome_default_chat">Kako Vam možemo pomoći sa %1$s?</string>
+</resources>

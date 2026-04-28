@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/drawer"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="@drawable/main_background"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_44sdp"
+            android:orientation="horizontal"
+            android:padding="@dimen/_8sdp"
+            android:background="@color/theme_color">
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:layout_width="@dimen/_35sdp"
+                android:layout_height="@dimen/_35sdp"
+                app:civ_border_color="@color/image_border_color"
+                android:id="@+id/userImage_header"
+                app:civ_border_width="@dimen/_2sdp"/>
+            <!--
+                        android:src="@drawable/default_user"
+            -->
+
+            <!--<ImageView
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:layout_marginStart="96dp"
+                android:src="@drawable/logo_dhoom11"/>-->
+
+            <ImageView
+                android:layout_width="138dp"
+                android:layout_height="match_parent"
+                android:src="@drawable/logo_vertical"
+                android:fontFamily="@font/poppins_semibold"
+                android:textAlignment="center"
+                android:textColor="@color/white"
+                android:layout_marginStart="78dp"
+                android:textStyle="bold"/>
+
+            <ImageView
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="match_parent"
+                android:src="@drawable/ic_wallet"
+                android:id="@+id/wallet"
+                android:layout_alignParentRight="true"
+                android:padding="@dimen/_5sdp"
+                app:tint="@color/white" />
+
+            <ImageView
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="match_parent"
+                android:src="@drawable/ic_notification"
+                android:id="@+id/notification"
+                android:layout_marginRight="@dimen/_8sdp"
+                android:layout_toLeftOf="@id/wallet"
+                android:padding="@dimen/_5sdp"
+                app:tint="@color/white" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_94sdp"
+            android:id="@+id/bannerRelative"
+            android:backgroundTint="@color/white"
+            android:background="@drawable/rounded_background"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:layout_marginBottom="@dimen/_5sdp">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/white"
+                app:cardCornerRadius="8dp"
+                android:layout_marginHorizontal="@dimen/_12sdp">
+                <androidx.viewpager2.widget.ViewPager2
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_78sdp"
+                    android:backgroundTint="@color/white"
+                    android:background="@drawable/rounded_background"
+                    android:id="@+id/vpAdvertisments"/>
+            </androidx.cardview.widget.CardView>
+
+
+
+            <com.google.android.material.tabs.TabLayout
+                android:id="@+id/tab_adv"
+                android:layout_width="match_parent"
+                app:tabBackground="@drawable/vp_indicator_selector"
+                app:tabGravity="center"
+                android:background="@color/white"
+                app:tabIndicatorHeight="0dp"
+                app:tabPaddingStart="@dimen/_7sdp"
+                app:tabPaddingEnd="@dimen/_7sdp"
+                app:tabMaxWidth="@dimen/_16sdp"
+                android:layout_marginTop="@dimen/_2sdp"
+                android:layout_alignParentBottom="true"
+                android:layout_height="@dimen/_2sdp"/>
+
+        </RelativeLayout>
+
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/tab_layout"
+            style="@style/TabLayoutStyle"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_height="@dimen/_34sdp"
+            android:layout_gravity="center_horizontal"
+            app:tabIndicatorColor="@color/transparent"
+            android:elevation="5dp"
+            android:outlineAmbientShadowColor="@color/blue_text_color"
+            android:outlineSpotShadowColor="@color/shadowColor"
+            app:tabIndicatorFullWidth="true"
+            app:tabIndicatorHeight="0dp"
+            app:tabInlineLabel="true"
+            app:tabMode="fixed"
+            app:tabSelectedTextColor="@color/colorAccent"
+            app:tabTextAppearance="@style/TabLayoutStyle_text"
+            app:tabTextColor="@color/blue_text_color" />
+
+        <androidx.viewpager.widget.ViewPager
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:id="@+id/viewPager"/>
+
+
+    </LinearLayout>
+
+    <include layout="@layout/side_list" />
+
+</androidx.drawerlayout.widget.DrawerLayout>

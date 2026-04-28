@@ -1,0 +1,1406 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/main_background"
+    tools:context=".StaticPages.TermsConditionActivity">
+
+    <include layout="@layout/toolbar"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:background="@drawable/card_bg"
+        android:elevation="5dp"
+        android:outlineSpotShadowColor="@color/shadowColor"
+        android:layout_margin="@dimen/_10sdp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="@dimen/_10sdp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="THE FOLLOWING ARE THE TERMS &amp; CONDITIONS BY WHICH THIS WEBSITE IS REGULATED. IF YOU ARE USING THIS WEBSITE, YOU SHALL BE BOUND BY THE TERMS AND CONDITIONS LAID OUT IN THIS END USER AGREEMENT."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="PLEASE READ THIS END USER AGREEMENT CAREFULLY. For Ages above 18+ only."
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="This End User Agreement governs your use of www.force11.in ‘force11’, the mobile game application, its website, its software, their associated upgrades, patches, and updates and related services (the ‘Product’) currently provided or which will be provided by DinousTech PRIVATE LIMITED."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Any person (‘User’) utilizing www.force11.in or the force11 App for availing of the in gaming services offered therein or participating in the various tournaments and games, being conducted on force11 shall be bound by these Terms and Conditions, and all other rules, regulations and terms of use referred to herein or provided by force11 in relation to any force11 Services."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="force11 shall be entitled to modify these Terms and Conditions, rules, regulations, and terms of use referred to herein or provided by force11 in relation to any force11 Services at any time, by posting the same on force11 app or website. Use of force11 constitutes the User's acceptance of such Terms and Conditions, rules, regulations, and terms of use referred to herein or provided by force11 in relation to any force11 Services, as may be amended from time to time. force11 may also notify the user of any change or modification in these Terms and Conditions, rules, regulations, and terms of use referred to herein or provided by force11, by way of sending an email to the User's registered email address or posting notifications in the User accounts. The User may then exercise the options provided in such an email or notification to indicate non-acceptance of the modified Terms and Conditions, rules, regulations, and terms of use referred to herein or provided by force11. If such options are not exercised by the User within the time frame prescribed in the email or notification, the User will be deemed to have accepted the modified Terms and Conditions, rules, regulations, and terms of use referred to herein or provided by force11."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Certain force11 Services being provided on force11 may be subject to additional rules and regulations set down in that respect. To the extent that these Terms and Conditions are inconsistent with the additional conditions set down, the additional conditions shall prevail."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="TO ENTER INTO THIS END USER AGREEMENT, YOU MUST BE AN ADULT OF THE LEGAL AGE OF MAJORITY IN INDIA AND NOT FROM ANY OF THE FOLLOWING STATES WHICH HAVE BANNED ALL TYPES OF REAL MONEY GAMES. THAT YOU ARE LEGALLY AND FINANCIALLY RESPONSIBLE FOR ALL ACTIONS USING OR ACCESSING OUR SOFTWARE, INCLUDING THE ACTIONS OF ANYONE YOU ALLOW TO ACCESS TO YOUR ACCOUNT. YOU AFFIRM THAT YOU HAVE REACHED THE LEGAL AGE OF MAJORITY, AND UNDERSTAND AND ACCEPT THIS AGREEMENT (INCLUDING ITS DISPUTE RESOLUTION TERMS)."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="IF YOU ARE UNDER THE LEGAL AGE OF MAJORITY, YOU ARE NOT ELIGIBLE TO ENTER THIS AGREEMENT. PLEASE STOP USING THIS WEBSITE IMMEDIATELY."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="If you continue using this website or the Software and its Services, by downloading or using the Software, you are agreeing to force11’s Terms of Service and acknowledge that you have read its Privacy Policy."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Certain words or phrases are defined to have certain meanings when used in this Agreement. Those words and phrases are defined below in Section 24."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1.   OWNERSHIP"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="All title, ownership rights and intellectual property rights in and to the Product (including, without limitation, all text, graphics, music or sounds, all messages or items of information, fictional characters, names, themes, objects, scenery, costumes, effects, slogans, places, characters, diagrams, concepts, choreographies, videos, audio-visual effects, domain names and any other elements which are part of the Product, individually or in combination) and any and all copies thereof are owned by Dinoustech Pvt Ltd. (‘Force11’). The Product is protected by national and international laws, copyright treaties and conventions and other laws."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="2.   LICENSE GRANT"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="force11 has a similar gameplay to the original poker game, and grants you a personal, non-exclusive, non-transferable, non-sublicensable limited right and license to install and/or use the Product and Services for your personal, non-commercial use (the ‘License’) for such time until either You or force11 terminates this EUA. The rights that www.force11.in grants you under the License are subject to the terms of this Agreement, and you may only make use of the License if you comply with all applicable terms. Updates, upgrades, patches, and modifications may be necessary in order to be able to continue to use the Product on certain hardware. The License becomes effective on the date you accept this Agreement. The Mobile Software is licensed, not sold, to you; the License does not grant you any title or ownership in the Software."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="As applicable, certain parts of the Product may be using third-party features, some of which are managed by third-party providers for which additional terms and/or costs may apply. Please follow clause 12 for the same."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="3.  	LICENSE CONDITIONS"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="3.1 You are not permitted to do any of the following with respect to the Product or any of its parts:
+\n\ta.      use it commercially or for a promotional purpose;
+\n\tb.    copy, reproduce, display, perform, or otherwise use it in a way that is not expressly authorized in this Agreement or its Specific Terms;
+\n\tc.      sell your account or otherwise transfer winnings to any third party;
+\n\td.     reverse engineer, derive source code from, modify, adapt, translate, decompile, or disassemble it or make derivative works based on it;
+\n\te.      remove, disable, circumvent, or modify any proprietary notice or label or security technology included in it;
+\n\tf.       create, develop, distribute, or use any unauthorized software programs to gain an advantage in the in game modes;
+\n\tg.      use it to infringe or violate the rights of any third party, including but not limited to any intellectual property, publicity, or privacy rights;
+\n\th.     use, export, or re-export it in violation of any applicable law or regulation; or
+\n\ti.       behave in a manner which is detrimental to the enjoyment of the Software or the Services by other users as intended by force11, in their sole judgment, including but not limited to the following – cheating, harassment, use of abusive or offensive language, game abandonment, game sabotage, spamming, social engineering, or scamming.
+"
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="3.2 While using the Product, you agree to comply with all applicable laws, rules and regulations. You also agree to comply with certain rules of conduct that govern Your use of the Product, which are not meant to be exhaustive and can be modified at any time by Force11. In all cases, you may only use the Product according to the anticipated use of the Product. For example, for purposes, and without limiting Force11’s rights to take action against You, You may not:
+\n\t1.	create, use, share and/or publish by any means in relation to the Product any material (text, words, images, sounds, videos, etc.) which would breach a duty of confidentiality, infringe any intellectual property right or an individual’s right to privacy or which would incite the committing of an unlawful act (in particular, piracy, cracking, or circulation of counterfeit software);
+\n\t2.	modify, distort, block, abnormally burden, disrupt, slow down and/or hinder the normal functioning of all or part of the software, or their accessibility to other users, or the functioning of the partner networks of the Product, or attempt to do any of the above;
+\n\t3.	transmit or propagate any virus, trojan horse, worm, bomb, corrupted file and/or similar destructive device or corrupted data in relation to the Product, and/or organise, participate in, or be involved in any way in an attack on Force11’s servers and/or the Product and/or those of its service providers and partners;
+\n\t4.	create, supply, or use alternative methods of using the Product, for example, server emulators;
+\n\t5.	spamming chat, whether for personal or commercial purposes, by disrupting the flow of conversation with repeated postings of a similar nature;
+\n\t6.	transmitting or communicating any material or content which, in the sole and exclusive discretion of Force11, is believed or deemed offensive, including, but not limited to, language that is harmful, threatening, unlawful, abusive, harassing, defamatory, disparaging, obscene, sexually explicit, or racially, ethnically, or otherwise objectionable;
+\n\t7.	harassing or threatening any other users of the Product;
+\n\t8.	make inappropriate use of the help service or the claim buttons or send untruthful reports to members of Force11’s personnel;
+\n\t9.	falsely claim to be an employee or representative of Force11 or its partners and/or agents;
+\n\t10.	falsely claim an endorsement in connection with the Product or with Force11.
+"
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Any non-compliance by you with this Clause may also be a violation of our or third parties intellectual property and other proprietary rights, which may subject you to civil liability and/or criminal prosecution."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="4.   USAGE BY THOSE UNDER THE AGE OF 18 YEARS"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="If we suspect that you are or receive notification that you are currently under 18 years or were under 18 years (or below the age of majority as stipulated in the laws of the jurisdiction applicable to you) when you played any game through our Service, your Account will be suspended (locked) to prevent you from playing further or making any withdrawals from your Account. We will then investigate the matter, including whether you have been playing the game as an agent for, or otherwise on behalf, of a person under 18 years (or below the age of majority as stipulated in the laws of the jurisdiction applicable to you). If, having found that you: (a) are currently; (b) were under 18 years or below the majority age which applies to you at the relevant time; or (c) have been at the behest of a person under 18 years or below the majority age, wherein:
+\n\t\t·       all winnings currently or due to be credited to your Account will be retained;
+\n\t\t·       all winnings gained from playing through the Service whilst acting as an agent to someone under age must be paid to us on demand (if you fail to comply with this provision, we will seek to recover all costs associated with recovery of such sums); and/or
+\n\t\t·       any monies deposited in your Account which are not winnings will be returned to you OR retained until you turn 18 years old at our sole discretion. We reserve the right to deduct payment transaction fees from the amount to return, including maintenance fees for deposits to your account, which we may retain.
+"
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="In the event we suspect you are in breach of the provisions of this Clause or are attempting to rely on them for a fraudulent purpose, we reserve the right to take any action necessary in order to investigate the matter, including informing the relevant law enforcement agencies."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="5.   USERS’ CONDUCT"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Users agree to abide by these following stipulated rules, regulations, and terms of use of the Website. In the event, the User does not abide by these following rules, regulations, and terms of use, force11 may, at its sole and absolute discretion, take necessary remedial action, including but not limited to: restricting, suspending, or terminating any User's access to all or any part of force11’s Services;
+\n\t\ta.  	Deactivating or deleting a user's account and all related information and files on the account. Any amount remaining unused in the User's Game account or Winnings Account on the date of deactivation or deletion shall be transferred to the User's bank account on record with force11, subject to a processing fee (if any) applicable on such transfers as set out herein; or
+\n\t\tb. 	refraining from awarding any prize(s) to such User.
+\n\t\tc.  	Users agree to provide true, accurate, current, and complete information at the time of registration and at all other times (as required by force11). Users further agree to update and keep updated their registration information.
+\n\t\td. 	A User shall not register or operate more than one User account with force11.
+\n\t\te.  	Users agree to ensure that they can receive all communication from force11 by marking emails from force11 as part of their ‘safe senders’ list. force11 shall not be held liable if any email remains unread by a User as a result of such e-mail getting delivered to the User's junk or spam folder.
+\n\t\tf.   	Any password issued by force11 to a User may not be revealed to anyone else. Users may not use anyone else's password. Users are responsible for maintaining the confidentiality of their accounts and passwords. Users agree to immediately notify force11 of any unauthorized use of their passwords or accounts or any other breach of security.
+\n\t\tg.  	Users agree to exit/log out of their accounts at the end of each session. force11 shall not be responsible for any loss or damage that may result if the User fails to comply with these requirements.
+\n\t\th. 	Users agree not to use cheats, exploits, automation, software, bots, hacks, or any unauthorized third-party software designed to modify or interfere with force11’s Services and/or force11 experience or assist in such activity.
+\n\t\ti.   	Users agree not to copy, modify, rent, lease, loan, sell, assign, distribute, reverse engineer, grant a security interest in, or otherwise transfer any right to the technology or software underlying force11 or force11’s Services.
+\n\t\tj.   	Users agree not to disrupt, overburden, or aid or assist in the disruption or overburdening of (1) any computer or server used to offer or support force11 or the force11’s Services (each a ‘Server’); or (2) the enjoyment of force11’s Services by any other User or person.
+\n\t\tk. 	Users agree not to institute, assist or become involved in any type of attack, including without limitation, distribution of a virus, denial of service, or other attempts to disrupt force11’s Services or any other person's use or enjoyment of force11’s Services.
+\n\t\tl.   	Users shall not attempt to gain unauthorized access to the User accounts, Servers or networks connected to force11’s Services by any means other than the User interface provided by force11, including but not limited to, by circumventing or modifying, attempting to circumvent or modify, or encouraging or assisting any other person to circumvent or modify, any security, technology, device, or software that underlies or is part of force11’s Services.
+"
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Without limiting the foregoing, Users agree not to use force11 for any of the following:
+\n\t\t·   To engage in any obscene, offensive, indecent, racial, communal, anti-national, objectionable, defamatory, or abusive action or communication;
+\n\t\t·   To harass, stalk, threaten, or otherwise violate any legal rights of other individuals;
+\n\t\t·   To publish, post, upload, e-mail, distribute, or disseminate (collectively, ‘Transmit’) any inappropriate, profane, defamatory, infringing, obscene, indecent, or unlawful content;
+\n\t\t·   To Transmit files that contain viruses, corrupted files, or any other similar software or programs that may damage or adversely affect the operation of another person's computer, force11, any software, hardware, or telecommunications equipment;
+\n\t\t·   To advertise, engage in or execute any contingent agreement with the outcomes of force11;
+\n\t\t·   To Transmit content regarding services, products, surveys, contests, pyramid schemes, spam, unsolicited advertising or promotional materials, or chain letters;
+\n\t\t·   To advertise, offer or sell any goods or services for any commercial purpose claiming to be from force11 without the express written consent of force11;
+\n\t\t·   To download any file, recompile or disassemble or otherwise affect our products that you know or reasonably should know cannot be legally obtained in such manner;
+\n\t\t·   To falsify or delete any author attributions, legal or other proper notices or proprietary designations or labels of the origin or the source of software or other material;
+\n\t\t·   To restrict or inhibit any other user from using and enjoying any public area within our sites;
+\n\t\t·   To collect or store personal information about other Users;
+\n\t\t·   To interfere with or disrupt force11, servers, or networks;
+\n\t\t·   To impersonate any person or entity, including, but not limited to, a representative of force11, or falsely state or otherwise misrepresent User's affiliation with a person or entity;
+\n\t\t·   To forge headers or manipulate identifiers or other data in order to disguise the origin of any content transmitted through force11 or to manipulate User's presence on force11;
+\n\t\t·   To take any action that imposes an unreasonably or disproportionately large load on our infrastructure;
+\n\t\t·   To engage in any illegal activities. You agree to use our bulletin board services, chat areas, news groups, forums, communities and/or message or communication facilities (collectively, the ‘Forums’) only to send and receive messages and material that are proper and related to that particular Forum.
+"
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="If a User chooses a username that, in force11's considered opinion is obscene, indecent, abusive or that might subject force11 to public disparagement or scorn, force11 reserves the right, without prior notice to the User, to change such username and intimate the User or delete such username from force11, and/or deny such User access to force11, or any combination of these options."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Unauthorized access to force11 is a breach of these Terms and Conditions, and a violation of the law. Users agree not to access force11 by any means other than through the interface that is provided by force11 for use in accessing force11. Users agree not to use any automated means, including, without limitation, agents, robots, scripts, or spiders, to access, monitor, or copy any part of our app."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Use of force11 is subject to existing laws and legal processes. Nothing contained in these Terms and Conditions shall limit force11's right to comply with government, court, and law-enforcement requests or requirements relating to Users' usage of force11."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Users may contact force11’s Helpdesk with problems or questions, as appropriate."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Persons below the age of eighteen (18) years are not allowed to play/register/use force11 &amp; consequent participation in any activity on force11 application is not permitted and such person is subject to disqualification at the sole and absolute discretion of force11, whenever it comes to the knowledge of force11."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="PLAY RESPONSIBLY"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="force11 may involve an element of financial risk and may be habit-forming. Please play responsibly and at your own risk."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="During gameplay, please be aware of your surroundings and play safely. You agree that your use of the app and play of the game is at your own risk, and it is your responsibility to maintain such health, liability, medical life, and other insurance policies as you deem reasonably necessary for any injuries that you may incur while using the services. You also agree not to use the App to violate any applicable law, rule, or regulation or the guidelines and how to play, and you agree not to encourage or enable any other individual to violate any applicable law, rule or regulation, or the guidelines. Without limiting the foregoing, you agree that in conjunction with your use of the App, you will not inflict emotional distress on other people, will not humiliate other people (publicly or otherwise), will not assault, or threaten people, will not impersonate any other person or misrepresent your affiliation, title or authority, and will not otherwise engage in activity that may result in injury, self-harm, habit-forming patterns, and/or liability of any kind. force11 and its developers disclaim liability related to injury, self-harm, and/or habit-forming patterns that may occur during your use of our services, including any claims based on the violation of any applicable law, rule or regulation or your alleged negligence or other tort liability."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="If You believe that you are forming a habit of gaming which is problematic, notify force11 by email or through the in-game live Host, if provided. force11 policy does not provide you with an option to self-set or change deposit limits at your discretion; rather your identity will be confirmed, and your account will be closed for real money gaming activity, for a prescribed period. force11 reserves the absolute right to itself to review or use third-party verification to review player activity in the Games or as reported by other gaming operators to profile and remove a player's access in its sole discretion."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="These are some general guidelines that can help make your playing experience safer, and avoid the risk that you may indulge in excessive gaming and addiction:
+\n\t\t●	Add money to the force11 Wallet only with money that you can afford to spend.
+\n\t\t●	Please, never add money to the account Wallet with money that you need for important or essential things such as food, rent, bills, or tuition.
+\n\t\t●	Pre-plan your purchases and the time you will spend playing on the Website and stick to that limit, regardless of your performance.
+\n\t\t●	Do not play when you are upset, tired, or depressed. It is difficult to make good decisions when you are not feeling well.
+\n\t\t●	Do not put off personal and other important tasks in order to play. Complete all your important tasks so that you can play with a free and calm mind.
+\n\t\t●	Balance your gameplay duration with other activities.
+\n\t\t●	Do not borrow money in order to make purchases on the Website.
+\n\t\t●	Avoid using all the monies in the game wallet in a single game or session.
+\n\t\t●	Take time-outs and breaks regularly.
+\n\t\t●	Only participate in games that are commensurate with your competence level and financial capabilities. Do not get tempted to participate in games with high entry fees, despite winning consistently.
+"
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Further, in the event that you have a dispute with one or more other users of the app, or any other third party while using the services, you release force11 and its developers from all claims, demands, and damages (actual and consequential) of every kind and nature, known and unknown, suspected, and unsuspected, disclosed, and undisclosed, arising out of or in a way connected with such disputes."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="6.   CONSENT TO MONITOR"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="When You are using the Product, our server or an affiliated third party may monitor Your hardware random access memory (RAM) for unauthorized third-party programs/codes prohibited by Section 2&amp;3 that interact with the Product. That you give force11, all the rights and accent to monitor and record your gameplay at any stage they might deem fit. In the event that we or our affiliates detects any such unauthorized third-party program or restricted use laid out in Clause 2&amp; 3, information may be communicated back to force11, including the name of your Account, details about the unauthorized activities detected, and the time and date that the unauthorized third-party program was detected, along with the hardware specifications and performance characteristics of Your hardware, with or without additional notice to You. If the Product detects the use of an unauthorized third-party program, this License and Your access to the Product may be terminated with or without additional notice to You. In that event, all your winning may be forfeited by force11, and the general clauses of Refund &amp; Termination shall not be applicable. And further you give force11 full rights to detect your in-app activities as per RBI-based AML Policy. force11, is allowed to report to the concerned authorities if your in-game activities go against the Laws of India."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="However, please note that force11 is not responsible for and does not endorse the opinions, advice and/or recommendations displayed or sent by You in the Product, including in-game chats. Such communications are the sole responsibility of the user in question."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="7.	PLATFORM FEE INFORMATION"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="force11 charges a Platform Fee from the User(s), for making available its e-platform where the games of skill &amp; other contents are available and providing the service to the Users to participate in those games of skill or consume the content as offered."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="The Platform Fee for all the products/games is a fixed rate % of the Designated Amount and is 10% and under, extreme exceptional cases may go beyond this range. This can be easily deduced from the Designated Amount and the total prize offered."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="8.   CANCELLATION POLICY"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="force11's focus is 100% customer satisfaction &amp; safety. In the event of an error in the transaction, wrongful transfers, mistaken identity, or any other issues that can be verified and proven, we will refund the money in question to the user, provided the reasons are genuine and proved after investigation. Please read the guidelines on each league, contest, tournament, or service we provide before paying for it, it provides all the details about the services we provide and the contest entries users purchase. In case of dissatisfaction with force11's services, clients have the liberty to cancel their purchases and request a refund from us. To know more about our Refund &amp; Cancellation policy, visit Refund and Cancellation on our website or press here."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="You may cease to use our gaming services and cancel your account by emailing us at support@force11.in with a clear explanation of your intention and duration from 48 hours to 6 months. After evaluating your case, at our discretion, www.force11.in will refund your account balance minus any bonuses, incentives or promotional offers credited to your account within 10 working days and terminate your account. Please note, that any account actions you take after emailing your request for terminating your account, including, but not limited to, playing cash games, tournaments, depositing and withdrawing money, will be deemed as actions taken solely by you and force11 shall not be responsible for your actions."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="To know more about our Refund and Cancellation policy please click here."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="For cancellations on transactions already completed, please contact us via the Contact Us section on the app or the website."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="9.	TERMINATION"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Without limiting any other rights of Force11, this Agreement will terminate automatically without notice if you fail to comply with any of its compulsory terms and conditions. You may also terminate this Agreement by deleting all copies of the Software. Upon any termination, the License will automatically terminate, and you may no longer exercise any of the rights granted to you by the License, and you must destroy all copies of the Software in your possession. Except as expressly stated otherwise herein or to the extent required by law. force11 may terminate your account in compliance with any executive or regulatory body. force11 is under no compulsion to justify such action to any user."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Except as expressly stated otherwise herein or to the extent required by law, or our standard practice, in the case of any material breach of this End User Agreement, all payments and fees are non-refundable under all circumstances, regardless of whether this Agreement has been terminated."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="10.   COMPLIANCE WITH PRIVACY POLICY"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="To know more about how your data is handled by force11, please visit Privacy Policy on our website or press here. We make every effort, including periodic reviews, to ensure that the personal information you provide is used in conformity with the Privacy Policy. If you have any concerns about our adherence to this Privacy Policy or the manner in which your personal information is used, kindly write to ussupport@force11.in We'll contact you, and if required, coordinate with the appropriate regulatory authorities to effectively address your concerns."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="11. DATA RETENTION"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="force11 reserves the right to retain player information for an indefinite period of time to enforce the End User License Agreement force11, prevent fraud, resolve a claim, or comply with any other acts permitted by law. force11 reserves such rights, whether an account is terminated by force11 or at the request of the player, data is retained for the lifetime of the game. In case a user wants force11 to delete all their data from their backup, they must email us at support@force11.in requesting to remove all the data effectively."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="12.   UPDATES AND PATCHES"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Force11 may provide patches, updates, or upgrades to the force11 Mobile Application that must be installed in order for you to continue to use the Software or Services. Force11 may update the Software remotely without notifying you, and you hereby consent to Force11 applying patches, updates, and upgrades. Force11 may modify, suspend, discontinue, substitute, replace, or limit your access to any aspect of the Software or Services at any time. You acknowledge that your use of the Software or Services does not confer on you any interest, monetary or otherwise, in any aspect or feature of the Software or Services, including but not limited to any in-game rewards, achievements, or character levels. You also acknowledge that any character data, game progress, game customization or other data related to your use of the Software or Services may cease to be available to you at any time without notice from Force11, including, without limitation, after a patch, update, or upgrade is applied by Force11. Force11 does not have any maintenance or support obligations with respect to the Software or Services."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="13.   FEEDBACK"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="If you provide Force11 with any Feedback, you hereby grant Force11 a non-exclusive, fully-paid, royalty-free, irrevocable, perpetual, transferable, sublicensable license to use, reproduce, distribute, modify, adapt, prepare derivative works based on, publicly perform, publicly display, make, have made, use, sell, offer to sell, import, and otherwise exploit that Feedback for any purposes, for all current and future methods and forms of exploitation in any country. If any such rights may not be licensed under applicable law (such as moral and other personal rights), you hereby waive and agree not to assert all such rights. You understand and agree that Force11 is not required to make any use of any Feedback that you provide. You agree that if Force11 makes use of your Feedback, Force11 is not required to credit or compensate you. You represent and warrant that you have sufficient rights in any Feedback that you provide to Force11 to grant Force11 and its affected parties the rights described above. This includes but is not limited to intellectual property rights and other proprietary or personal rights."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="14. Third-Party Sites, Services and Products"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="force11 may contain links to other Internet sites owned and operated by third parties. Users' use of each of those sites is subject to the conditions, if any, posted by the sites. force11 does not exercise control over any Internet sites apart from force11, and cannot be held responsible for any content residing in any third-party Internet site. force11's inclusion of third-party content or links to third-party Internet sites is not an endorsement by force11 of such third-party Internet sites. force11 is using Appsflyer, a 3rd party service to track and enhance the marketing and Ad Campaigns for force11 and their users."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="force11 processes users' correspondence, transactions, or related activities with a third party namely Cashfree, who are our integrated payment getaway providers and financial service providers. In case we change our 3rd party service providers, we shall update the same here for you, here. Users' correspondence, transactions, and usage of the services of such third party shall be subject to the terms and conditions, policies and other service terms adopted/implemented by such third party, and the User shall be solely responsible for reviewing the same prior to transacting or availing of the services of such third party. User agrees that force11 will not be responsible or liable for any loss or damage of any sort incurred as a result of any such transactions with third parties. Any questions, complaints, or claims related to any third-party service should be directed to the appropriate vendor."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="force11 contains content that is created by force11 as well as content provided by third parties. force11 does not guarantee the accuracy, integrity, or quality of the content provided by third parties and such content may not be relied upon by the Users in utilizing the force11’s Services provided on force11, including while participating in any of the contests hosted on force11."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="15.   DISCLAIMERS AND LIMITATION OF LIABILITY"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="The Software and Services are provided on an ‘as is’ and ‘as available’ basis, ‘with all faults’ and without warranty of any kind. Force11, its affiliates, and its and their licensors and service providers (collectively, the ‘Force11 Parties’) disclaim all representations, warranties and conditions (whether express or implied) with respect to the Software and Services, including, without limitation, regarding non-infringement, merchantability, or fitness or suitability for any purpose (whether or not Force11 knows or has reason to know of any such purpose), whether arising under law, by reason of custom or usage in the trade, or by course of dealing. Without limiting the generality of the foregoing, the Force11 Parties make no warranty that (1) the Software or Services will operate properly at all times, (2) the operation of the Software or Services will be uninterrupted or free of bugs, errors, or malware (such as viruses), or (3) any defects in the Software or Services can or will be corrected. This paragraph will apply to the maximum extent permitted by applicable law."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Users shall access the force11’s Services provided on force11 voluntarily and at their own risk. force11 shall, under no circumstances be held responsible or liable on account of any loss or damage sustained (including but not limited to any accident, injury, death, or loss of property) by Users or any other person or entity during the course of access to the force11’s Services (including participation in the Contest(s)) or as a result of acceptance of any prize."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="By entering the force11 application/website and accessing the force11’s Services provided therein, Users hereby release from and agree to indemnify force11, and/or any of its directors, employees, partners, associates and licensors, from and against all liability, cost, loss or expense arising out their access to the force11’s Services including (but not limited to) personal injury and damage to property and whether direct, indirect, consequential, foreseeable, due to some negligent act or omission on their part, or otherwise."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="force11 accepts no liability, whether jointly or severally, for any errors or omissions, whether on behalf of itself or third parties."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Users shall be solely responsible for any consequences which may arise due to their access to force11’s Services by conducting an illegal act or due to non-conformity with these Terms and Conditions and other rules and regulations in relation to force11’s Services, including the provision of incorrect address or other personal details. Users also undertake to indemnify force11 and their respective officers, directors, employees, and agents on the happening of such an event (including, without limitation, cost of an attorney, legal charges, etc.) on a full indemnity basis for any loss/damage suffered by force11 on account of such act on the part of the Users."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Users shall indemnify, defend, and hold force11 harmless from any third party/entity/organization claims arising from or related to such Users’ engagement with the force11 or participation in any Contest. In no event shall force11 be liable to any User for acts or omissions arising out of or related to the Users’ engagement with force11 or his/her participation in any Contest(s)."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="In consideration of force11 allowing Users to access the force11’s Services hosted on force11, to the maximum extent permitted by law, the Users waive and release each and every right or claim, all actions, causes of actions (present or future) each of them has or may have against force11, its respective agents, directors, officers, business associates, group companies, sponsors, employees, or representatives for all and any injuries, accidents, or mishaps (whether known or unknown) or (whether anticipated or unanticipated) arising out of the provision of force11’s Services or related to the Contests or the prizes of the Contests."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="16.   INDEMNITY"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="You agree to indemnify, pay the defence costs of, and hold harmless force11, the Force11 Parties and their respective employees, officers, directors, agents, contractors, and other representatives from all claims, demands, actions, losses, liabilities, and expenses (including attorneys’ fees, costs, and expert witnesses’ fees) that arise from or in connection with (a) any claim that, if true, would constitute a breach by you of this Agreement or negligence by you, (b) any act or omission by you in using the Software or Services, or (c) any claim of infringement or violation of any third party intellectual property rights arising from Force11’s use of your Feedback. You agree to reimburse the Force11 Parties on demand for any defence costs incurred by the Force11 Parties and any payments made or loss suffered by the Force11 Parties, whether in a court judgment or settlement, based on any matter covered by Sections 3 &amp; 4."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="If you are prohibited by law from entering the indemnification obligation above, then you assume, to the extent permitted by law, all liability for all claims, demands, actions, losses, liabilities, and expenses (including attorneys’ fees, costs, and expert witnesses’ fees) that are the stated subject matter of the indemnification obligation above."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="As used in the above indemnity provisions, the term ‘Force11 Parties’ includes the developer of a Software or Service licensed to you under this Agreement (whether Force11, its affiliate or a third party) unless you have agreed to Software Specific Terms for that Software or Service that include an indemnity of the developer."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="17.   WINNIGS WITHDRAWAL"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Awards for all Tournaments &amp; Contests shall be pre-declared at the time of registration in the specific rules applicable to such Tournaments &amp; Contests. Awards may be in the form of cash or promotional gifts."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Users are eligible to withdraw only game Winnings or cash Winnings from his/her Account to his/her respective bank/wallet account once it is validated and KYC (Know Your Customer) verified. KYC is mandatory if you are withdrawing more than Rs. 10,000/- from your winning wallet."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Please ensure Your bank account/UPI ID is active, failing which, we will be unable to process the withdrawal; and"
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="KYC Conditions"
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="www.force11.in validates the user account upon initial withdrawal through KYC verification. force11 also reserves the right to carry out the KYC procedure when a user reaches an aggregate lifetime withdrawal of Rs. 10,000. In case of withdrawal through a bank account or UPI, please ensure that the name on Your KYC document matches/is the same as the name of the account holder submitted for withdrawing Winnings. In the event the name on the KYC document does not match the account holder’s name, the same shall be considered invalid. In such an event, you may retry adding your bank account details/UPI ID to ensure the name matches the name on your KYC document."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="KYC verification is mandatory as proof of identity for making withdrawals from Your Account to Your bank/wallet account. KYC verification may be done through the Platform by providing certain details: (i) photograph of a valid government ID (Aadhaar Card, PAN Card, etc.); and (ii) other User Details."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Guideline for the ‘KYC Process’ Proof of ID:
+\n\t1. 	Address &amp; Signature is there
+\n\t2. 	Resident State is not a restricted one: Assam, Odisha, Tamil Nadu, Nagaland, Sikkim, Andhra Pradesh, or Telangana
+\n\t3. 	Full Name matches User’s name
+\n\t4. 	Document does not expire in the next 3 months
+\n\t5. 	Owner is over 18 years of age.
+"
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="If you opt to provide your Aadhar card/Number for completion of KYC, you hereby: (i) Understand and agree that your Aadhar has been submitted only for the completion of Your KYC verification; (ii) You authorise Us to temporarily access Your Aadhar card and You understand that We will not be storing Your Aadhar number unless as prescribed by law. (iii) force11 does not issue receipts for entries in the Contests. The entries are accounted for within the Account of the Platform. It is the responsibility of the User to ensure that the entries are accurate and the Winnings are duly credited to his/her Account. (iv) Any tax/levies/duty etc., as applicable on material prizes, shall be paid by the winner of the game."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Any promotional code provided to you to purchase or redeem for using the Software Facilities and/or Services may be subject to additional terms and conditions associated with the promotion, offer, or coupon. When you provide a payment card, promotional code, or other payment methods to force11 to make a purchase, you represent to force11 that you are the authorized user of the payment method, and you authorize force11 to charge your payment method for the purchase amount, including applicable deductions or taxes (if any). You are responsible for all transactions made through your force11 account."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="The decision of force11 with respect to the awarding of prizes shall be final, binding, and non-contestable. Participants playing the paid formats of the Contest(s) confirm that they are not residents of any of the following Indian states - Assam, Odisha, Tamil Nadu, Nagaland, Sikkim, Andhra Pradesh, or Telangana. If it is found that a Participant playing the paid formats of the Contest(s) is a resident of any of the abovementioned states, force11 shall disqualify such Participant and forfeit any prize won by such User. Further force11 may, at its sole and absolute discretion, suspend or terminate such Participant's account with force11 by applying proper justifications (if needed)."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Any amount remaining unused in the User's Game Account or Winnings Account on the date of deactivation or deletion shall be reimbursed to the User by an in transfer to the User's bank account on record with force11, subject to the processing fee (if any) applicable on such transfers as set out herein. If it is found that a Participant playing the paid formats of the Contest(s) is under the age of eighteen (18), force11 shall be entitled, at its sole and absolute discretion, to disqualify such Participant and forfeit his/her prize."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Further, force11 may, at its sole and absolute discretion, suspend or terminate such Participant. All prizes are non-transferable and non-refundable. Prizes cannot be exchanged/redeemed for cash or kind. No cash claims can be made in lieu of prizes in kind. force11 further reserves the right to investigate and validate accounts of any suspicious amount which may be deemed necessary as per the KYC and AML regulations laid out by RBI."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="18. TAXES PAYABLE"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="All prizes shall be subject to deduction of tax (‘TDS’) as per the Income Tax Act 1961. As of April 1, 2023, the TDS rate prescribed by the Government of India with respect to any prize money amount is 30% of the net winning amount. In case of any revisions by the Government of India to the aforementioned rate in the future, TDS will be deducted by force11 in accordance with the then-current prescribed TDS rate &amp; threshold. The Winners shall be responsible for payment of any other applicable tax, including but not limited to, income tax, gift tax, etc. in respect of the prize money in real-time."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="19.    CUSTOMER SUPPORT &amp; COMPLAINTS"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="If you have any concerns or questions regarding these Terms, you should contact our Customer Service Department via the links on the Website and use your Registered Email Address in all communication with us."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Disputes must be lodged within three (3) days from the date of the game in question which was been played by the complainant user. No claims will be honoured after this period. The Customer is solely responsible for their Account transactions. In the event of a dispute arising between you and us, our Customer Service Department will attempt to reach an agreed solution. Should our Customer Service Department be unable to reach an agreed solution with you, the matter will be escalated to our Legal Team."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="20.   Governing Law and Jurisdiction"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="You agree that this Agreement will be deemed to have been made and executed in the Bangalore, India and any claim shall be settled herein. You and Force11 agree to resolve disputes between us in individual arbitration (not in court). We believe the alternative dispute-resolution process of arbitration will resolve any dispute fairly and more quickly and efficiently than formal court litigation. We have put this up front (and in caps) because it is important:"
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="TO ENTER INTO THIS LICENSE AGREEMENT, YOU MUST BE AN ADULT OF THE LEGAL AGE OF MAJORITY IN YOUR COUNTRY/ STATE OF RESIDENCE. YOU ARE LEGALLY AND FINANCIALLY RESPONSIBLE FOR ALL ACTIONS USING OR ACCESSING OUR SOFTWARE, INCLUDING THE ACTIONS OF ANYONE YOU ALLOW TO ACCESS TO YOUR ACCOUNT. YOU AFFIRM THAT YOU HAVE REACHED THE LEGAL AGE OF MAJORITY, AND UNDERSTAND AND ACCEPT THIS AGREEMENT (INCLUDING ITS DISPUTE RESOLUTION TERMS). IF YOU ARE UNDER THE LEGAL AGE OF MAJORITY, YOU ARE NOT ELIGIBLE TO ENTER THIS AGREEMENT. ANY CLAIM MADE BY ANY USER BELOW THE AGE OF MATURITY SHALL DEEM TO BE NULL AND VOID."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="If you use third-party Software or Services, the privacy policy of the applicable licensor or publisher may also govern your use of that Software or Services. By downloading or using the Software, you also agree to Force11’s Terms of Service and acknowledge that you have read Force11’s Privacy Policy."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Any law or regulation which provides that the language of a contract shall be construed against the drafter will not apply to this Agreement."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="21.   BINDING, INDIVIDUAL ARBITRATION"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="PLEASE READ THIS SECTION CAREFULLY. IT AFFECTS YOUR RIGHTS, INCLUDING YOUR RIGHT TO FILE A LAWSUIT IN COURT."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Most issues can be resolved quickly and amicably by contacting Force11 customer support at info@Force11tech.in But we understand that sometimes disputes cannot be easily resolved internally. This Section explains how You and Force11 agree to resolve those disputes, including (where applicable) binding, individual arbitration."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Arbitration is an alternative dispute resolution (ADR) procedure that allows us to resolve issues without the formality of going to court. Any dispute between You and Force11 is submitted to a neutral arbitrator (not a judge or jury) for fair and fast resolution. Arbitration is more efficient for both, you and Force11."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Informal Resolution"
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="If you have an issue that our customer support cannot resolve, prior to starting arbitration You and Force11 agree to attempt to resolve the dispute informally to help get us to a resolution and control costs for both parties. You and Force11 agree to make a good-faith effort to negotiate any dispute between us for at least 30 days (‘Informal Resolution’). Those informal negotiations will start on the day You or Force11 receive a written Notice of a Dispute occurrence in accordance with this Agreement."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="You will send your Notice of Dispute to DinousTech Private Limited., Legal Department, ATTN: NOTICE OF DISPUTE, Tower B, Ardent Office One, Hoodi Circle, Mahadevapura, Bangalore 560048. Include your name, the account name you use while using the Software, your address, how to contact you, what the problem is, and what you want Force11 to do. If Force11 has a dispute with You, Force11 will send our Notice of Dispute to your registered email address and any billing address You have provided us."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="If the dispute is not resolved within by Informal Resolution, You or Force11 may start arbitration in accordance with this Agreement."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="THE ARBITRATION PROCEEDINGS IN THIS SECTION WILL BE CONDUCTED ON AN INDIVIDUAL BASIS ONLY."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="You and Force11 agree that Disputes will be settled by binding, individual arbitration conducted by the Arbitration and Conciliation Act, 1996 as conveyed by this Agreement."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="This means that You and Force11 agree to a dispute-resolution process where we submit any Dispute to a neutral arbitrator (a mutually agreed arbitrator) that makes the final decision to resolve the Dispute. This shall enable us to use experienced professionals to arbitrate disputes, which helps You and Force11 resolve any disputes fairly, but more quickly and efficiently than going to court. The arbitrator may award the same remedies to you individually as a court could, but only to the extent required to satisfy your individual claim."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="The arbitrator’s decision is final, except for a limited review by courts under the Arbitration and Conciliation Act, 1996, and can be enforced like any other court order or judgment. You and Force11 agree that whether a dispute is subject to arbitration under this Agreement will be determined by the arbitrator rather than a court."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nothing in this clause shall stop www.force11.in from informing the executive authorities regarding any non-compliance as per clauses (3) &amp; (4) and/or in the event of any financial or cyber-crime as per IT Act, 2000 &amp; the Indian Penal Code, when we may deem fit and necessary."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="22. SEVERABILITY"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="If all or any provision of this Binding, Individual Arbitration Agreement is found invalid, unenforceable, or illegal, then You and Force11 agree that the provision will be severed and the rest of the agreement shall remain in effect and be construed as if any severed provision had not been included. The sole exception is that if the Class Action Waiver is found invalid, unenforceable, or illegal, You and Force11 agree that it will not be severable; this entire Binding Individual Arbitration section will be void and unenforceable and any dispute will be resolved in court subject to the venue and choice of clauses specified in this Agreement. Under no circumstances shall arbitration be conducted on a class basis without Force11’s express consent."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="23.   NON-ASSIGNMENT"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="You cannot assign, transfer, charge, or sub-contract all or any of your rights or obligations under this Agreement, and any attempt without that consent will be null and void. If restrictions on the transfer of the Software in this Agreement are not enforceable under the law of your country, then this Agreement will be binding on any transferee of the Software. Force11 may at any time assign, transfer, charge, or sub-contract all or any of its rights or obligations under this Agreement."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Caution: A User is hereby debarred, under this End User Agreement, to sell, transfer or assign his user account to any other individual. Be informed, that your user data is specifically allotted to your usage and is not transferable to any third party. If we find reasons to believe that a user has been non-compliant to this clause, force11 may, at its own discretion, and without any further notice, cancel, stop, or delete the account which might have been assigned to another user. On that occasion, our Refund Policy shall not follow."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="24. DEFINITIONS"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="As used in this Agreement, the following capitalized words have the following meanings:"
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="‘Force11’ means, DinousTech Private Limited, Inc., a private limited company, its principal business offices at Tower B, Ardent Office One, Hoodi Circle, Mahadevapura, Bangalore 560048, being the developers of force11."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="‘Feedback’ means any feedback, or suggestions that you provide to Force11 regarding the Software, Services or other Force11 products and services."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="‘Product’ means the mobile application force11 developed by DinousTech. Any mention of Product as a subject or anything pertaining to the usage of a product, as being referred to shall mean force11."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="‘Software Specific Terms’ means additional terms and conditions specific to a particular Software or Service."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="‘Services’ means any services made available to you through the Software, including services to purchase games, download, or use video games or other Software or Services."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="‘Software’ means the Real Money Application game named ‘force11’ which is the subject matter of the End User Agreement. All the terms and clauses laid down before were in connection with force11. The term ‘Software’ also includes any patches, updates, and upgrades to such Software, and all related content and documentation provided with or for the Software, additionally including but not limited to all software code, titles, themes, objects, characters, names, dialogue, catchphrases, locations, stories, artwork, animation, concepts, sounds, audio-visual effects, methods of operation, and musical compositions that are related to such Software, and any copies of any of the foregoing."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="‘Confidential Information’ means (a) the Products and (b) the confidential or proprietary information delivered under this Agreement except for information which (i) was known to the recipient at the time of disclosure; (ii) is or becomes publicly available without fault of the recipient; and (iii) is lawfully obtained by the recipient from a third party without confidentiality restrictions."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="25.  MISCELLANEOUS"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="●	This Agreement, together with the Terms &amp; Conditions, Privacy Policy, and any Software Specific Terms or other additional terms you may have agreed to with Force11, constitutes the entire agreement between you and Force11 relating to the subject matter covered by this Agreement. All other communications, proposals, and representations with respect to the subject matter covered by this Agreement are excluded."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="●	The original of this Agreement is in English; any translations are provided for reference purposes only. You waive any right you may have under the law of your country to have this Agreement written or construed in the language of any other country."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="●	This Agreement describes certain legal rights. You may have other rights under the laws of your jurisdiction. This Agreement does not change your rights under the laws of your jurisdiction if the laws of your jurisdiction do not permit it to do so. Limitations and exclusions of warranties and remedies in this Agreement may not apply to you because your jurisdiction may not allow them in your circumstance. In the event that certain provisions of this Agreement are held by a court or tribunal of competent jurisdiction to be unenforceable, those provisions shall be enforced only to the furthest extent possible under applicable law and the remaining terms of this Agreement will remain in full force and effect."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="●	Any act by Force11 to exercise, or failure or delay in exercise of, any of its rights under this Agreement, at law or in equity will not be deemed a waiver of those or any other rights or remedies available in contract, at law or in equity."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="●	You agree that this Agreement does not confer any rights or remedies on any person other than the parties to this Agreement, except as expressly stated."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="●	Our obligations are subject to existing laws and legal processes, and Force11 may comply with law enforcement or regulatory requests or requirements despite any contrary term in this Agreement."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="26. AMENDMENTS OF THIS AGREEMENTS"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Force11 may issue an amended Agreement at any time at its discretion by posting the amended Agreement on its website or by providing you with digital access to the amended Agreement through the Software or other means. If any amendment to this Agreement is not acceptable to you, you may terminate this Agreement in accordance with Section 8 or 9 before such amended Agreement becomes effective, upon which you must stop using the Software. Irrespectively by using the Software after the amended Agreement becomes effective or otherwise, this shall indicate your acceptance of the amended Agreement, and that you are agreeing to be bound by the terms of the amended Agreement."
+                android:justificationMode="inter_word"
+                android:textColor="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/poppins_medium"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

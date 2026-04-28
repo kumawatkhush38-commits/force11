@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:elevation="5dp"
+        android:outlineSpotShadowColor="@color/shadowColor"
+        android:orientation="vertical"
+        android:background="@drawable/card_bg"
+        android:layout_margin="@dimen/_10sdp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:background="#8012408A">
+
+            <TextView
+                android:layout_width="0px"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:padding="@dimen/_10sdp"
+                android:textSize="@dimen/_10sdp"
+                android:id="@+id/questionsNumber"
+                android:fontFamily="@font/poppins_semibold"
+                android:text="Question 1"
+                android:textColor="@color/white"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/_10sdp"
+                android:textSize="@dimen/_10sdp"
+                android:fontFamily="@font/poppins_semibold"
+                android:text="0 : 10"
+                android:gravity="center"
+                android:drawablePadding="@dimen/_5sdp"
+                android:id="@+id/timer"
+                android:drawableLeft="@drawable/ic_timer"
+                android:textColor="@color/black"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/_10sdp"
+            android:textSize="@dimen/_10sdp"
+            android:id="@+id/question"
+            android:fontFamily="@font/poppins_medium"
+            android:text="How many runs will be there in this over?"
+            android:textColor="@color/black"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="@dimen/_10sdp"
+            android:textSize="@dimen/_10sdp"
+            android:fontFamily="@font/poppins_medium"
+            android:text="Answer's"
+            android:textColor="@color/black"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="@dimen/_10sdp"
+            android:id="@+id/answers"
+            app:spanCount="5"
+            tools:itemCount="37"
+            app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+            tools:listitem="@layout/answer_single"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:text="Submit"
+            android:id="@+id/btnSubmit"
+            android:fontFamily="@font/poppins_medium"
+            android:textSize="@dimen/_11sdp"
+            android:textColor="@color/white"
+            android:paddingTop="10dp"
+            android:outlineSpotShadowColor="@color/shadowColor"
+            android:elevation="5dp"
+            android:backgroundTint="@color/line_up_color"
+            android:background="@drawable/gradient_button"
+            android:layout_gravity="center"
+            android:textAlignment="center"
+            android:paddingHorizontal="@dimen/_40sdp"
+            android:layout_marginBottom="@dimen/_30sdp"
+            android:layout_marginTop="@dimen/_10sdp"/>
+        
+    </LinearLayout>
+
+</LinearLayout>

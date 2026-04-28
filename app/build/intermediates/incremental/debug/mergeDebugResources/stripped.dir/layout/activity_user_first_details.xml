@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_image"
+    tools:context=".Activity.UserFirstDetailsActivity">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/main_background"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="@dimen/_160sdp"
+            android:layout_height="0px"
+            android:layout_weight="1"
+            android:layout_gravity="center_horizontal"
+            android:src="@drawable/logo_dhoom11"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/light_green"
+            android:paddingVertical="@dimen/_10sdp"
+            android:paddingHorizontal="@dimen/_20sdp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Create Profile"
+                android:textSize="@dimen/_20sdp"
+                android:textColor="@color/black"
+                android:fontFamily="@font/poppins_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginVertical="@dimen/_10sdp"
+                android:text=""
+                android:textSize="@dimen/_10sdp"
+                android:textColor="@color/blue_text_color"
+                android:fontFamily="@font/poppins_regular"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/editText_bg"
+                android:hint="Enter Team Name"
+                android:textColorHint="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:id="@+id/teamName"
+                android:inputType="textCapCharacters"
+                android:maxLength="12"
+                android:fontFamily="@font/poppins_regular"
+                android:textColor="@color/white"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/editText_bg"
+                android:hint="Enter your Date of Birth"
+                android:inputType="textCapCharacters"
+                android:textColorHint="@color/blue_text_color"
+                android:textSize="@dimen/_10sdp"
+                android:id="@+id/dob"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:fontFamily="@font/poppins_regular"
+                android:textColor="@color/white"/>
+
+            <Spinner
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edit_bg"
+                android:elevation="5dp"
+                android:outlineSpotShadowColor="@color/shadowColor"
+                android:id="@+id/state"
+                android:entries="@array/india_states"
+                android:layout_marginTop="@dimen/_10sdp"/>
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_36sdp"
+                android:layout_marginVertical="@dimen/_10sdp"
+                android:backgroundTint="@color/theme_color"
+                android:background="@drawable/gradient_button"
+                android:text="Create Profile"
+                android:outlineSpotShadowColor="@color/shadowColor"
+                android:elevation="5dp"
+                android:id="@+id/btnCreateProfile"
+                android:fontFamily="@font/poppins_medium"
+                android:textSize="@dimen/_12sdp"
+                android:textColor="@color/black"
+                android:textAllCaps="false"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:layout_marginBottom="@dimen/_10sdp"
+                android:text="By logging in, you agree to the T&amp;C’s and Privacy Policy."
+                android:textSize="@dimen/_9sdp"
+                android:textColor="@color/blue_text_color"
+                android:fontFamily="@font/poppins_regular"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>

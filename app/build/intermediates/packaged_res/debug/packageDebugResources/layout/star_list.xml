@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:id="@+id/rl"
+        android:gravity="center"
+        android:background="@color/black_bg"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/_4sdp">
+
+        <RelativeLayout
+            android:layout_width="@dimen/_35sdp"
+            android:layout_height="@dimen/_35sdp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginLeft="@dimen/_2sdp"
+            android:layout_marginRight="@dimen/_2sdp">
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/playerImage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:civ_border_color="@color/white"
+                app:civ_border_width="@dimen/_1sdp"
+                android:src="@drawable/default_user"
+                android:layout_gravity="center"
+                />
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="0px"
+            android:layout_weight="1"
+            android:padding="@dimen/_4sdp"
+            android:layout_gravity="center_vertical"
+            android:orientation="vertical"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/playerName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:fontFamily="@font/poppins_semibold"
+                android:singleLine="true"
+                android:text="Player Name"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_10sdp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/teamName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:text="AUS"
+                    android:layout_alignParentBottom="true"
+                    android:paddingVertical="@dimen/_1sdp"
+                    android:backgroundTint="@color/green_color"
+                    android:background="@drawable/btn_accent"
+                    android:paddingHorizontal="@dimen/_4sdp"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/_6sdp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/points"
+                    android:text=""
+                    android:layout_marginLeft="@dimen/_5sdp"
+                    android:singleLine="true"
+                    android:textSize="@dimen/_9sdp"
+                    android:fontFamily="@font/poppins_regular"
+                    android:textColor="@color/white"
+                    android:layout_weight="1"
+                    android:layout_gravity="center_vertical"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="@dimen/_108sdp"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/_8sdp"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <androidx.appcompat.widget.AppCompatRatingBar
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/white"
+                android:layout_marginRight="@dimen/_minus40sdp"
+                android:layout_marginBottom="@dimen/_minus20sdp"
+                android:progressTint="@color/colorAccent"
+                android:progressBackgroundTint="@color/green_color"
+                android:rating="0"
+                android:stepSize="1"
+                android:numStars="3"
+                android:id="@+id/stars"
+                style="@style/Widget.AppCompat.RatingBar"
+                android:scaleX="0.6"
+                android:scaleY="0.6"
+                android:transformPivotX="0dp"
+                android:transformPivotY="0dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

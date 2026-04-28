@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.PreviewActivity">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/ground_bg"
+        android:scaleType="fitXY"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <include layout="@layout/toolbar"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="#CC013F00"
+            android:paddingHorizontal="@dimen/_2sdp"
+            android:paddingVertical="@dimen/_6sdp">
+
+
+            <LinearLayout
+                android:layout_width="@dimen/_45sdp"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="@dimen/_3sdp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Players"
+                    android:fontFamily="@font/poppins_regular"
+                    android:textColor="@color/green_text_color"
+                    android:textSize="@dimen/_9sdp"
+                    android:padding="@dimen/_1sdp"/>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="@dimen/_1sdp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:textSize="@dimen/_10sdp"
+                        android:id="@+id/playerSelected"
+                        android:textColor="@color/white"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="/11"
+                        android:id="@+id/totalPlayers"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:textSize="@dimen/_10sdp"
+                        android:textColor="@color/green_text_color"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0px"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="@dimen/_25sdp"
+                    android:layout_height="@dimen/_25sdp"
+                    android:src="@drawable/team_sample"
+                    android:id="@+id/team1Logo"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginRight="@dimen/_5sdp"/>
+
+                <TextView
+                    android:layout_width="@dimen/_50sdp"
+                    android:layout_height="wrap_content"
+                    android:text="GT"
+                    android:gravity="center"
+                    android:id="@+id/homeTeamName"
+                    android:paddingVertical="@dimen/_6sdp"
+                    android:background="@drawable/btn_accent"
+                    android:layout_marginLeft="@dimen/_3sdp"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:textSize="@dimen/_10sdp"
+                    android:textColor="@color/black"/>
+
+                <TextView
+                    android:layout_width="0px"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="5"
+                    android:padding="@dimen/_3sdp"
+                    android:id="@+id/homeTeamCount"
+                    android:gravity="center"
+                    android:textColor="@color/white"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textSize="@dimen/_10sdp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=":"
+                    android:gravity="center"
+                    android:textColor="@color/white"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textSize="@dimen/_10sdp"/>
+
+                <TextView
+                    android:layout_width="0px"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="6"
+                    android:padding="@dimen/_3sdp"
+                    android:id="@+id/awayTeamCount"
+                    android:gravity="center"
+                    android:textColor="@color/white"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textSize="@dimen/_10sdp"/>
+
+                <TextView
+                    android:layout_width="@dimen/_50sdp"
+                    android:layout_height="wrap_content"
+                    android:text="Team 1"
+                    android:id="@+id/awayTeamName"
+                    android:gravity="center"
+                    android:paddingVertical="@dimen/_6sdp"
+                    android:background="@drawable/btn_accent"
+                    android:layout_marginRight="@dimen/_3sdp"
+                    android:fontFamily="@font/poppins_semibold"                    android:textSize="@dimen/_10sdp"
+                    android:textColor="@color/black"/>
+
+                <ImageView
+                    android:layout_width="@dimen/_25sdp"
+                    android:layout_height="@dimen/_25sdp"
+                    android:src="@drawable/team_sample"
+                    android:id="@+id/team2Logo"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginRight="@dimen/_5sdp"/>
+
+            </LinearLayout>
+
+
+
+            <LinearLayout
+                android:layout_width="@dimen/_34sdp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingHorizontal="@dimen/_3sdp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tv_credit"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Credit"
+                    android:fontFamily="@font/poppins_regular"
+                    android:textColor="@color/green_text_color"
+                    android:textSize="@dimen/_8sdp"
+                    android:padding="@dimen/_1sdp"/>
+
+                <TextView
+                    android:id="@+id/creditsLeft"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:padding="@dimen/_1sdp"
+                    android:text="100"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/_8sdp" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="@dimen/_34sdp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingHorizontal="@dimen/_3sdp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tv_point"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Points"
+                    android:fontFamily="@font/poppins_regular"
+                    android:textColor="@color/green_text_color"
+                    android:textSize="@dimen/_8sdp"
+                    android:padding="@dimen/_1sdp"/>
+
+                <TextView
+                    android:id="@+id/total_points"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:padding="@dimen/_1sdp"
+                    android:text="0"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/_8sdp" />
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:id="@+id/allPlayersLL"
+            android:orientation="vertical"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/gradient_button_primary"
+            android:outlineSpotShadowColor="@color/shadowColor"
+            android:elevation="5dp"
+            android:layout_margin="@dimen/_10sdp"
+            android:text="Preview Question"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_9sdp"
+            android:id="@+id/allQuestions"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/light_green"
+            android:fontFamily="@font/poppins_medium"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

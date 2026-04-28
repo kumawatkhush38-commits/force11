@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Fragment.IDProofFragment">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="@dimen/_10sdp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:elevation="5dp"
+            android:outlineSpotShadowColor="@color/shadowColor"
+            android:background="@drawable/card_bg"
+            android:padding="@dimen/_10sdp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Choose Your Document Type"
+                android:layout_marginHorizontal="@dimen/_2sdp"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:layout_marginBottom="@dimen/_3sdp"
+                android:visibility="gone"
+                android:textSize="@dimen/_10sdp"
+                android:fontFamily="@font/poppins_medium"
+                android:textColor="@color/white"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:orientation="horizontal"
+                android:layout_marginHorizontal="@dimen/_2sdp"
+                android:layout_marginVertical="@dimen/_5sdp">
+
+                <TextView
+                    android:layout_width="0px"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:elevation="5dp"
+                    android:outlineSpotShadowColor="@color/shadowColor"
+                    android:background="@drawable/edit_bg"
+                    android:padding="@dimen/_10sdp"
+                    android:gravity="center"
+                    android:text="Pan Card"
+                    android:id="@+id/panCard"
+                    android:textSize="@dimen/_10sdp"
+                    android:textColor="@color/blue_text_color"/>
+
+                <TextView
+                    android:layout_width="0px"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/edit_bg"
+                    android:elevation="5dp"
+                    android:outlineSpotShadowColor="@color/shadowColor"
+                    android:padding="@dimen/_10sdp"
+                    android:layout_marginHorizontal="@dimen/_8sdp"
+                    android:gravity="center"
+                    android:id="@+id/aadharCard"
+                    android:text="Aadhar Card"
+                    android:textSize="@dimen/_10sdp"
+                    android:textColor="@color/blue_text_color"/>
+
+                <TextView
+                    android:layout_width="0px"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:elevation="5dp"
+                    android:outlineSpotShadowColor="@color/shadowColor"
+                    android:background="@drawable/edit_bg"
+                    android:padding="@dimen/_10sdp"
+                    android:gravity="center"
+                    android:text="Voter ID"
+                    android:id="@+id/voterID"
+                    android:textSize="@dimen/_10sdp"
+                    android:textColor="@color/blue_text_color"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="PAN card"
+                android:layout_marginHorizontal="@dimen/_2sdp"
+                android:layout_marginTop="@dimen/_15sdp"
+                android:layout_marginBottom="@dimen/_3sdp"
+                android:textSize="@dimen/_10sdp"
+                android:fontFamily="@font/poppins_medium"
+                android:textColor="@color/black"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/name"
+                android:inputType="textPersonName"
+                android:textSize="@dimen/_10sdp"
+                android:textColor="@color/black"
+                android:layout_margin="@dimen/_2sdp"
+                android:textColorHint="@color/gray"
+                android:elevation="5dp"
+                android:outlineSpotShadowColor="@color/shadowColor"
+                android:hint="Enter your name"
+                android:fontFamily="@font/poppins_regular"
+                android:padding="@dimen/_10sdp"
+                android:background="@drawable/edit_bg"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/panNumber"
+                android:maxLength="10"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:textSize="@dimen/_10sdp"
+                android:textColor="@color/black"
+                android:layout_margin="@dimen/_2sdp"
+                android:textColorHint="@color/gray"
+                android:hint="Enter your PAN number"
+                android:elevation="5dp"
+                android:outlineSpotShadowColor="@color/shadowColor"
+                android:fontFamily="@font/poppins_regular"
+                android:padding="@dimen/_10sdp"
+                android:background="@drawable/edit_bg"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/editText_bg"
+                android:hint="Enter your Date of Birth"
+                android:inputType="textCapCharacters"
+                android:textColorHint="@color/gray"
+                android:textSize="@dimen/_10sdp"
+                android:id="@+id/dob"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:fontFamily="@font/poppins_regular"
+                android:textColor="@color/black"/>
+
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text."
+                android:layout_marginHorizontal="@dimen/_2sdp"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:layout_marginBottom="@dimen/_3sdp"
+                android:textSize="@dimen/_8sdp"
+                android:justificationMode="inter_word"
+                android:fontFamily="@font/poppins_regular"
+                android:textColor="@color/blue_text_color"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginVertical="@dimen/_5sdp">
+
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="0px"
+                    android:layout_height="wrap_content"
+                    android:elevation="5dp"
+                    android:outlineSpotShadowColor="@color/shadowColor"
+                    android:layout_margin="@dimen/_2sdp"
+                    android:padding="@dimen/_10sdp"
+                    android:background="@drawable/card_bg"
+                    android:id="@+id/frontImageLL"
+                    android:gravity="center"
+                    android:layout_weight="1">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_88sdp"
+                        android:layout_marginTop="@dimen/_25sdp"
+                        android:padding="@dimen/_3sdp"
+                        android:id="@+id/frontImage"
+                        android:src="@drawable/ic_camera" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Front Image"
+                        android:textColor="@color/white"
+                        android:fontFamily="@font/poppins_medium"
+                        android:textSize="@dimen/_10sdp"
+                        android:padding="@dimen/_1sdp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:layout_marginTop="@dimen/_4sdp"
+                        android:text="Make sure the image is clear"
+                        android:textColor="@color/blue_text_color"
+                        android:fontFamily="@font/poppins_regular"
+                        android:textSize="@dimen/_9sdp"
+                        android:padding="@dimen/_1sdp"/>
+
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="@dimen/_4sdp"
+                    android:layout_height="wrap_content"/>
+
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="0px"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="@dimen/_2sdp"
+                    android:padding="@dimen/_10sdp"
+                    android:elevation="5dp"
+                    android:visibility="gone"
+                    android:outlineSpotShadowColor="@color/shadowColor"
+                    android:background="@drawable/card_bg"
+                    android:id="@+id/backImageLL"
+                    android:gravity="center"
+                    android:layout_weight="1">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_60sdp"
+                        android:layout_marginTop="@dimen/_15sdp"
+                        android:src="@drawable/ic_camera"
+                        android:id="@+id/backImage"
+                        android:padding="@dimen/_3sdp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Back Image"
+                        android:textColor="@color/white"
+                        android:fontFamily="@font/poppins_medium"
+                        android:textSize="@dimen/_10sdp"
+                        android:padding="@dimen/_1sdp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:layout_marginTop="@dimen/_4sdp"
+                        android:text="Make sure the image is clear"
+                        android:textColor="@color/blue_text_color"
+                        android:fontFamily="@font/poppins_regular"
+                        android:textSize="@dimen/_9sdp"
+                        android:padding="@dimen/_1sdp"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:textColor="@color/black"
+                android:text="Next"
+                android:textAllCaps="false"
+                android:paddingTop="10dp"
+                android:textSize="@dimen/_11sdp"
+                android:fontFamily="@font/poppins_medium"
+                android:layout_marginHorizontal="@dimen/_2sdp"
+                android:outlineSpotShadowColor="@color/shadowColor"
+                android:elevation="5dp"
+                android:layout_marginVertical="@dimen/_15sdp"
+                android:id="@+id/btnSubmit"
+                android:textAlignment="center"
+                android:backgroundTint="@color/line_up_color"
+                android:background="@drawable/gradient_button"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:id="@+id/rejectedDetails"
+                android:visibility="gone"
+                android:layout_height="wrap_content"
+                android:text="Your details are rejected please fill again"
+                android:layout_marginHorizontal="@dimen/_2sdp"
+                android:layout_marginTop="@dimen/_15sdp"
+                android:layout_marginBottom="@dimen/_3sdp"
+                android:textSize="@dimen/_8sdp"
+                android:fontFamily="@font/poppins_medium"
+                android:textColor="@color/red"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</FrameLayout>

@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/main_background"
+    tools:context=".StaticPages.HowToPlayActivity">
+
+    <include layout="@layout/toolbar"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="@dimen/_10sdp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins_bold"
+                android:padding="@dimen/_5sdp"
+                android:text="Cricket : "
+                android:textColor="@color/black"
+                android:textSize="@dimen/_12sdp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Choose the match you want to play."
+                android:justificationMode="inter_word"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/roboto_regular"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="2. Create your own Fantasy Team of 11 players."
+                android:justificationMode="inter_word"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/roboto_regular"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="3. Join a contest of your choice."
+                android:justificationMode="inter_word"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/roboto_regular"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="4. Earn points as the match progresses."
+                android:justificationMode="inter_word"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/roboto_regular"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="5. Check your performance on the contest leaderboard."
+                android:justificationMode="inter_word"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/roboto_regular"/>
+
+<!--            <TextView-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="Quick Cricket : "-->
+<!--                android:textColor="@color/white"-->
+<!--                android:layout_marginTop="@dimen/_10sdp"-->
+<!--                android:textSize="@dimen/_12sdp"-->
+<!--                android:padding="@dimen/_5sdp"-->
+<!--                android:fontFamily="@font/poppins_bold"/>-->
+
+<!--            <TextView-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="1. Choose the match you want to play."-->
+<!--                android:justificationMode="inter_word"-->
+<!--                android:textColor="@color/black"-->
+<!--                android:textSize="@dimen/_10sdp"-->
+<!--                android:padding="@dimen/_5sdp"-->
+<!--                android:fontFamily="@font/roboto_regular"/>-->
+
+<!--            <TextView-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="2. Create your own Fantasy Team of 5 players."-->
+<!--                android:justificationMode="inter_word"-->
+<!--                android:textColor="@color/black"-->
+<!--                android:textSize="@dimen/_10sdp"-->
+<!--                android:padding="@dimen/_5sdp"-->
+<!--                android:fontFamily="@font/roboto_regular"/>-->
+
+<!--            <TextView-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="3. Answer the questions as per your predictions."-->
+<!--                android:justificationMode="inter_word"-->
+<!--                android:textColor="@color/black"-->
+<!--                android:textSize="@dimen/_10sdp"-->
+<!--                android:padding="@dimen/_5sdp"-->
+<!--                android:fontFamily="@font/roboto_regular"/>-->
+
+<!--            <TextView-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="4. Earn points for every correct answer."-->
+<!--                android:justificationMode="inter_word"-->
+<!--                android:textColor="@color/black"-->
+<!--                android:textSize="@dimen/_10sdp"-->
+<!--                android:padding="@dimen/_5sdp"-->
+<!--                android:fontFamily="@font/roboto_regular"/>-->
+
+<!--            <TextView-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="5. Check your performance on the contest leaderboard."-->
+<!--                android:justificationMode="inter_word"-->
+<!--                android:textColor="@color/black"-->
+<!--                android:textSize="@dimen/_10sdp"-->
+<!--                android:padding="@dimen/_5sdp"-->
+<!--                android:fontFamily="@font/roboto_regular"/>-->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:fontFamily="@font/poppins_bold"
+                android:padding="@dimen/_5sdp"
+                android:text="Create Team : "
+                android:textColor="@color/black"
+                android:textSize="@dimen/_12sdp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Select the match you want to play."
+                android:justificationMode="inter_word"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/roboto_regular"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="2. Select players to make your team, there can only be a maximum of 7 players from a team."
+                android:justificationMode="inter_word"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/roboto_regular"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="3. There are 4 player types:
+\n\t\t- Wicket Keeper (WK) = Choose min 1 and max 8
+\n\t\t- Batsman (BAT) = Choose min 1 to max 8
+\n\t\t- All Rounder (ALL) = Choose min 1 to max 8
+\n\t\t- Bowler (BWL) = Choose min 1 to max 8"
+                android:justificationMode="inter_word"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/roboto_regular"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="4. Pick your Caption and Vice Caption"
+                android:justificationMode="inter_word"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_10sdp"
+                android:padding="@dimen/_5sdp"
+                android:fontFamily="@font/roboto_regular"/>
+
+<!--            <TextView-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="Tips and Tricks : "-->
+<!--                android:textColor="@color/white"-->
+<!--                android:layout_marginTop="@dimen/_10sdp"-->
+<!--                android:textSize="@dimen/_12sdp"-->
+<!--                android:padding="@dimen/_5sdp"-->
+<!--                android:fontFamily="@font/poppins_bold"/>-->
+
+<!--            <TextView-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="1. Check the players' credits, rates and points before choosing your team."-->
+<!--                android:justificationMode="inter_word"-->
+<!--                android:textColor="@color/black"-->
+<!--                android:textSize="@dimen/_10sdp"-->
+<!--                android:padding="@dimen/_5sdp"-->
+<!--                android:fontFamily="@font/roboto_regular"/>-->
+
+<!--            <TextView-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="2. Stay updated on the player’s performance, strike and economy rates to choose the best."-->
+<!--                android:justificationMode="inter_word"-->
+<!--                android:textColor="@color/black"-->
+<!--                android:textSize="@dimen/_10sdp"-->
+<!--                android:padding="@dimen/_5sdp"-->
+<!--                android:fontFamily="@font/roboto_regular"/>-->
+
+<!--            <TextView-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="3. Check the team lineups before the match starts to make sure all your team members are playing."-->
+<!--                android:justificationMode="inter_word"-->
+<!--                android:textColor="@color/black"-->
+<!--                android:textSize="@dimen/_10sdp"-->
+<!--                android:padding="@dimen/_5sdp"-->
+<!--                android:fontFamily="@font/roboto_regular"/>-->
+
+<!--            <TextView-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="4. Practice your gaming in free and small contests and build up your skills."-->
+<!--                android:justificationMode="inter_word"-->
+<!--                android:textColor="@color/black"-->
+<!--                android:textSize="@dimen/_10sdp"-->
+<!--                android:padding="@dimen/_5sdp"-->
+<!--                android:fontFamily="@font/roboto_regular"/>-->
+
+<!--            <TextView-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="5. Make multiple teams in a contest to increase your chances of winning."-->
+<!--                android:justificationMode="inter_word"-->
+<!--                android:textColor="@color/black"-->
+<!--                android:textSize="@dimen/_10sdp"-->
+<!--                android:padding="@dimen/_5sdp"-->
+<!--                android:fontFamily="@font/roboto_regular"/>-->
+
+<!--            <TextView-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="6. Check the weather and pitch conditions before joining contests."-->
+<!--                android:justificationMode="inter_word"-->
+<!--                android:textColor="@color/black"-->
+<!--                android:textSize="@dimen/_10sdp"-->
+<!--                android:padding="@dimen/_5sdp"-->
+<!--                android:fontFamily="@font/roboto_regular"/>-->
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

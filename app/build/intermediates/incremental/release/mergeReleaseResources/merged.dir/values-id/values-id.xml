@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <plurals name="crisp_date_hour" ns1:ignore="MissingQuantity">
+		<item ns1:ignore="ImpliedQuantity" quantity="one">
+			Satu jam yang lalu
+		</item>
+		<item ns1:ignore="ImpliedQuantity" quantity="other">
+			%1$d jam yang lalu
+		</item>
+	</plurals>
+    <plurals name="crisp_date_minute" ns1:ignore="MissingQuantity">
+		<item ns1:ignore="ImpliedQuantity" quantity="one">
+			Satu menit yang lalu
+		</item>
+		<item ns1:ignore="ImpliedQuantity" quantity="other">
+			%1$d menit yang
+		</item>
+	</plurals>
+    <plurals name="crisp_duration_hour" ns1:ignore="MissingQuantity">
+		<item ns1:ignore="ImpliedQuantity" quantity="one">
+			Satu jam
+		</item>
+		<item ns1:ignore="ImpliedQuantity" quantity="other">
+			%1$d jam
+		</item>
+	</plurals>
+    <plurals name="crisp_duration_minute" ns1:ignore="MissingQuantity">
+		<item ns1:ignore="ImpliedQuantity" quantity="one">
+			Satu menit
+		</item>
+		<item ns1:ignore="ImpliedQuantity" quantity="other">
+			%1$d menit
+		</item>
+	</plurals>
+    <string name="crisp_chat_chat_alerts_email_invalid">Email yang Anda ketik salah, bisa periksa kembali?</string>
+    <string name="crisp_chat_chat_alerts_new_messages">Ada pesan baru. Klik untuk melihat.</string>
+    <string name="crisp_chat_chat_alerts_wait_reply_away">Kami sedang tidak online. Kami akan mengirim email ke Anda.</string>
+    <string name="crisp_chat_chat_alerts_wait_reply_online">Terima kasih! Kami akan segera menjawab.</string>
+    <string name="crisp_chat_chat_alerts_warn_reply_email_default">Klik untuk mengatur email Anda untuk mendapatkan pemberitahuan.</string>
+    <string name="crisp_chat_chat_alerts_warn_reply_email_force">Silakan set email Anda untuk melanjutkan.</string>
+    <string name="crisp_chat_chat_alerts_warn_reply_phone_default">Klik untuk mengatur telepon Anda untuk mendapatkan pemberitahuan.</string>
+    <string name="crisp_chat_chat_alerts_warn_reply_phone_force">Silakan mengatur telepon Anda untuk melanjutkan.</string>
+    <string name="crisp_chat_chat_form_attach_alert_error">Kesalahan terjadi saat mengunggah berkas. Silakan coba lagi.</string>
+    <string name="crisp_chat_chat_form_attach_alert_quota">Jatah upload file harian telah terlampaui. Coba mengupload ini nanti.</string>
+    <string name="crisp_chat_chat_form_attach_alert_size">Ukuran terlalu besar. Silakan kurangi ukuran berkas dan coba lagi.</string>
+    <string name="crisp_chat_chat_form_field_disabled">Perpesanan tidak tersedia.</string>
+    <string name="crisp_chat_chat_form_field_message">Tulis pesan Anda…</string>
+    <string name="crisp_chat_chat_header_ongoing_channel_continue">Melanjutkan %1$s</string>
+    <string name="crisp_chat_chat_header_ongoing_channel_continue_email">Email</string>
+    <string name="crisp_chat_chat_header_ongoing_channel_continue_phone">Phone</string>
+    <string name="crisp_chat_chat_header_ongoing_from">dari</string>
+    <string name="crisp_chat_chat_header_ongoing_status_away">Support sedang tidak di tempat</string>
+    <string name="crisp_chat_chat_header_ongoing_status_last">Terakhir aktif %1$s</string>
+    <string name="crisp_chat_chat_header_ongoing_status_metrics">Biasanya menjawab dalam %1$s</string>
+    <string name="crisp_chat_chat_header_ongoing_status_online">Support sedang online</string>
+    <string name="crisp_chat_chat_health_label_link">Lihat halaman status kami</string>
+    <string name="crisp_chat_chat_health_label_updates">untuk lebih banyak pembaruan.</string>
+    <string name="crisp_chat_chat_health_main">Beberapa layanan kami tidak berfungsi.</string>
+    <string name="crisp_chat_chat_message_error_retry">Pengiriman gagal. Coba lagi?</string>
+    <string name="crisp_chat_chat_message_file_button">Unduh file</string>
+    <string name="crisp_chat_chat_message_file_name">Lampirkan file</string>
+    <string name="crisp_chat_chat_message_info_read">Dilihat</string>
+    <string name="crisp_chat_chat_message_send_abort_warn">Beberapa pesan belum terkirim. Pesan akan gagal terkirim apabila Anda berpindah halaman.</string>
+    <string name="crisp_chat_chat_message_tag_edited">Diedit</string>
+    <string name="crisp_chat_chat_message_tag_translated">Diterjemahkan</string>
+    <string name="crisp_chat_chat_message_text_game_ask">Sementara Anda menunggu, ingin bermain menyenangkan permainan?</string>
+    <string name="crisp_chat_chat_message_text_game_main">Sepertinya kita mengambil waktu untuk menjawab.</string>
+    <string name="crisp_chat_chat_message_text_game_pick_no">Tidak terima kasih</string>
+    <string name="crisp_chat_chat_message_text_game_pick_yes">Bermain game</string>
+    <string name="crisp_chat_chat_message_text_identity_ask">bagaimana Anda ingin kami kembali kepada Anda?</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_email">Apa alamat email anda?</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_field_email">Masukkan alamat email Anda</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_field_phone">Masukkan nomor telepon Anda</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_field_submit">OK</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_phone">Berapa nomor telepon anda?</string>
+    <string name="crisp_chat_chat_message_text_identity_main">Kalau-kalau Anda pergi atau kita membalasnya nanti:</string>
+    <string name="crisp_chat_chat_message_text_identity_pick_email">Email</string>
+    <string name="crisp_chat_chat_message_text_identity_pick_phone">Telepon</string>
+    <string name="crisp_chat_chat_offline_fail">Jaringan offline.</string>
+    <string name="crisp_chat_chat_offline_label">Pesan tidak dapat diterima atau dikirim untuk sekarang.</string>
+    <string name="crisp_chat_chat_offline_main">Jaringan offline. Menghubungkan kembali…</string>
+    <string name="crisp_chat_chat_pickers_gif_no_results">Tidak ada hasil. Cari yang lain.</string>
+    <string name="crisp_chat_chat_pickers_gif_search">Temukan GIFs…</string>
+    <string name="crisp_chat_chat_pickers_selector_gifs">GIFs</string>
+    <string name="crisp_chat_chat_pickers_selector_smileys">Smileys</string>
+    <string name="crisp_chat_chat_welcome_helpdesk">Kunjungi Helpdesk kami</string>
+    <string name="crisp_chat_minimized_connect_alert_failure">Gagal terhubung. Pesan mungkin tidak tersedia saat ini.p</string>
+    <string name="crisp_chat_minimized_tooltip_message_compose">Tulis pesan Anda…</string>
+    <string name="crisp_chat_minimized_tooltip_message_from">Pesan dari</string>
+    <string name="crisp_date_now">Baru saja</string>
+    <string name="crisp_date_second">Beberapa detik yang lalu</string>
+    <string name="crisp_duration_days">Beberapa hari</string>
+    <string name="crisp_duration_now">Langsung</string>
+    <string name="crisp_duration_second">Beberapa detik</string>
+    <string name="crisp_theme_text_1_chat">Ada Pertanyaan? Bicara dengan saya!</string>
+    <string name="crisp_theme_text_2_chat">Tanyakan kepada kami pertanyaan Anda</string>
+    <string name="crisp_theme_text_3_chat">Ajukan pertanyaan Anda</string>
+    <string name="crisp_theme_text_4_chat">Berbicara dengan Support</string>
+    <string name="crisp_theme_text_default_chat">Ada Pertanyaan? Bicara dengan kami!</string>
+    <string name="crisp_theme_welcome_1_chat">Hi, ingin berbicara dengan kami?</string>
+    <string name="crisp_theme_welcome_2_chat">Ada yang ingin Anda tanyakan?</string>
+    <string name="crisp_theme_welcome_3_chat">Halo, silakan tanya kami mengenai %1$s.</string>
+    <string name="crisp_theme_welcome_4_chat">Halo! Ada yang bisa saya bantu? :)</string>
+    <string name="crisp_theme_welcome_5_chat">Ada pertanyaan tentang %1$s?</string>
+    <string name="crisp_theme_welcome_default_chat">Apa yang bisa dibantu mengenai %1$s?</string>
+    <string name="crop_image_activity_no_permissions">Membatalkan, tidak mendapatkan izin yang diperlukan</string>
+    <string name="crop_image_activity_title"/>
+    <string name="crop_image_menu_crop">Potong</string>
+    <string name="ic_flip_24">Balik</string>
+    <string name="ic_flip_24_horizontally">Balik secara horizontal</string>
+    <string name="ic_flip_24_vertically">Balik secara vertikal</string>
+    <string name="ic_rotate_left_24">Putar berlawanan arah jarum jam</string>
+    <string name="ic_rotate_right_24">Putar</string>
+    <string name="pick_image_intent_chooser_title">Pilih sumber</string>
+    <string name="wallet_buy_button_place_holder">Beli dengan Google</string>
+</resources>

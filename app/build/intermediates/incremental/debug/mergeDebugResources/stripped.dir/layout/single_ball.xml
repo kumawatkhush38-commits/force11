@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:layout_width="@dimen/_16sdp"
+        android:layout_height="@dimen/_16sdp"
+        android:backgroundTint="@color/green_color"
+        android:background="@drawable/captain_selected"
+        android:textColor="@color/white"
+        android:text="1Wd"
+        android:fontFamily="@font/poppins_medium"
+        android:id="@+id/score"
+        android:gravity="center"
+        android:textSize="@dimen/_6sdp"
+        android:layout_margin="@dimen/_2sdp"
+        />
+    
+</LinearLayout>

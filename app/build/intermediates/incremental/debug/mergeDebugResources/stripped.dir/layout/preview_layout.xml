@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="vertical"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <LinearLayout
+        android:id="@+id/swkll"
+        android:minWidth="@dimen/_72sdp"
+        android:maxWidth="@dimen/_104sdp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_1sdp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <androidx.appcompat.widget.AppCompatRatingBar
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/Widget.AppCompat.RatingBar.Small"
+            android:progressTint="@color/colorAccent"
+            android:progressBackgroundTint="@color/blue_text_color"
+            android:elevation="10dp"
+            android:visibility="gone"
+            android:id="@+id/starValue"
+            android:layout_marginBottom="@dimen/_minus8sdp"
+            android:layout_centerHorizontal="true"
+            android:numStars="1"
+            android:rating="1"/>
+
+        <RelativeLayout
+            android:layout_width="@dimen/_52sdp"
+            android:layout_height="@dimen/_39sdp">
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/image"
+                android:layout_width="@dimen/_40sdp"
+                android:src="@drawable/default_user"
+                app:civ_border_width="@dimen/_1sdp"
+                app:civ_border_color="@color/white"
+                android:layout_height="@dimen/_39sdp"
+                android:layout_centerHorizontal="true" />
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:elevation="1dp"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="@dimen/_16sdp"
+                    android:layout_height="@dimen/_16sdp"
+                    android:textSize="@dimen/_6sdp"
+                    android:text="C"
+                    android:gravity="center"
+                    android:background="@drawable/captain_selected"
+                    android:id="@+id/cap"
+                    android:textColor="@color/black"/>
+
+                <TextView
+                    android:layout_width="@dimen/_16sdp"
+                    android:layout_height="@dimen/_16sdp"
+                    android:visibility="gone"
+                    android:textSize="@dimen/_6sdp"
+                    android:background="@drawable/captain_selected"
+                    android:text="VC"
+                    android:gravity="center"
+                    android:id="@+id/vc"
+                    android:textColor="@color/black"/>
+
+
+
+            </RelativeLayout>
+            <TextView
+                android:layout_width="@dimen/_10sdp"
+                android:layout_height="@dimen/_10sdp"
+                android:textSize="@dimen/_6sdp"
+                android:background="@drawable/captain_selected"
+                android:text=""
+                android:visibility="gone"
+                android:layout_alignParentEnd="true"
+                android:id="@+id/playingstatus"
+                android:textColor="@color/black"/>
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:padding="@dimen/_3sdp"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:fontFamily="@font/poppins_semibold"
+                android:singleLine="true"
+                android:gravity="center"
+                android:text="Nicholas "
+                android:background="@drawable/btn_p_white"
+                android:paddingVertical="1dp"
+                android:paddingHorizontal="@dimen/_5sdp"
+                android:textColor="@color/text_color"
+                android:textSize="@dimen/_8sdp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/_1sdp">
+
+            <TextView
+                android:id="@+id/credit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/_1sdp"
+                android:text="9cr"
+                android:fontFamily="@font/poppins_semibold"
+                android:gravity="center"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_8sdp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

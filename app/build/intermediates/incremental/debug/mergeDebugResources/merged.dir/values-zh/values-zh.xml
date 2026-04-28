@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <plurals name="crisp_date_hour" ns1:ignore="MissingQuantity">
+		<item ns1:ignore="ImpliedQuantity" quantity="one">
+			一小时前
+		</item>
+		<item ns1:ignore="ImpliedQuantity" quantity="other">
+			%1$d 小时前
+		</item>
+	</plurals>
+    <plurals name="crisp_date_minute" ns1:ignore="MissingQuantity">
+		<item ns1:ignore="ImpliedQuantity" quantity="one">
+			一分钟前
+		</item>
+		<item ns1:ignore="ImpliedQuantity" quantity="other">
+			%1$d 分钟前
+		</item>
+	</plurals>
+    <plurals name="crisp_duration_hour" ns1:ignore="MissingQuantity">
+		<item ns1:ignore="ImpliedQuantity" quantity="one">
+			一小时
+		</item>
+		<item ns1:ignore="ImpliedQuantity" quantity="other">
+			%1$d 小时
+		</item>
+	</plurals>
+    <plurals name="crisp_duration_minute" ns1:ignore="MissingQuantity">
+		<item ns1:ignore="ImpliedQuantity" quantity="one">
+			一分钟
+		</item>
+		<item ns1:ignore="ImpliedQuantity" quantity="other">
+			%1$d 分钟
+		</item>
+	</plurals>
+    <string name="crisp_chat_chat_alerts_email_invalid">邮箱输入有误，请检查是否正确？</string>
+    <string name="crisp_chat_chat_alerts_new_messages">点击查看新消息。</string>
+    <string name="crisp_chat_chat_alerts_wait_reply_away">客服暂时不在，稍后我们会发送信息到您的邮箱。</string>
+    <string name="crisp_chat_chat_alerts_wait_reply_online">谢谢！我们会尽快予以回复。</string>
+    <string name="crisp_chat_chat_alerts_warn_reply_email_default">单击设置您的电子邮件以获得通知。</string>
+    <string name="crisp_chat_chat_alerts_warn_reply_email_force">请先设置您的电子邮件来继续。</string>
+    <string name="crisp_chat_chat_alerts_warn_reply_phone_default">单击设置您的手机以获得通知。</string>
+    <string name="crisp_chat_chat_alerts_warn_reply_phone_force">请先设置您的电话号码继续。</string>
+    <string name="crisp_chat_chat_form_attach_alert_error">文件上传失败，请重试。</string>
+    <string name="crisp_chat_chat_form_attach_alert_quota">已超过每日文件上载配额。请稍后尝试上载此项。</string>
+    <string name="crisp_chat_chat_form_attach_alert_size">文件过大，请压缩后重试。</string>
+    <string name="crisp_chat_chat_form_field_disabled">消息不可用。</string>
+    <string name="crisp_chat_chat_form_field_message">输入信息…</string>
+    <string name="crisp_chat_chat_header_ongoing_channel_continue">在 %1$s 上继续</string>
+    <string name="crisp_chat_chat_header_ongoing_channel_continue_email">电子邮件</string>
+    <string name="crisp_chat_chat_header_ongoing_channel_continue_phone">电话</string>
+    <string name="crisp_chat_chat_header_ongoing_from">来自</string>
+    <string name="crisp_chat_chat_header_ongoing_status_away">客服离线</string>
+    <string name="crisp_chat_chat_header_ongoing_status_last">上次活动 在%1$s前</string>
+    <string name="crisp_chat_chat_header_ongoing_status_metrics">%1$s 内回复</string>
+    <string name="crisp_chat_chat_header_ongoing_status_online">客服在线</string>
+    <string name="crisp_chat_chat_health_label_link">查看我们的服务状态</string>
+    <string name="crisp_chat_chat_health_label_updates">更多更新。</string>
+    <string name="crisp_chat_chat_health_main">我们的一些服务当前不可用。</string>
+    <string name="crisp_chat_chat_message_error_retry">发送失败，重新发送？</string>
+    <string name="crisp_chat_chat_message_file_button">下载文件</string>
+    <string name="crisp_chat_chat_message_file_name">上传附件</string>
+    <string name="crisp_chat_chat_message_info_read">查看</string>
+    <string name="crisp_chat_chat_message_send_abort_warn">部分信息正在发送中，离开本页面会中止发送信息。</string>
+    <string name="crisp_chat_chat_message_tag_edited">编辑</string>
+    <string name="crisp_chat_chat_message_tag_translated">翻译</string>
+    <string name="crisp_chat_chat_message_text_game_ask">等待时，想要玩游戏吗？</string>
+    <string name="crisp_chat_chat_message_text_game_main">看起来我们等会儿才能回复。</string>
+    <string name="crisp_chat_chat_message_text_game_pick_no">不了</string>
+    <string name="crisp_chat_chat_message_text_game_pick_yes">玩游戏</string>
+    <string name="crisp_chat_chat_message_text_identity_ask">您希望我们稍后如何联系您？</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_email">您的电子邮件地址是什么？</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_field_email">输入您的电子邮件地址</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_field_phone">输入您的电话号码</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_field_submit">好的</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_phone">您的电话号码是多少？</string>
+    <string name="crisp_chat_chat_message_text_identity_main">为了防止你离开或我们稍后回复：</string>
+    <string name="crisp_chat_chat_message_text_identity_pick_email">电子邮件</string>
+    <string name="crisp_chat_chat_message_text_identity_pick_phone">电话</string>
+    <string name="crisp_chat_chat_offline_fail">网络离线。</string>
+    <string name="crisp_chat_chat_offline_label">当前没有消息需要接收或发送。</string>
+    <string name="crisp_chat_chat_offline_main">网络离线。重新连接…</string>
+    <string name="crisp_chat_chat_pickers_gif_no_results">查询失败，请重新输入。</string>
+    <string name="crisp_chat_chat_pickers_gif_search">更多动图…</string>
+    <string name="crisp_chat_chat_pickers_selector_gifs">动图</string>
+    <string name="crisp_chat_chat_pickers_selector_smileys">表情符号</string>
+    <string name="crisp_chat_chat_welcome_helpdesk">访问我们的帮助中心</string>
+    <string name="crisp_chat_minimized_connect_alert_failure">连接失败。当前消息可能无法使用。</string>
+    <string name="crisp_chat_minimized_tooltip_message_compose">输入信息…</string>
+    <string name="crisp_chat_minimized_tooltip_message_from">消息来自…</string>
+    <string name="crisp_date_now">刚刚</string>
+    <string name="crisp_date_second">几秒钟之前</string>
+    <string name="crisp_duration_days">几天</string>
+    <string name="crisp_duration_now">马上</string>
+    <string name="crisp_duration_second">几秒</string>
+    <string name="crisp_theme_text_1_chat">有疑问吗？请告诉我吧!</string>
+    <string name="crisp_theme_text_2_chat">告诉我们您需要什么帮助</string>
+    <string name="crisp_theme_text_3_chat">告诉我您需要什么帮助</string>
+    <string name="crisp_theme_text_4_chat">联系我们的客服</string>
+    <string name="crisp_theme_text_default_chat">有疑问吗？联系我们！</string>
+    <string name="crisp_theme_welcome_1_chat">您好，您想咨询什么？</string>
+    <string name="crisp_theme_welcome_2_chat">您需要帮助吗？</string>
+    <string name="crisp_theme_welcome_3_chat">您好，询问我们关于%1$s的问题。</string>
+    <string name="crisp_theme_welcome_4_chat">您好！请问哪里可以帮到您？ :)</string>
+    <string name="crisp_theme_welcome_5_chat">关于%1$s有什么疑问吗？</string>
+    <string name="crisp_theme_welcome_default_chat">请问有什么可以帮您 %1$s?</string>
+    <string name="crop_image_activity_no_permissions">正在取消，该操作未获得所需权限。</string>
+    <string name="crop_image_activity_title"/>
+    <string name="crop_image_menu_crop">裁剪</string>
+    <string name="ic_flip_24">翻转</string>
+    <string name="ic_flip_24_horizontally">水平翻转</string>
+    <string name="ic_flip_24_vertically">垂直翻转</string>
+    <string name="ic_rotate_left_24">逆时针旋转</string>
+    <string name="ic_rotate_right_24">旋转</string>
+    <string name="pick_image_intent_chooser_title">选择来源</string>
+</resources>

@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/white"
+    tools:context=".Activity.OTPActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/top_lay"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="@drawable/bottom_rounded_corner_shape"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:layout_width="@dimen/_180sdp"
+            android:layout_height="0px"
+            android:layout_weight="1"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:src="@drawable/logo_vertical"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <TextView
+        android:id="@+id/tv_enter_otp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Enter OTP"
+        android:layout_marginTop="@dimen/_62sdp"
+        android:textSize="@dimen/_20sdp"
+        android:textColor="@color/black"
+        android:fontFamily="@font/poppins_medium"
+        app:layout_constraintTop_toBottomOf="@id/top_lay"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginVertical="@dimen/_10sdp"
+        android:text="We have sent an OTP to your\nMobile Number"
+        android:textSize="@dimen/_10sdp"
+        android:textColor="@color/blue_text_color"
+        android:fontFamily="@font/poppins_regular"
+        app:layout_constraintTop_toBottomOf="@id/tv_enter_otp"/>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="400dp"
+            android:paddingVertical="@dimen/_10sdp"
+            android:paddingHorizontal="@dimen/_20sdp"
+            android:orientation="vertical"
+            android:background="@drawable/top_rounded_corner_shape"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_64sdp"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/editText1"
+                    android:layout_width="@dimen/_60sdp"
+                    android:layout_height="@dimen/_36sdp"
+                    android:layout_margin="@dimen/_3sdp"
+                    android:background="@drawable/edit_text_bg"
+                    android:elevation="2dp"
+                    android:gravity="center"
+                    android:inputType="number"
+                    android:outlineAmbientShadowColor="@color/green_text_color"
+                    android:outlineSpotShadowColor="@color/shadowColor"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_16sdp" />
+
+                <EditText
+                    android:id="@+id/editText2"
+                    android:layout_width="@dimen/_60sdp"
+                    android:layout_height="@dimen/_36sdp"
+                    android:layout_margin="@dimen/_3sdp"
+                    android:background="@drawable/edit_text_bg"
+                    android:elevation="2dp"
+                    android:gravity="center"
+                    android:inputType="number"
+                    android:outlineAmbientShadowColor="@color/blue_text_color"
+                    android:outlineSpotShadowColor="@color/shadowColor"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_16sdp" />
+
+                <EditText
+                    android:id="@+id/editText3"
+                    android:layout_width="@dimen/_60sdp"
+                    android:layout_height="@dimen/_36sdp"
+                    android:layout_margin="@dimen/_3sdp"
+                    android:background="@drawable/edit_text_bg"
+                    android:elevation="2dp"
+                    android:gravity="center"
+                    android:inputType="number"
+                    android:outlineAmbientShadowColor="@color/blue_text_color"
+                    android:outlineSpotShadowColor="@color/shadowColor"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_16sdp" />
+
+                <EditText
+                    android:id="@+id/editText4"
+                    android:layout_width="@dimen/_60sdp"
+                    android:layout_height="@dimen/_36sdp"
+                    android:layout_margin="@dimen/_3sdp"
+                    android:background="@drawable/edit_text_bg"
+                    android:elevation="2dp"
+                    android:gravity="center"
+                    android:inputType="number"
+                    android:outlineAmbientShadowColor="@color/blue_text_color"
+                    android:outlineSpotShadowColor="@color/shadowColor"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_16sdp" />
+
+            </LinearLayout>
+
+            <com.mukesh.OtpView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginVertical="@dimen/_10sdp"
+                app:OtpItemCount="4"
+                android:gravity="center"
+                android:textSize="@dimen/_16sdp"
+                android:id="@+id/otp"
+                android:inputType="number"
+                android:visibility="gone"
+                android:text=""
+                android:textColor="@color/blue_text_color"
+                app:OtpCursorColor="@color/blue_text_color"
+                android:itemBackground="@drawable/edit_bg"
+                app:OtpItemSpacing="@dimen/_5sdp"
+                app:OtpLineWidth="1dp"
+                app:OtpViewType="rectangle"
+                app:OtpItemHeight="@dimen/_40sdp"
+                app:OtpItemWidth="@dimen/_60sdp"
+                app:OtpItemRadius="@dimen/_20sdp"/>
+
+            <TextView
+                android:id="@+id/btnOTP"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_36sdp"
+                android:layout_marginTop="54dp"
+                android:background="@drawable/gradient_button"
+                android:elevation="5dp"
+                android:textAlignment="center"
+                android:paddingVertical="10dp"
+                android:fontFamily="@font/poppins_medium"
+                android:outlineSpotShadowColor="@color/shadowColor"
+                android:text="Submit"
+                android:backgroundTint="@color/green_color"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:layout_marginBottom="@dimen/_10sdp"
+                    android:fontFamily="@font/poppins_regular"
+                    android:text="By logging in, you agree to our"
+                    android:textColor="@color/green_color"
+                    android:textSize="@dimen/_9sdp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:layout_marginBottom="@dimen/_10sdp"
+                    android:fontFamily="@font/poppins_regular"
+                    android:text=" T&amp;C’s"
+                    android:textColor="@color/colorAccent"
+                    android:textSize="@dimen/_9sdp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:layout_marginBottom="@dimen/_10sdp"
+                    android:fontFamily="@font/poppins_regular"
+                    android:text=" and "
+                    android:textColor="@color/green_color"
+                    android:textSize="@dimen/_9sdp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:layout_marginBottom="@dimen/_10sdp"
+                    android:fontFamily="@font/poppins_regular"
+                    android:text="Privacy Policy."
+                    android:textColor="@color/colorAccent"
+                    android:textSize="@dimen/_9sdp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

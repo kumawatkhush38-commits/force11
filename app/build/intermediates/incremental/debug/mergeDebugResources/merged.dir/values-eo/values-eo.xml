@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <plurals name="crisp_date_hour" ns1:ignore="MissingQuantity">
+		<item ns1:ignore="ImpliedQuantity" quantity="one">
+			Antaŭ unu horo
+		</item>
+		<item ns1:ignore="ImpliedQuantity" quantity="other">
+			Antaŭ %1$d horoj
+		</item>
+	</plurals>
+    <plurals name="crisp_date_minute" ns1:ignore="MissingQuantity">
+		<item ns1:ignore="ImpliedQuantity" quantity="one">
+			Antaŭ unu minuto
+		</item>
+		<item ns1:ignore="ImpliedQuantity" quantity="other">
+			Antaŭ %1$d minutoj
+		</item>
+	</plurals>
+    <plurals name="crisp_duration_hour" ns1:ignore="MissingQuantity">
+		<item ns1:ignore="ImpliedQuantity" quantity="one">
+			Unu horo
+		</item>
+		<item ns1:ignore="ImpliedQuantity" quantity="other">
+			%1$d horoj
+		</item>
+	</plurals>
+    <plurals name="crisp_duration_minute" ns1:ignore="MissingQuantity">
+		<item ns1:ignore="ImpliedQuantity" quantity="one">
+			Unu minuto
+		</item>
+		<item ns1:ignore="ImpliedQuantity" quantity="other">
+			%1$d minutoj
+		</item>
+	</plurals>
+    <string name="crisp_chat_chat_alerts_email_invalid">Vi mistajpis vian retadreso, vi povas kontroli ĝin?</string>
+    <string name="crisp_chat_chat_alerts_new_messages">Novajn mesaĝojn estas sube. Alklaku por vidi.</string>
+    <string name="crisp_chat_chat_alerts_wait_reply_away">Ni estas malkonektita. Ni retpoŝtos vin reen.</string>
+    <string name="crisp_chat_chat_alerts_wait_reply_online">Dankon! Ni devus respondi post kelkaj momentoj.</string>
+    <string name="crisp_chat_chat_alerts_warn_reply_email_default">Klaku por agordi vian retpoŝtan akiri sciigoj.</string>
+    <string name="crisp_chat_chat_alerts_warn_reply_email_force">Plaĉi agordi vian retpoŝtan por daŭrigi.</string>
+    <string name="crisp_chat_chat_alerts_warn_reply_phone_default">Klaku por agordi via telefono por ricevi sciigojn.</string>
+    <string name="crisp_chat_chat_alerts_warn_reply_phone_force">Plaĉi agordi vian telefonon por daŭrigi.</string>
+    <string name="crisp_chat_chat_form_attach_alert_error">Eraro okazis dum alŝuto de la dosiero. Bonvolu reprovi.</string>
+    <string name="crisp_chat_chat_form_attach_alert_quota">Ĉiutaga dosierŝuta kotizo estas superita. Provu alŝuti ĉi tion poste.</string>
+    <string name="crisp_chat_chat_form_attach_alert_size">Dosiera tro granda. Bonvolu redukti lian grandecon kaj reprovu.</string>
+    <string name="crisp_chat_chat_form_field_disabled">Mesaĝoj ne estas disponeblaj.</string>
+    <string name="crisp_chat_chat_form_field_message">Tajpu vian mesaĝo…</string>
+    <string name="crisp_chat_chat_header_ongoing_channel_continue">Daŭrigu sur %1$s</string>
+    <string name="crisp_chat_chat_header_ongoing_channel_continue_email">Email</string>
+    <string name="crisp_chat_chat_header_ongoing_channel_continue_phone">Phone</string>
+    <string name="crisp_chat_chat_header_ongoing_from">de</string>
+    <string name="crisp_chat_chat_header_ongoing_status_away">Helpistoj estas for</string>
+    <string name="crisp_chat_chat_header_ongoing_status_last">Lasta aktiva %1$s</string>
+    <string name="crisp_chat_chat_header_ongoing_status_metrics">Respondoj sub %1$s</string>
+    <string name="crisp_chat_chat_header_ongoing_status_online">Helpistoj estas konektita</string>
+    <string name="crisp_chat_chat_health_label_link">Vidu nian statusan paĝon</string>
+    <string name="crisp_chat_chat_health_label_updates">por pli da ĝisdatigoj.</string>
+    <string name="crisp_chat_chat_health_main">Kelkaj el niaj servoj ne funkcias.</string>
+    <string name="crisp_chat_chat_message_error_retry">Malsukcesis sendi. Reprovi?</string>
+    <string name="crisp_chat_chat_message_file_button">Elŝuti dosieron</string>
+    <string name="crisp_chat_chat_message_file_name">Alligiteco dosieron</string>
+    <string name="crisp_chat_chat_message_info_read">Legi</string>
+    <string name="crisp_chat_chat_message_send_abort_warn">Kelkaj mesaĝoj ne estis senditaj. Ŝanĝi paĝon forigos ilin.</string>
+    <string name="crisp_chat_chat_message_tag_edited">Redaktita</string>
+    <string name="crisp_chat_chat_message_tag_translated">Tradukita</string>
+    <string name="crisp_chat_chat_message_text_game_ask">Dum vi atendas, volas ludi amuza ludo?</string>
+    <string name="crisp_chat_chat_message_text_game_main">Aspektas kiel ni prenas tempon por respondi.</string>
+    <string name="crisp_chat_chat_message_text_game_pick_no">Ne, dankon</string>
+    <string name="crisp_chat_chat_message_text_game_pick_yes">Ludu ludon</string>
+    <string name="crisp_chat_chat_message_text_identity_ask">kiel vi volas, ke ni reiros al vi?</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_email">Kio estas via retpoŝtadreso?</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_field_email">Enskribu vian retadreson</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_field_phone">Entajpu vian telefonnumeron</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_field_submit">OK</string>
+    <string name="crisp_chat_chat_message_text_identity_ask_phone">Kio estas via telefonnumero?</string>
+    <string name="crisp_chat_chat_message_text_identity_main">Ĉiaokaze vi forlasas aŭ ni respondi poste:</string>
+    <string name="crisp_chat_chat_message_text_identity_pick_email">Retpoŝto</string>
+    <string name="crisp_chat_chat_message_text_identity_pick_phone">Telefono</string>
+    <string name="crisp_chat_chat_offline_fail">Reto eksterrete.</string>
+    <string name="crisp_chat_chat_offline_label">Neniu mesaĝoj povas esti ricevitaj aŭ senditaj nun.</string>
+    <string name="crisp_chat_chat_offline_main">Reto eksterrete. Rekonekti …</string>
+    <string name="crisp_chat_chat_pickers_gif_no_results">Neniu rezulto. Provu alian serĉon.</string>
+    <string name="crisp_chat_chat_pickers_gif_search">Serĉi GIF…</string>
+    <string name="crisp_chat_chat_pickers_selector_gifs">GIF</string>
+    <string name="crisp_chat_chat_pickers_selector_smileys">Riduloj</string>
+    <string name="crisp_chat_chat_welcome_helpdesk">Visit our Helpdesk</string>
+    <string name="crisp_chat_minimized_connect_alert_failure">Malsukcesis konekti. Mesaĝoj eble ne estas disponeblaj nuntempe.</string>
+    <string name="crisp_chat_minimized_tooltip_message_compose">Tajpu vian mesaĝo…</string>
+    <string name="crisp_chat_minimized_tooltip_message_from">Mesaĝo de</string>
+    <string name="crisp_date_now">Ĵus</string>
+    <string name="crisp_date_second">Antaŭ kelkaj sekundoj</string>
+    <string name="crisp_duration_days">Kelkaj tagoj</string>
+    <string name="crisp_duration_now">Nun</string>
+    <string name="crisp_duration_second">Kelkaj sekundoj</string>
+    <string name="crisp_theme_text_1_chat">Demandoj? Babilu kun mi!</string>
+    <string name="crisp_theme_text_2_chat">Petu al ni viajn demandojn</string>
+    <string name="crisp_theme_text_3_chat">Petu al mi viajn demandojn</string>
+    <string name="crisp_theme_text_4_chat">Babilu kun helpistoj</string>
+    <string name="crisp_theme_text_default_chat">Demandoj? Babilu kun ni!</string>
+    <string name="crisp_theme_welcome_1_chat">Hej, volas babili kun ni?</string>
+    <string name="crisp_theme_welcome_2_chat">Ion vi volas demandi?</string>
+    <string name="crisp_theme_welcome_3_chat">Saluton, demandu al ni pri %1$s.</string>
+    <string name="crisp_theme_welcome_4_chat">Saluton! Kiel mi povas helpi vin? :)</string>
+    <string name="crisp_theme_welcome_5_chat">Ajna demando pri %1$s?</string>
+    <string name="crisp_theme_welcome_default_chat">Kiel ni povas helpi per %1$s?</string>
+</resources>

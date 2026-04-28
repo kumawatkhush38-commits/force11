@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingVertical="@dimen/_2sdp"
+        android:paddingHorizontal="@dimen/_1sdp"
+        android:text="WK"
+        android:id="@+id/roleName"
+        android:fontFamily="@font/poppins_medium"
+        android:textSize="@dimen/_6sdp"
+        android:textColor="@color/blue_text_color"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="-"
+        android:fontFamily="@font/poppins_medium"
+        android:textSize="@dimen/_6sdp"
+        android:textColor="@color/blue_text_color"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingVertical="@dimen/_2sdp"
+        android:paddingHorizontal="@dimen/_1sdp"
+        android:text="1"
+        android:id="@+id/roleSize"
+        android:fontFamily="@font/poppins_bold"
+        android:layout_marginLeft="@dimen/_1sdp"
+        android:textSize="@dimen/_6sdp"
+        android:textColor="@color/blue_text_color"/>
+
+</LinearLayout>
